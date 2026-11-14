@@ -1,0 +1,133 @@
+{
+  "raw_rows": 195605,
+  "raw_missing": {
+    "sub_category": 0,
+    "product_name": 0,
+    "salt_composition": 0,
+    "product_price": 19436,
+    "product_manufactured": 0,
+    "medicine_desc": 0,
+    "side_effects": 0,
+    "drug_interactions": 0
+  },
+  "exact_duplicates_removed": 187960,
+  "rows_after_exact_dedup": 7645,
+  "price_only_duplicates_collapsed": 151,
+  "rows_flagged_same_name_different_fields": 47,
+  "missing_after_dedup": {
+    "price": 1430,
+    "sub_category": 0,
+    "product_name": 0,
+    "salt_composition": 0,
+    "product_manufactured": 0,
+    "medicine_desc": 0,
+    "side_effects": 0,
+    "drug_interactions": 0,
+    "side_effects_empty": 0,
+    "drug_interactions_empty_json": 4717
+  },
+  "price": {
+    "min": 1.06,
+    "median": 124.975,
+    "mean": 915.7254394788918,
+    "max": 236500.0,
+    "skew_raw": 24.274713874271104,
+    "skew_log1p": 0.8444449665679858,
+    "iqr_bounds_rupees": [
+      3.974850198709967,
+      3605.114589948435
+    ],
+    "outliers_flagged": 300,
+    "non_positive": 0
+  },
+  "ingredients": {
+    "distinct_compositions_raw": 2663,
+    "distinct_compositions_normalised": 2659,
+    "distinct_ingredient_names": 998,
+    "distinct_base_ingredients": 985,
+    "ingredient_groups": 1345,
+    "n_ingredients_distribution": {
+      "1": 5201,
+      "2": 1626,
+      "3": 492,
+      "4": 145,
+      "5": 27,
+      "6": 2,
+      "8": 1
+    },
+    "strength_mg_parsed_share": 0.7383239925273553
+  },
+  "dosage_forms": {
+    "tablet": 3508,
+    "injection": 1481,
+    "capsule": 554,
+    "eye/ear drops": 370,
+    "syrup": 251,
+    "infusion": 188,
+    "cream": 152,
+    "gel": 133,
+    "suspension": 112,
+    "oral solution": 110,
+    "ointment": 102,
+    "nasal spray": 102,
+    "kit": 88,
+    "granules/powder/sachet": 74,
+    "vaccine": 59,
+    "other": 41,
+    "lozenge/gum": 25,
+    "inhaler": 23,
+    "oral drops": 22,
+    "lotion": 21,
+    "patch": 14,
+    "dry syrup": 13,
+    "shampoo/soap": 12,
+    "suppository/pessary": 12,
+    "oral paste/paint": 10,
+    "oral strip": 10,
+    "spray": 7
+  },
+  "manufacturers": {
+    "raw": 986,
+    "after_normalisation": 982
+  },
+  "splits": {
+    "grouped_test_rows": 1501,
+    "grouped_test_share": 0.20029356818788363,
+    "grouped_fold_sizes": {
+      "0": 1199,
+      "1": 1199,
+      "2": 1199,
+      "3": 1198,
+      "4": 1198
+    },
+    "random_test_rows": 1499
+  },
+  "categories": {
+    "total": 252,
+    "kept_for_task1": 184,
+    "dropped": 68,
+    "rows_kept_for_task1": 6952,
+    "rows_dropped_for_task1": 542,
+    "kept_categories_missing_from_test": 30,
+    "rows_per_category_after_dedup": {
+      "count": 252.0,
+      "mean": 29.7,
+      "std": 14.1,
+      "min": 1.0,
+      "25%": 18.0,
+      "50%": 38.0,
+      "75%": 40.0,
+      "max": 44.0
+    },
+    "raw_rows_per_category_max": 24657
+  },
+  "side_effects": {
+    "distinct_raw_strings": 581,
+    "distinct_after_normalisation": 575,
+    "labels_with_freq_ge_20": 253,
+    "mean_labels_per_row": 5.700293568187884,
+    "rows_with_no_frequent_label": 56,
+    "label_mention_rate_desc_clean": 0.6421540630614235,
+    "label_mention_rate_desc_no_se": 0.07486595448996329
+  }
+}

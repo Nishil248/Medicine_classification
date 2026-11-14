@@ -1,0 +1,253 @@
+category,count_all,count_dev,kept_for_task1
+Systemic Antihistamines,44,35,True
+Atypical Antipsychotics,43,34,True
+Anti Epileptics,41,34,True
+Oral Antidiabetics,40,32,True
+Amebicides,40,27,True
+Aminoglycosides,40,35,True
+Anthelmintics Excluding Schistosomicides,40,21,True
+Antitubercular Products,40,32,True
+Antivirals Excluding Hiv Products,40,34,True
+Broad Spectrum Penicillins,40,17,True
+Cephalosporins,40,32,True
+Drugs For Treatment Of Lepra,40,28,True
+Fluoroquinolones,40,33,True
+Other Antibacterials,40,26,True
+Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,40,24,True
+Schistosomicides,40,40,True
+Tetracyclines And Combinations,40,35,True
+Trichomonacides,40,40,True
+Trimethoprim And Similar Formulations,40,35,True
+Alkylating Agents,40,35,True
+All Other Antineoplastics,40,32,True
+Antimetabolites,40,38,True
+Antineoplastic Antibiotics,40,32,True
+Cytostatic Hormone Antagonists,40,34,True
+Immunostimulating Agents Excluding Interferons,40,38,True
+Interferons,40,36,True
+Vinca Alkaloids And Other Plant Products,40,36,True
+Antifibrinolytics,40,26,True
+Detoxifying Agents For Antineoplastic Treatment,40,34,True
+Erythropoietin Products,40,40,True
+Heparins,40,38,True
+Platelet Aggregation Inhibitors,40,32,True
+Angiotensin Ii Antagonists Ace Inhibitors,40,22,True
+Angiotensin Ii Antagonists Combined With Anti Hypertensives,40,34,True
+Topical Corticosteroid Combinations,40,32,True
+All Other Antidiarrhoeals,40,39,True
+All Other Anti Ulcerants,40,31,True
+Antispasmodic Ataractic Combinations,40,36,True
+Anti Ulcerants Prostaglandins,40,0,True
+Intestinal Anti Infective Antidiarrhoeals,40,32,True
+Motility Inhibitors,40,40,True
+Androgens Excluding G3 E G3 F,40,36,True
+Gonadotrophins Including Other Ovulation Stimulants,40,35,True
+Gynaecological Antibiotics Sulphonamides,40,9,True
+Hormonal Contraceptives Systemic,40,29,True
+Oestrogen With Progestogen Combinations Excluding G3 A,40,40,True
+Other Sex Hormones And Similar Products,40,39,True
+Anabolic Hormones Systemic,40,7,True
+Antidiuretic Hormones,40,31,True
+Antigrowth Hormones,40,11,True
+Anti Rheumatics Corticosteroid Combinations Systemic,40,36,True
+All Other Cns Drugs,40,25,True
+Anti Depressants And Mood Stabilisers,40,30,True
+Anti Migraine Preparations,40,32,True
+Drugs Used In Alcohol Dependence,40,11,True
+Hypnotics Sedatives,40,32,True
+Tranquillisers,40,33,True
+Artificial Tears And Ocular Lubricants,40,38,True
+Miotics And Antiglaucoma Preparations,40,32,True
+Mydriatics And Cyclopegics,40,38,True
+Ocular Anti Allergics Decongestants Antiseptics,40,32,True
+Ophthalmological Corticosteroids,40,37,True
+Opthalmological Surgical Aids,40,40,True
+Other Opthalmologicals,40,40,True
+Eye Ear Anti Infectives Corticosteroid Combinations,40,32,True
+Eye Ear Corticosteroids,40,40,True
+Antidotes,40,23,True
+Hyperkalaemia Hyperphosphataemia Products,40,40,True
+Varicose Therapy Systemic,40,40,True
+Other Otologicals,40,39,True
+Otological Anti Infectives,40,40,True
+Anti Rheumatics Non Steroidal Systemic,40,32,True
+Medicines For Osteoporosis,40,32,True
+Muscle Relaxants Centrally Acting,40,32,True
+Narcotics,40,35,True
+Bronchodilators,40,32,True
+Bronchodilators Systemic,40,40,True
+Non Steroidal Respiratory Anti Inflammatories,40,29,True
+Other Cough Cold Preparations,40,32,True
+Topical Nasal Preparations Non Steroidal,40,37,True
+Erectile Dysfunction Products,40,19,True
+Urinary Incontinence Products,40,29,True
+Polyvalent Immunoglobulins Intramuscular,40,40,True
+Appetite Stimulants,40,36,True
+B Complex,40,32,True
+Calcium Products,40,30,True
+Methylcobalamin Combinations,40,37,True
+Other Nutrients,40,38,True
+Other Vitamins,40,34,True
+Hiv Antivirals,39,31,True
+Systemic Agents For Fungal Infections,39,24,True
+Other Anti Malarials,39,33,True
+Standard Solutions,39,37,True
+Ace Inhibitors Combined With Diuretics,39,18,True
+Angiotensin Ii Antagonists Calcium Antagonists,39,39,True
+Nitrites And Nitrates,39,39,True
+Topical Anti Acne Preparations,39,30,True
+Topical Dermatological Antifungals,39,31,True
+Antacids Antiflatulents And Carminatives,39,18,True
+Contact Laxatives,39,38,True
+Gastroprokinetics,39,31,True
+Hepatic Protectors Lipotropics,39,34,True
+Other Antiemetics And Antinauseants,39,23,True
+Pancreatic Enzymes,39,2,True
+Labour Inhibitors,39,39,True
+Progestogens Excluding G3 A G3 F,39,39,True
+Thyroid Preparation,39,0,True
+Anti Alzheimer Products,39,32,True
+Anti Parkinson Drugs,39,30,True
+Anti Smoking Products,39,24,True
+Antivertigo Products,39,26,True
+Nootropics,39,33,True
+Opthalmological Nsaids,39,36,True
+Antiobesity Preparations Excluding Dietetics,39,39,True
+Otological Anti Infectives Corticosteroid Combinations,39,34,True
+Non Narcotics And Anti Pyretics,39,37,True
+Topical Anti Rheumatic Non Steroidal,39,35,True
+Antitussives With Codeine,39,38,True
+All Other Therapeutic Products,39,3,True
+Other Stomatologicals,39,35,True
+All Other Urological Products,39,31,True
+Urinary Anti Infectives And Antiseptics,39,39,True
+Pure Vaccines,39,33,True
+Macrolides And Similar Types,38,34,True
+Medium And Narrow Spectrum Penicillins,38,37,True
+Other Anti Parasitic Agents,38,30,True
+Dextrans,38,37,True
+Angiotensin Ii Antagonists Beta Blockers,38,35,True
+Antispasmodic Analgesic Combinations,38,31,True
+Antispasmodics Combined With Other Products,38,28,True
+Anti Ulcerants Acid Pump Inhibitors,38,33,True
+Anti Ulcerants H2 Antagonists,38,11,True
+Plain Antispasmodics And Anticholinergics,38,31,True
+Serotonin Antagonist Antiemetics Antinauseants,38,32,True
+Haematinics Iron And All Combinations,38,31,True
+Systemic Corticosteroids Plain,38,13,True
+Conventional Antipsychotics,38,28,True
+Drugs Used In Opioid Dependence,38,31,True
+Other Hormones And Preparations With Similar Action,38,38,True
+Anaesthetics General Injectables,38,35,True
+Anti Inflammatory Enzymes,38,33,True
+Muscle Relaxants Peripherally Acting,38,29,True
+Products For Treatment Of Osteoarthritis,38,34,True
+Products For Treatment Of Rheumatoid Arthritis,38,35,True
+Antitussive Bronchodilator Expectorant,38,30,True
+Antitussives Without Codeine,38,34,True
+Topical Nasal Preparations Steroidal,38,26,True
+Benign Prostatic Hypertrophy Bph Products,38,30,True
+Human Insulins And Analogues,37,31,True
+Immunosuppressive Agents,37,27,True
+Haematinics,37,37,True
+Topical Antibiotics And Or Sulphonamids,37,31,True
+Eye Ear Anti Infectives,37,31,True
+Anti Gout Preparations,37,34,True
+Respiratory Stimulants,37,12,True
+Ace Inhibitors Plain,36,16,True
+Topical Antipsoriasis Products,36,32,True
+Ophthalmological Anti Infectives Medicines,36,31,True
+Anaesthetics Local,36,33,True
+Human Insulin Rapid,35,35,True
+Bile Therapy And Cholagogues Bile Stone Therapy,35,35,True
+Labour Inducers,35,16,True
+Cholagogue Lipotropic Combinations,34,28,True
+Softners Emollients,33,31,True
+Intestinal Anti Inflammatory Agents,32,27,True
+Ophthalmological Anti Infectives,32,19,True
+Other Drugs Used In Diabetes,31,29,True
+Solutions For Osmotic Therapy,30,30,True
+Bulk Producers,30,30,True
+Antigonadotrphin Releasing Hormones,30,28,True
+All Other Vaccines,30,25,True
+Human Insulin Basal,29,29,True
+Prolactin Inhibitors,28,28,True
+Selective Oestrogen Receptor Modulators Serms,28,28,True
+All Other Cholesterol Triglyceride Regulators,27,8,True
+Plain Topical Corticosteroids,26,16,True
+Systemic Antipsoriasis Prodcuts,25,25,True
+Anti Thyroid Preparation,25,21,True
+Systemic Heamostatics,24,22,True
+Anti Osteoporotic Products,22,22,True
+Kanpo And Chinese Medicines,22,21,True
+Anti Ulcerants With Antibiotics,21,17,True
+Modern Anti Oxidants,21,13,True
+Insulin Analogues Basal,20,19,True
+Cytostatic Hormones,19,17,False
+Iron Chelating Agents,19,19,False
+Vitamin K Antagonists,19,18,False
+Gonadotrophin Releasing Hormones Not Used As Cytostatics,19,12,False
+Agents For Fungal Infections,18,18,False
+Other Mineral Supplements,18,16,False
+Neurotonics Other Miscellaneous Drugs,17,17,False
+Pde4 Inhibitors For Asthma Copd,17,17,False
+Antitoxic Sera,15,12,False
+Specific Immunoglobulins Antiviral,15,15,False
+Ace Inhibitors Combined With Anti Hypertensives,14,14,False
+Antidiarrhoeal Micro Organisms,14,14,False
+Amino Acid Solutions Except Those Containing Fats,14,13,False
+Potassium Products,14,14,False
+All Other Anti Infectives,13,13,False
+Carbenicillin And Similar Types,13,0,False
+Anti Tnf Products,13,12,False
+Antagonists Antidotes To Anticoagulants,13,8,False
+Opthalmological Local Anaesthetics,13,13,False
+Specific Anti Rheumatic Agents Systemic,13,7,False
+Low Osmolar Angio Urography,12,9,False
+Anti Flu Drugs,11,0,False
+Ace Inhibitors Statins Fibrate,11,0,False
+Gastro Intestinal Sensorimotor Modulators,11,11,False
+Insulin Analogues Rapid,10,10,False
+Proteinase Inhibitors,10,10,False
+Radiodiagnostic Agents,10,10,False
+Oestrogens Excluding G3 A G3 E G3 F,9,0,False
+Anaesthetics General Inhalation,9,9,False
+Systemic Sulphonamides Excluding Trimethoprim Combinations,8,6,False
+Chloramphenicol And Combinations,7,7,False
+Hyaluronidase,7,7,False
+All Other Non Therapeutic Products,7,7,False
+Cold Preparations Without Anti Infectives,7,7,False
+Direct Factor Xa Inhibitors,6,6,False
+Electrolyte Solutions,6,6,False
+Growth Hormones,6,0,False
+All Other Anti Asthma And Copd Products,6,6,False
+Combination Of Vaccines,6,5,False
+All Other Cardiac Preparations,5,5,False
+Amebicides Gastro,5,3,False
+Specific Immunoglobulins Antibacterial,5,5,False
+Methylcobalamin Plain,5,5,False
+Ocular Antineovascularisation Products,4,3,False
+Opthalmological Diagnostic Agents,4,0,False
+Other Antithrombotic Agents Blood,3,3,False
+Skin Dermal Epidermal Preparations,3,2,False
+Topical Antivirals,3,3,False
+Oral Saline Preparations,3,3,False
+Other Gynaecological Products,3,2,False
+Other Anabolic Agents Systemic,3,3,False
+Lung Surfactants,3,2,False
+Irrigating Solutions,2,2,False
+Liver Extracts And Combinations With B12,2,2,False
+Other Laxatives,2,0,False
+Acth,2,2,False
+Glucagon,2,2,False
+Sweetener,2,2,False
+Homologous Immunologically Active Globulins Intravenous,2,2,False
+Calcium Others,2,2,False
+Human Insulin Premix,1,0,False
+Drugs For Pancreatic Disorder,1,1,False
+Enzyme Combinations,1,1,False
+Tetracyclines And Combinations Gastro,1,1,False
+Allergens,1,1,False
+Expectorants Antitussives Cough Preparations,1,1,False
+Multivitamin With Minerals,1,1,False
+Traditional Antioxidants Multivit Multimineral,1,1,False
