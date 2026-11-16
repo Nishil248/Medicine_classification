@@ -49,10 +49,10 @@ slow heart rate,168,153,True
 confusion,167,127,True
 sweating,164,136,True
 hypoglycemia,163,147,True
-bloating,162,103,True
 anxiety,162,87,True
-eye irritation,159,134,True
+bloating,162,103,True
 edema,159,102,True
+eye irritation,159,134,True
 tremor,153,116,True
 increased potassium level in blood,148,114,True
 restlessness,147,84,True
@@ -62,10 +62,10 @@ chills,129,120,True
 metallic taste,128,81,True
 burning sensation,125,116,True
 flu-like symptoms,124,97,True
-vertigo,122,87,True
-skin peeling,122,106,True
-hives,122,104,True
 back pain,122,93,True
+hives,122,104,True
+skin peeling,122,106,True
+vertigo,122,87,True
 anemia,114,93,True
 dry skin,114,92,True
 irritation,113,99,True
@@ -74,11 +74,11 @@ stinging in the eyes,110,83,True
 watery eyes,104,100,True
 injection site pain,99,82,True
 breathlessness,98,97,True
-lipodystrophy,97,89,True
 eye pain,97,84,True
-erythema,96,82,True
+lipodystrophy,97,89,True
 acne,96,34,True
 agitation,96,73,True
+erythema,96,82,True
 decreased appetite,95,92,True
 nosebleeds,93,64,True
 breast pain,92,79,True
@@ -89,30 +89,30 @@ glucose intolerance,89,62,True
 increased sweating,86,72,True
 upper respiratory tract infection,85,65,True
 sore throat,84,83,True
-increased appetite,81,81,True
 ankle swelling,81,75,True
+increased appetite,81,81,True
 uncoordinated body movements,79,61,True
 breathing problems,78,62,True
-muscle weakness,77,48,True
 increased glucose level in blood,77,37,True
-musculoskeletal pain,76,62,True
+muscle weakness,77,48,True
 abdominal cramps,76,63,True
-impaired coordination,75,71,True
+musculoskeletal pain,76,62,True
 bleeding,75,72,True
+impaired coordination,75,71,True
 nasal congestion,74,69,True
 stinging sensation,74,72,True
 memory impairment,72,59,True
 paresthesia,71,59,True
 increased uric acid level in blood,70,46,True
-eye redness,69,66,True
 application site irritation,69,62,True
+eye redness,69,66,True
 frequent urge to urinate,69,69,True
 mood changes,68,51,True
 stomach cramps,67,63,True
-breast enlargement,66,12,True
 abnormal liver function tests,66,61,True
-uterine contractions,64,24,True
+breast enlargement,66,12,True
 abnormality of voluntary movements,64,64,True
+uterine contractions,64,24,True
 peripheral neuropathy,63,53,True
 respiratory tract infection,62,36,True
 reduction in bone density,60,44,True
@@ -123,26 +123,26 @@ menorrhagia,58,18,True
 runny nose,57,53,True
 thinning of skin,57,23,True
 cramps,56,16,True
-numbness of extremity,56,53,True
 increased blood uric acid,56,50,True
-uterine cramps,55,15,True
-infection following abortion,55,15,True
+numbness of extremity,56,53,True
 impaired concentration,55,51,True
+infection following abortion,55,15,True
+uterine cramps,55,15,True
 cold extremities,54,48,True
 gastrointestinal disturbance,54,42,True
-urinary tract infection,53,40,True
 bone pain,53,51,True
+urinary tract infection,53,40,True
 behavioural changes,52,36,True
 increased blood lipid level,51,30,True
 vaginal discharge,51,51,True
 increased white blood cell count,50,37,True
 decreased libido,49,42,True
-sedation,47,39,True
 hallucination,47,19,True
 increased prolactin level in blood,47,37,True
+sedation,47,39,True
+irregular uterine bleeding,46,46,True
 low sexual desire,46,33,True
 viral infection,46,46,True
-irregular uterine bleeding,46,46,True
 increased bleeding tendency,45,37,True
 arrhythmia,44,40,True
 erectile dysfunction,44,44,True
@@ -151,426 +151,426 @@ decreased potassium level in blood,42,42,True
 muscle stiffness,42,32,True
 pain,42,27,True
 foreign body sensation in eyes,41,39,True
-urinary incontinence,41,41,True
-upper abdominal pain,41,39,True
 mouth sore,41,41,True
-burning sensation in eye,40,28,True
+upper abdominal pain,41,39,True
+urinary incontinence,41,41,True
 abdominal bloating,40,40,True
-eye discomfort,39,33,True
+burning sensation in eye,40,28,True
 altered blood lipid level,39,33,True
+eye discomfort,39,33,True
 nasal inflammation,39,12,True
+abnormal hair growth,38,38,True
+convulsion,38,35,True
 fat in stool,38,38,True
 flatus with discharge,38,38,True
-oily spotting,38,38,True
-abnormal hair growth,38,38,True
-leg cramps,38,38,True
-soft stools,38,38,True
 increased alkaline phospatase level in blood,38,38,True
-convulsion,38,35,True
+leg cramps,38,38,True
+oily spotting,38,38,True
 peripheral edema,38,25,True
+soft stools,38,38,True
 delayed ejaculation,37,27,True
-pain in extremity,36,23,True
-urinary retention,36,26,True
+breast enlargement in male,36,3,True
 cushing syndrome,36,36,True
 facial swelling,36,36,True
-breast enlargement in male,36,3,True
+pain in extremity,36,23,True
+urinary retention,36,26,True
 jaundice,35,32,True
 wheezing,35,35,True
-gastrointestinal discomfort,34,32,True
-electrolyte imbalance,34,13,True
-nasal discomfort,34,34,True
 burning sensation at the site of application,34,24,True
+electrolyte imbalance,34,13,True
+gastrointestinal discomfort,34,32,True
+nasal discomfort,34,34,True
 ejaculation disorder,33,21,True
-vaginal itching,33,2,True
 muscle cramp,33,20,True
+vaginal itching,33,2,True
 decreased calcium level in blood,32,20,True
 kidney damage,32,32,True
 nightmare,32,29,True
-vaginal infection,31,0,True
-injection site redness,31,29,True
-visual impairment,31,26,True
-swelling,31,29,True
 feeling of discomfort,31,28,True
+injection site redness,31,29,True
 limited data available,31,27,True
-impotence,30,20,True
+swelling,31,29,True
+vaginal infection,31,0,True
+visual impairment,31,26,True
 gout flares,30,30,True
-voice change,30,12,True
+impotence,30,20,True
 skin irritation,30,23,True
-increased risk of infection,29,7,True
-hoarseness of voice,29,29,True
+voice change,30,12,True
 decreased blood cells,29,24,True
 dry lips,29,29,True
+hoarseness of voice,29,29,True
+increased risk of infection,29,7,True
 ovarian hyperstimulation syndrome,29,23,True
-sticky stools,28,28,True
-liver damage,28,26,True
-increased levels of blood fat,28,28,True
 increased blood platelets,28,28,True
+increased levels of blood fat,28,28,True
+liver damage,28,26,True
 photophobia,28,21,True
-increased thirst,27,27,True
+sticky stools,28,28,True
 excitement,27,27,True
 eye itching,27,19,True
-infection,27,19,True
 fainting,27,19,True
+increased thirst,27,27,True
+infection,27,19,True
 photosensitivity,27,17,True
-dry nose,26,26,True
 blood in urine,26,18,True
-ototoxicity,25,25,True
-cracked lips,25,25,True
-neuropathy,25,10,True
-muscle tightness,25,25,True
+dry nose,26,26,True
 change in finger nails,25,25,True
-oropharyngeal pain,25,23,True
+cracked lips,25,25,True
 increased lactate dehydrogenase level in blood,25,23,True
+muscle tightness,25,25,True
+neuropathy,25,10,True
+oropharyngeal pain,25,23,True
+ototoxicity,25,25,True
 bruise,24,16,True
 feeling thirsty,24,14,True
 oligospermia,24,24,True
-hypercholesterolemia,23,23,True
-neck pain,23,23,True
 balance disorder,23,16,True
-muscle coordination impaired,23,23,True
 dark colored urine,23,22,True
-hypersensitivity,22,22,True
-blood clots,22,10,True
-urine discoloration,22,22,True
+hypercholesterolemia,23,23,True
+muscle coordination impaired,23,23,True
+neck pain,23,23,True
 accomodation disorder,22,5,True
+blood clots,22,10,True
+hypersensitivity,22,22,True
 nasopharyngitis,22,13,True
 respiratory depression,22,22,True
+urine discoloration,22,22,True
+abnormal dreams,21,16,True
+anorgasmia,21,11,True
+breast discomfort,21,18,True
 dry eye,21,21,True
 gastrointestinal bleeding,21,13,True
-breast discomfort,21,18,True
 lower abdominal pain,21,21,True
-anorgasmia,21,11,True
 seizure,21,1,True
-abnormal dreams,21,16,True
 uterine bleeding,21,21,True
+blisters on skin,20,20,True
+dry cough,20,0,True
+heaviness,20,20,True
+hiccup,20,5,True
+hyperactivity,20,20,True
 peripheral ischemia,20,20,True
 stomach discomfort,20,18,True
 throat pain,20,19,True
-hyperactivity,20,20,True
-dry cough,20,0,True
-hiccup,20,5,True
 vasoconstriction of the extremities,20,20,True
-blisters on skin,20,20,True
-heaviness,20,20,True
-flushing of skin,19,19,False
 dark colored stool,19,12,False
 eye inflammation,19,18,False
+flushing of skin,19,19,False
 memory loss,19,11,False
-jaw pain,18,18,False
 enlarged ovary,18,17,False
+jaw pain,18,18,False
+metrorrhagia,18,17,False
 nasal irritation,18,13,False
 retrograde ejaculation,18,13,False
-metrorrhagia,18,17,False
-nail disorder,17,17,False
-irregular menstrual cycle,17,17,False
-injection site tenderness,17,17,False
 ear discomfort,17,14,False
-fluid retention,16,16,False
-nystagmus,16,15,False
-menstrual disorder,16,14,False
+injection site tenderness,17,17,False
+irregular menstrual cycle,17,17,False
+nail disorder,17,17,False
 chest pain,16,16,False
 common cold,16,14,False
+fluid retention,16,16,False
 foreign body sensation,16,9,False
 increased saliva production,16,2,False
+menstrual disorder,16,14,False
+nystagmus,16,15,False
 slurred speech,16,15,False
-increased sensitivity to light,15,10,False
-glossitis,15,3,False
-flu,15,15,False
-fungal infection of mouth,15,15,False
-prostate enlargement,15,14,False
-increased red blood cells,15,14,False
 chest discomfort,15,15,False
 conjunctival hyperemia,15,10,False
-pharyngolaryngeal pain,15,0,False
 eye disorder,15,15,False
-leg pain,14,2,False
-vaginal inflammation,14,0,False
-extrapyramidal symptoms,14,14,False
-swelling of lymph nodes,14,14,False
-hearing loss,14,9,False
+flu,15,15,False
+fungal infection of mouth,15,15,False
+glossitis,15,3,False
+increased red blood cells,15,14,False
+increased sensitivity to light,15,10,False
+pharyngolaryngeal pain,15,0,False
+prostate enlargement,15,14,False
 burning eyes,14,14,False
+extrapyramidal symptoms,14,14,False
+hearing loss,14,9,False
+leg pain,14,2,False
 salivation,14,13,False
-folic acid deficiency,13,13,False
-tenderness,13,12,False
-bitter taste,13,9,False
-altered libido,13,13,False
-vaginal spotting,13,2,False
-increased sputum production,13,12,False
-vaginal bleeding,13,11,False
-angiedema,13,10,False
-local site pain,13,13,False
-tonic-clonic seizures,13,13,False
-tachycardia,13,13,False
+swelling of lymph nodes,14,14,False
+vaginal inflammation,14,0,False
 abnormal behavior,13,13,False
+altered libido,13,13,False
+angiedema,13,10,False
+bitter taste,13,9,False
+folic acid deficiency,13,13,False
 increased respiratory rate,13,13,False
+increased sputum production,13,12,False
+local site pain,13,13,False
 metabolic disorder,13,13,False
 parkinsonism,13,4,False
-mouth ulcer,12,7,False
-rigors,12,8,False
-itchy scalp,12,12,False
-testicular atrophy,12,12,False
+tachycardia,13,13,False
+tenderness,13,12,False
+tonic-clonic seizures,13,13,False
+vaginal bleeding,13,11,False
+vaginal spotting,13,2,False
 abnormal hair growth on a women face and body,12,12,False
+itchy scalp,12,12,False
+mouth ulcer,12,7,False
 muscle spasm,12,12,False
+rigors,12,8,False
 sinus pain,12,12,False
+testicular atrophy,12,12,False
+abnormal liver enzyme,11,11,False
+anaphylactic reaction,11,8,False
+coordination disorder,11,11,False
+dilatation of pupil,11,11,False
+eye discoloration,11,11,False
+gallstones,11,11,False
+hemiparesis,11,11,False
+mood swings,11,11,False
+protein in urine,11,11,False
+ringing in ear,11,6,False
 skin discoloration,11,11,False
 skin reaction,11,9,False
-abnormal liver enzyme,11,11,False
-gallstones,11,11,False
-dilatation of pupil,11,11,False
-mood swings,11,11,False
-ringing in ear,11,6,False
-eye discoloration,11,11,False
-hemiparesis,11,11,False
-anaphylactic reaction,11,8,False
-protein in urine,11,11,False
-coordination disorder,11,11,False
 akathisia,10,6,False
 dryness,10,10,False
-thickened respiratory tract secretions,10,7,False
 renal injury,10,10,False
 sleep disorder,10,3,False
+thickened respiratory tract secretions,10,7,False
+blister,9,9,False
+blisters on fingers/feet,9,9,False
+decreased cardiac function,9,0,False
 decreased cholesterol level in blood,9,9,False
 decreased sodium level in blood,9,0,False
-slow growth in children and teenagers,9,9,False
 hormone imbalance,9,9,False
-sneezing,9,9,False
-blisters on fingers/feet,9,9,False
 increased bilirubin in the blood,9,7,False
-unusual crying,9,7,False
-blister,9,9,False
-decreased cardiac function,9,0,False
 ischemia,9,0,False
-hepatitis,8,8,False
+slow growth in children and teenagers,9,9,False
+sneezing,9,9,False
+unusual crying,9,7,False
 gastrointesinal symptoms,8,8,False
-mucosal inflammation,8,1,False
-withdrawal symptoms,8,8,False
-renal impairment,8,8,False
 gout,8,5,False
+hepatitis,8,8,False
 high grade fever,8,8,False
 hydrodipsomania,8,0,False
-shivering,8,8,False
-vaginal burning sensation,8,5,False
 increased triglyceride level in blood,8,7,False
 lethargy,8,8,False
+mucosal inflammation,8,1,False
+renal impairment,8,8,False
+shivering,8,8,False
 skin eruptions,8,8,False
-painful blisters on hands and feet,7,7,False
-unsteadiness,7,4,False
-aggressive behavior,7,7,False
-feeling sick,7,2,False
-bleeding under the skin,7,7,False
-feeling hot,7,7,False
-irregular heartbeats,7,7,False
+vaginal burning sensation,8,5,False
+withdrawal symptoms,8,8,False
 absence of menstrual periods,7,7,False
+aggressive behavior,7,7,False
+bleeding under the skin,7,7,False
 decreased hemoglobin level in blood,7,7,False
 drug withdrawal syndrome,7,7,False
+feeling hot,7,7,False
+feeling sick,7,2,False
+irregular heartbeats,7,7,False
+painful blisters on hands and feet,7,7,False
 stomach inflammation,7,7,False
-cyanosis,6,6,False
-injection site inflammation,6,1,False
-irritation of ear,6,4,False
+unsteadiness,7,4,False
 altered vision,6,6,False
-injection site swelling,6,6,False
-sore tongue,6,6,False
-nocturia,6,6,False
-placental retention,6,6,False
-dehydration,6,6,False
 anal irritation,6,6,False
+cyanosis,6,6,False
+dehydration,6,6,False
+difficulty in paying attention,6,2,False
+injection site inflammation,6,1,False
+injection site swelling,6,6,False
+irritation of ear,6,4,False
+neurotoxicity,6,0,False
+nocturia,6,6,False
 numbness,6,6,False
 osteoporosis,6,0,False
+placental retention,6,6,False
 skin erosion,6,6,False
-neurotoxicity,6,0,False
-difficulty in paying attention,6,2,False
-febrile neutropenia,5,2,False
-infusion reaction,5,4,False
+sore tongue,6,6,False
+abnormal kidney function test,5,0,False
 acute toxicity,5,5,False
+anorgasmia in women,5,5,False
+chalky taste,5,5,False
+difficulty in swallowing,5,3,False
+ecchymosis,5,5,False
+eye discharge,5,4,False
 eyelash changes,5,0,False
+febrile neutropenia,5,2,False
+frequent and excessive erections of penis,5,5,False
+hematoma,5,5,False
+increased intraocular pressure,5,4,False
+induration,5,4,False
+infusion reaction,5,4,False
+injection site hematoma,5,5,False
 injection site soreness,5,5,False
 irritability,5,5,False
-peyronie disease,5,5,False
-penile pain,5,5,False
 penile disorder,5,5,False
-abnormal kidney function test,5,0,False
-eye discharge,5,4,False
-frequent and excessive erections of penis,5,5,False
-chalky taste,5,5,False
-induration,5,4,False
-anorgasmia in women,5,5,False
-speech disorder,5,5,False
-hematoma,5,5,False
-injection site hematoma,5,5,False
-ecchymosis,5,5,False
-difficulty in swallowing,5,3,False
+penile pain,5,5,False
+peyronie disease,5,5,False
 sleep disturbance,5,5,False
-increased intraocular pressure,5,4,False
-paralysis,4,1,False
-conjunctival hemorrhage,4,3,False
-feeling of fullness,4,4,False
-sinus infection,4,4,False
-excessive salivation,4,4,False
-swelling of hands,4,4,False
-increased uterine contractions,4,4,False
-fetal distress,4,4,False
-thrombophlebitis,4,4,False
-interstitial pneumonia,4,0,False
-nail discoloration,4,0,False
-pulmonary fibrosis,4,0,False
+speech disorder,5,5,False
+abnormal vision,4,3,False
+allergy,4,3,False
+altered blood sugar level,4,4,False
 color blindness,4,0,False
-scratch dermatitis,4,0,False
-skin pigmentation,4,0,False
+conjunctival hemorrhage,4,3,False
+excessive salivation,4,4,False
+feeling of fullness,4,4,False
+feet swelling,4,4,False
+fetal distress,4,4,False
 gastrointestinal inflammation,4,4,False
+hair discoloration,4,4,False
+increased uterine contractions,4,4,False
+inflammation of the nose,4,4,False
+influenza like syndrome,4,4,False
+interstitial pneumonia,4,0,False
 low energy,4,4,False
 muscle twitching,4,4,False
-inflammation of the nose,4,4,False
-hair discoloration,4,4,False
-altered blood sugar level,4,4,False
-allergy,4,3,False
-feet swelling,4,4,False
+nail discoloration,4,0,False
 nerve pain,4,4,False
 numbed emotions,4,4,False
-tingling,4,4,False
 pale red skin,4,4,False
-abnormal vision,4,3,False
+paralysis,4,1,False
+pulmonary fibrosis,4,0,False
+scratch dermatitis,4,0,False
+sinus infection,4,4,False
+skin pigmentation,4,0,False
+swelling of hands,4,4,False
+thrombophlebitis,4,4,False
+tingling,4,4,False
 yawning,4,4,False
-influenza like syndrome,4,4,False
-pelvic pain,3,3,False
-gastro-esophageal reflux disease,3,3,False
-ulcer,3,0,False
-pulmonary hypertension,3,3,False
-altered frequency of urination,3,3,False
-staining of teeth,3,3,False
-fungal infection of vagina,3,3,False
-vasodilation,3,3,False
 abnormal hair texture,3,3,False
-disorientation,3,3,False
-liver toxicity,3,3,False
-injection site stiffness,3,3,False
-rectal discomfort,3,3,False
-skin ulcer,3,3,False
-skin flakes,3,3,False
-oily skin,3,3,False
-throat irritation,3,3,False
-nephrotic syndrome,3,3,False
-meningitis,3,0,False
-soreness,3,3,False
-blocked nose,3,0,False
-dystonia,3,3,False
+altered frequency of urination,3,3,False
 blockade of portal blood vessels,3,3,False
-nasal dryness,3,3,False
-joint swelling,3,3,False
+blocked nose,3,0,False
 bone marrow suppression,3,3,False
-rectal bleeding,3,3,False
-stiffness of face,3,3,False
-portal vein fibrosis,3,3,False
+disorientation,3,3,False
 dry hair,3,3,False
+dystonia,3,3,False
+fungal infection of vagina,3,3,False
+gastro-esophageal reflux disease,3,3,False
 hepatobiliary disorder,3,3,False
-ocular hyperemia,2,1,False
-heart failure,2,0,False
+injection site stiffness,3,3,False
+joint swelling,3,3,False
+liver toxicity,3,3,False
+meningitis,3,0,False
+nasal dryness,3,3,False
+nephrotic syndrome,3,3,False
+oily skin,3,3,False
+pelvic pain,3,3,False
+portal vein fibrosis,3,3,False
+pulmonary hypertension,3,3,False
+rectal bleeding,3,3,False
+rectal discomfort,3,3,False
+skin flakes,3,3,False
+skin ulcer,3,3,False
+soreness,3,3,False
+staining of teeth,3,3,False
+stiffness of face,3,3,False
+throat irritation,3,3,False
+ulcer,3,0,False
+vasodilation,3,3,False
 aggravation of asthma,2,0,False
-cns toxicity,2,0,False
-darkening of eyelashes,2,2,False
-application site pain,2,2,False
-lip inflammation,2,2,False
-inflammation of the rectum,2,2,False
-feeling of cold,2,2,False
-increased blood urea,2,0,False
-brain hemorrhage,2,2,False
-chronic lung disease,2,2,False
-stiffness,2,0,False
-decreased copper level,2,2,False
-corneal inflammation,2,2,False
 airway inflammation,2,0,False
-worsening of a pre-existing breathing problem,2,2,False
-fungal infection,2,0,False
-trembling,2,2,False
-genital fungal infection,2,2,False
-hypoxia,2,2,False
-pnemothorax,2,2,False
-change in color of iris,2,2,False
-increased production of urine,2,0,False
-drug-induced lupus syndrome,2,2,False
-skin burn,2,2,False
-tightness sensation,2,2,False
 altered walking,2,1,False
-tingling sensation of extremity,2,2,False
-impaired judgment,2,2,False
-skin atrophy,2,2,False
-dermatitis,2,1,False
-endometrial hyperplasia,2,2,False
+application site pain,2,2,False
 application site redness,2,2,False
+brain hemorrhage,2,2,False
 bronchitis,2,2,False
-genital itching,2,2,False
-walking difficulties,2,2,False
-changes in skin color,2,2,False
-facial hair growth,2,0,False
-ovarian cysts,2,2,False
-nodules,2,2,False
-infusion site inflammation,2,2,False
-cervical thickening,2,2,False
 bronchoconstriction,2,2,False
+cervical thickening,2,2,False
+change in color of iris,2,2,False
+changes in skin color,2,2,False
+chronic lung disease,2,2,False
+cns toxicity,2,0,False
+corneal inflammation,2,2,False
+darkening of eyelashes,2,2,False
+decreased copper level,2,2,False
+dermatitis,2,1,False
+drug-induced lupus syndrome,2,2,False
+endometrial hyperplasia,2,2,False
 excessive hair growth on face,2,2,False
-acne-like rash,1,1,False
-sleeping for unusually long periods,1,1,False
-endotracheal tube blockade,1,0,False
-increased calcium level in blood,1,0,False
-increased calcium in urine,1,0,False
-burning sensation in throat,1,1,False
-generalized tonic-clonic seizure,1,1,False
-superficial keratitis,1,1,False
-eye infection,1,1,False
-uveitis,1,1,False
-gastric irritation,1,1,False
-punctate keratitis,1,0,False
-decreased sperm count,1,1,False
-increased transaminase level in blood,1,1,False
-ear pain,1,0,False
-intestinal ulcer,1,1,False
-cataract,1,0,False
-corneal edema,1,0,False
-eye floaters,1,0,False
-pulmonary hemorrhage,1,0,False
-gum irritation,1,1,False
-exhaustion,1,1,False
-chest tightness,1,1,False
-stomach irritation,1,1,False
-herpes virus infection,1,1,False
-excessive thirst,1,1,False
-reduced sweating,1,1,False
-irregular vaginal bleeding,1,1,False
-loss of accommodation,1,1,False
-swelling of breast in male,1,1,False
-respiratory disorder,1,1,False
-reduce bronchial secretion,1,1,False
-bone disorder,1,1,False
-application site burning,1,1,False
-liver disorder,1,1,False
-hypotonia,1,1,False
-muscle damage,1,0,False
-psychomotor impairment,1,1,False
-sexual dysfunction,1,1,False
-polyuria,1,1,False
-goiter,1,1,False
-drooling,1,1,False
-hangover,1,1,False
-myelosuppression,1,0,False
-vaginal irritation,1,1,False
-agranulocytosis,1,0,False
-coating on tongue,1,1,False
-skin staining,1,1,False
-increased hair growth,1,0,False
-numbness in mouth,1,1,False
-tongue pain,1,1,False
-serum sickness,1,1,False
-shock,1,1,False
-decreased pulmonary function,1,1,False
-cold sores,1,1,False
-renal dysfunction,1,0,False
-tingling sensation,1,1,False
-bleeding disorder,1,1,False
-ecg changes,1,1,False
-deafness,1,1,False
-eyelid swelling,1,1,False
-allergic reaction in eye,1,0,False
-fluid overload,1,1,False
-change in color of hair,1,1,False
+facial hair growth,2,0,False
+feeling of cold,2,2,False
+fungal infection,2,0,False
+genital fungal infection,2,2,False
+genital itching,2,2,False
+heart failure,2,0,False
+hypoxia,2,2,False
+impaired judgment,2,2,False
+increased blood urea,2,0,False
+increased production of urine,2,0,False
+inflammation of the rectum,2,2,False
+infusion site inflammation,2,2,False
+lip inflammation,2,2,False
+nodules,2,2,False
+ocular hyperemia,2,1,False
+ovarian cysts,2,2,False
+pnemothorax,2,2,False
+skin atrophy,2,2,False
+skin burn,2,2,False
+stiffness,2,0,False
+tightness sensation,2,2,False
+tingling sensation of extremity,2,2,False
+trembling,2,2,False
+walking difficulties,2,2,False
+worsening of a pre-existing breathing problem,2,2,False
 abnormal skin pigmentation,1,1,False
-tumor pain,1,1,False
+acne-like rash,1,1,False
+agranulocytosis,1,0,False
+allergic reaction in eye,1,0,False
+application site burning,1,1,False
+bleeding disorder,1,1,False
+bone disorder,1,1,False
+burning sensation in throat,1,1,False
+cataract,1,0,False
+change in color of hair,1,1,False
+chest tightness,1,1,False
+coating on tongue,1,1,False
+cold sores,1,1,False
+corneal edema,1,0,False
+deafness,1,1,False
+decreased pulmonary function,1,1,False
+decreased sperm count,1,1,False
+drooling,1,1,False
+ear pain,1,0,False
+ecg changes,1,1,False
+endotracheal tube blockade,1,0,False
+excessive thirst,1,1,False
+exhaustion,1,1,False
+eye floaters,1,0,False
+eye infection,1,1,False
+eyelid swelling,1,1,False
+fluid overload,1,1,False
+gastric irritation,1,1,False
+generalized tonic-clonic seizure,1,1,False
+goiter,1,1,False
+gum irritation,1,1,False
+hangover,1,1,False
+herpes virus infection,1,1,False
+hypotonia,1,1,False
+increased calcium in urine,1,0,False
+increased calcium level in blood,1,0,False
+increased hair growth,1,0,False
 increased phosphate level in blood,1,0,False
+increased transaminase level in blood,1,1,False
+intestinal ulcer,1,1,False
+irregular vaginal bleeding,1,1,False
+liver disorder,1,1,False
+loss of accommodation,1,1,False
+muscle damage,1,0,False
+myelosuppression,1,0,False
+numbness in mouth,1,1,False
+polyuria,1,1,False
+psychomotor impairment,1,1,False
+pulmonary hemorrhage,1,0,False
+punctate keratitis,1,0,False
+reduce bronchial secretion,1,1,False
+reduced sweating,1,1,False
+renal dysfunction,1,0,False
+respiratory disorder,1,1,False
+serum sickness,1,1,False
+sexual dysfunction,1,1,False
+shock,1,1,False
+skin staining,1,1,False
+sleeping for unusually long periods,1,1,False
+stomach irritation,1,1,False
+superficial keratitis,1,1,False
+swelling of breast in male,1,1,False
+tingling sensation,1,1,False
+tongue pain,1,1,False
+tumor pain,1,1,False
+uveitis,1,1,False
+vaginal irritation,1,1,False

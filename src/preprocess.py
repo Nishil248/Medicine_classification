@@ -539,7 +539,7 @@ def run(input_path: Path, out_dir: Path, report_path: Path) -> pd.DataFrame:
     pd.DataFrame(
         [(l, se_all[l], se_dev.get(l, 0), l in frequent) for l in se_all],
         columns=["label", "count_all", "count_dev", "modelled"],
-    ).sort_values("count_all", ascending=False).to_csv(out_dir / "side_effect_vocab.csv", index=False)
+    ).sort_values(["count_all", "label"], ascending=[False, True]).to_csv(out_dir / "side_effect_vocab.csv", index=False)
 
     pd.DataFrame({
         "category": cat_counts_all.index,
@@ -554,7 +554,7 @@ def run(input_path: Path, out_dir: Path, report_path: Path) -> pd.DataFrame:
          "price", "side_effect_labels"]
     ].assign(check_ok="", notes="").to_csv(out_dir / "manual_check_sample.csv", index=False)
 
-    with open(out_dir / "preprocessing_log.json", "w") as f:
+    with open(out_dir / "preprocessing_log.json", "w", encoding="utf-8") as f:
         json.dump(log, f, indent=2, default=lambda o: o.item() if hasattr(o, "item") else str(o))
     write_report(log, report_path)
     return clean
@@ -642,7 +642,7 @@ Drug interactions are an empty list for most products and are not used by any ta
 - `manual_check_sample.csv` — 100 random rows for the manual label check (proposal, risk ii).
 - `preprocessing_log.json` — every number in this report.
 """
-    path.write_text(md)
+    path.write_text(md, encoding="utf-8")
 
 
 if __name__ == "__main__":
