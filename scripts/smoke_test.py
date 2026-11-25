@@ -15,7 +15,8 @@ from sklearn.metrics import f1_score, mean_absolute_error
 from sklearn.multiclass import OneVsRestClassifier
 from sklearn.pipeline import Pipeline
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.stdout.reconfigure(encoding="utf-8")  # Windows consoles default to cp1252, which lacks ₹
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from src.features import build_preprocessor, fit_label_binarizer, fold_indices, load_clean, task_frame  # noqa: E402
 
 df = load_clean()
