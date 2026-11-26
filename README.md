@@ -51,6 +51,22 @@ See `reports/preprocessing_report.md` for the full details.
 | `task1_keep`, `task2_keep`, `task3_keep` | rows usable for each task |
 | `price_outlier`, `near_dup_name`, `n_price_versions` | quality flags |
 
+## Feature sets
+`build_preprocessor(task, feature_set="base" | "extended")` in `src/features.py`.
+`extended` adds ingredient-name character n-grams (drug-class stems such as -olol, -pril,
+-floxacin), strength-unit flags, dosage form (tasks 1–2) and manufacturer target/frequency
+encoding (task 3). Grouped 5-fold dev CV, same models as the smoke test
+(`python scripts/compare_features.py`, results in `reports/feature_comparison.json`):
+
+| Task | Metric | base | extended |
+|---|---|---|---|
+| 1 category | macro-F1 ↑ | 0.414 ± 0.027 | **0.468 ± 0.032** |
+| 2 side effects | micro-F1 ↑ | 0.412 ± 0.023 | **0.445 ± 0.024** |
+| 3 price | MAE ₹ ↓ | 820.8 ± 458.0 | **758.0 ± 454.0** |
+
+`extended` is better on every fold of every task. Task 1 `extended` also uses composition,
+not only description text.
+
 ## Leakage rules
 - Everything fitted on inputs (TF-IDF, manufacturer grouping, ingredient vocabulary, scaling) is in
   `src/features.py` and goes inside a scikit-learn `Pipeline`, so it is re-fitted on each training fold.

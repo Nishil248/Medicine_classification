@@ -34,6 +34,7 @@ from sklearn.base import BaseEstimator, TransformerMixin
 from sklearn.compose import ColumnTransformer
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.impute import SimpleImputer
+from sklearn.model_selection import KFold
 from sklearn.pipeline import Pipeline, make_pipeline
 from sklearn.preprocessing import (FunctionTransformer, MultiLabelBinarizer, OneHotEncoder, StandardScaler,
                                    TargetEncoder)
@@ -264,7 +265,8 @@ def engineered_block(task: int):
         # Brand premium: mean log-price per manufacturer. TargetEncoder cross-fits inside
         # fit_transform, so a training row never sees its own target.
         blocks += [
-            ("manufacturer_te", make_pipeline(TargetEncoder(target_type="continuous", random_state=0),
+            ("manufacturer_te", make_pipeline(TargetEncoder(target_type="continuous",
+                                                            cv=KFold(5, shuffle=True, random_state=0)),
                                               StandardScaler()), ["manufacturer_key"]),
             ("manufacturer_size", make_pipeline(FrequencyEncoder(), StandardScaler()), ["manufacturer_key"]),
         ]
