@@ -23,6 +23,7 @@ Leakage rules from the proposal are enforced by `build_preprocessor`:
 
 from __future__ import annotations
 
+import re
 from collections import Counter
 from pathlib import Path
 
@@ -34,7 +35,8 @@ from sklearn.compose import ColumnTransformer
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.impute import SimpleImputer
 from sklearn.pipeline import Pipeline, make_pipeline
-from sklearn.preprocessing import FunctionTransformer, MultiLabelBinarizer, OneHotEncoder, StandardScaler
+from sklearn.preprocessing import (FunctionTransformer, MultiLabelBinarizer, OneHotEncoder, StandardScaler,
+                                   TargetEncoder)
 
 LIST_SEP = "|"
 DEFAULT_PATH = Path(__file__).resolve().parents[1] / "data" / "processed" / "medicine_clean.csv"
@@ -103,7 +105,9 @@ class FrequentCategoryGrouper(BaseEstimator, TransformerMixin):
         return col.where(col.isin(self.keep_), self.other).to_frame()
 
     def get_feature_names_out(self, input_features=None):
-        return np.array(["grouped"])
+        # Must match the column name transform() emits, or a following encoder's
+        # get_feature_names_out() raises "input_features is not equal to feature_names_in_".
+        return np.asarray(input_features if input_features is not None else ["grouped"], dtype=object)
 
 
 class MultiHotList(BaseEstimator, TransformerMixin):
@@ -145,8 +149,73 @@ def _as_series(X) -> pd.Series:
     return pd.Series(np.asarray(X).ravel()).astype(str)
 
 
+class FrequencyEncoder(BaseEstimator, TransformerMixin):
+    """log(1 + count of the value in the training fold); unseen values get 0.
+    For manufacturers this is portfolio size, a proxy for large vs small brands."""
+
+    def fit(self, X, y=None):
+        self.counts_ = _as_series(X).value_counts().to_dict()
+        return self
+
+    def transform(self, X):
+        col = _as_series(X)
+        return np.log1p(col.map(self.counts_).fillna(0).to_numpy(dtype=float)).reshape(-1, 1)
+
+    def get_feature_names_out(self, input_features=None):
+        return np.array(["log_count"])
+
+
 def _log1p(x):
     return np.log1p(np.asarray(x, dtype=float))
+
+
+# Strength units, collapsed to a small fixed set. Deterministic per row (no fitting).
+# Units say a lot that the drug name does not: % w/w -> cream/ointment, % w/v -> drops,
+# iu -> insulin/vitamins/vaccines, spores -> probiotics, "/ml" -> liquids.
+UNIT_GROUPS = ["mg", "mcg", "g", "iu", "pct_wv", "pct_ww", "pct", "per_volume", "spores", "other_unit", "no_strength"]
+_UNIT_RE = re.compile(r"=\s*[\d.]+\s*([a-z%/]+)")
+
+
+def _unit_group(u: str) -> str:
+    if "spores" in u:
+        return "spores"
+    if u.startswith("%"):
+        return {"%w/v": "pct_wv", "%w/w": "pct_ww"}.get(u, "pct")
+    if "/" in u:
+        return "per_volume"
+    if "iu" in u or u in {"unit", "au", "cu", "lf", "ccid"}:
+        return "iu"
+    return u if u in {"mg", "mcg", "g"} else "other_unit"
+
+
+def _strength_units(X) -> np.ndarray:
+    col = _as_series(X)
+    out = np.zeros((len(col), len(UNIT_GROUPS)), dtype=np.float32)
+    idx = {g: i for i, g in enumerate(UNIT_GROUPS)}
+    for r, s in enumerate(col):
+        units = _UNIT_RE.findall(s.lower()) if s and s != "nan" else []
+        for u in units or ["no_strength"]:
+            out[r, idx["no_strength" if u == "no_strength" else _unit_group(u)]] = 1.0
+    return out
+
+
+def strength_units():
+    return FunctionTransformer(_strength_units, feature_names_out=lambda *_: np.array([f"unit={g}" for g in UNIT_GROUPS]))
+
+
+def _ingredients_as_text(X):
+    return _as_series(X).str.replace(LIST_SEP, " ", regex=False).replace("nan", "")
+
+
+def ingredient_stems(min_df: int = 2):
+    """Character n-grams of the base ingredient names. Drug names share class stems
+    (-olol beta blockers, -pril ACE inhibitors, -floxacin quinolones, -azole antifungals,
+    -statin, -cillin, ...), so this still works for ingredients never seen in training,
+    which is most of what the grouped split tests."""
+    return make_pipeline(
+        FunctionTransformer(_ingredients_as_text, feature_names_out="one-to-one"),
+        TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5), min_df=min_df, sublinear_tf=True),
+    )
 
 
 # ----------------------------------------------------------------------------
@@ -182,13 +251,37 @@ def product_block(min_manufacturer_count: int = 20):
     ]
 
 
+def engineered_block(task: int):
+    """Extra features for feature_set='extended'. All stateless or fitted on the training fold."""
+    blocks = [
+        ("ingredient_stems", ingredient_stems(), ["ingredient_bases"]),
+        ("strength_units", strength_units(), ["strengths"]),
+    ]
+    if task in (1, 2):  # task 3 already has dosage form in product_block
+        blocks.append(("dosage_form", OneHotEncoder(handle_unknown="ignore", min_frequency=5),
+                       ["dosage_form", "modified_release"]))
+    if task == 3:
+        # Brand premium: mean log-price per manufacturer. TargetEncoder cross-fits inside
+        # fit_transform, so a training row never sees its own target.
+        blocks += [
+            ("manufacturer_te", make_pipeline(TargetEncoder(target_type="continuous", random_state=0),
+                                              StandardScaler()), ["manufacturer_key"]),
+            ("manufacturer_size", make_pipeline(FrequencyEncoder(), StandardScaler()), ["manufacturer_key"]),
+        ]
+    return blocks
+
+
 def build_preprocessor(task: int, analyzer: str = "word", ngram_range=(1, 2), min_df: int = 2,
-                       min_manufacturer_count: int = 20) -> ColumnTransformer:
+                       min_manufacturer_count: int = 20, feature_set: str = "base") -> ColumnTransformer:
     """ColumnTransformer for one task. Every part is fitted on the training fold only.
 
     Task 1 (category):   TF-IDF of `desc_clean`.
     Task 2 (side effects): TF-IDF of `desc_no_se` + composition features.
     Task 3 (price):      composition + dosage form + manufacturer + category (no description).
+
+    feature_set='extended' adds `engineered_block(task)`: ingredient-name character
+    n-grams, strength units, dosage form (tasks 1-2) and manufacturer target/frequency
+    encoding (task 3). 'base' reproduces the original features exactly.
     """
     if task == 1:
         blocks = [("text", text_tfidf(analyzer, ngram_range, min_df), "desc_clean")]
@@ -200,6 +293,10 @@ def build_preprocessor(task: int, analyzer: str = "word", ngram_range=(1, 2), mi
         ]
     else:
         raise ValueError("task must be 1, 2 or 3")
+    if feature_set == "extended":
+        blocks += engineered_block(task)
+    elif feature_set != "base":
+        raise ValueError("feature_set must be 'base' or 'extended'")
     return ColumnTransformer(blocks, remainder="drop", sparse_threshold=1.0)
 
 
