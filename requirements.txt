@@ -1,5 +1,7 @@
-pandas>=2.0
-numpy>=1.24
-scikit-learn>=1.3
-scipy>=1.10
-matplotlib>=3.8
+# Exact versions every result in reports/ was produced with (Python 3.11.7).
+# Other versions may change the last decimals of the outputs, or break TargetEncoder(cv=...).
+pandas==3.1.1
+numpy==2.4.6
+scikit-learn==1.9.1
+scipy==1.17.1
+matplotlib==3.11.2

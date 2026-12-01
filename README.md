@@ -4,23 +4,69 @@ DS 9000 group project (Western University): therapeutic-category classification,
 multi-label side-effect prediction and price modelling on the Kaggle
 [Indian Medicine Data](https://www.kaggle.com/datasets/mohneesh7/indian-medicine-data) catalogue.
 
+## Results (grouped test split)
+Test ingredient groups never appear in training, so these estimate performance on medicines
+with new ingredients. The random-split column is the same model on a product-level random split.
+
+| Task | Selected model | Grouped test | Random split | Baseline (grouped) |
+|---|---|---|---|---|
+| 1 category (184 classes) | Linear SVM, C = 0.3 | **macro-F1 0.542** (accuracy 0.560) | 0.970 | 0.000 (majority class) |
+| 2 side effects (253 labels) | One-vs-rest linear SVM, C = 0.3, threshold −0.3 | **micro-F1 0.593** (macro-F1 0.325) | 0.957 | 0.340 (top-k frequent labels) |
+| 3 price | Ridge, α = 3, on log price | **MAE 0.729 log, R² 0.459** (median error ₹58) | R² 0.788 | MAE 0.963 (category median) |
+
+- **Leakage:** a random split overstates every task by 0.33–0.43, because near-identical
+  products with the same ingredients land on both sides of the split.
+- **Task 1** errors come in whole ingredient groups (entirely-wrong groups hold 89% of the
+  misclassified products), and a few categories have almost no dev products under the grouped split.
+- **Task 2** F1 rises with label frequency; rare side effects drive the low macro-F1.
+- **Task 3** predictions are pulled toward the middle: cheap products are over-predicted,
+  expensive specialty injectables strongly under-predicted.
+
+Details: `reports/model_selection.md` (CV for every candidate), `reports/final_results.md`
+(test scores), `reports/error_analysis.md` and `reports/figures/`.
+
+![Grouped vs random split](reports/figures/fig1_leakage_grouped_vs_random.png)
+
 ## Layout
 ```
-data/raw/medicine_data.csv         # Kaggle file (not committed, 354 MB; download and place here)
-data/processed/medicine_clean.csv  # one row per product, output of preprocess.py
-data/processed/*.csv / *.json      # label counts, category counts, manual-check sample, log
-reports/preprocessing_report.md    # what each step did, with all counts
-src/preprocess.py                  # deterministic cleaning + splits (proposal steps i–vi)
-src/features.py                    # transformers fitted inside each training fold
-scripts/smoke_test.py              # sanity checks + one quick model per task
+data/raw/medicine_data.csv           # Kaggle file (not committed, 354 MB; download and place here)
+data/processed/medicine_clean.csv    # one row per product, output of preprocess.py
+data/processed/*.csv / *.json        # label counts, category counts, manual-check sample, log
+src/preprocess.py                    # deterministic cleaning + splits (proposal steps i–vi)
+src/features.py                      # transformers fitted inside each training fold
+src/modeling.py                      # candidate models, baselines and metrics
+scripts/smoke_test.py                # sanity checks + one quick model per task
+scripts/compare_features.py          # base vs extended features (grouped CV)
+scripts/select_models.py             # model selection (grouped CV, dev rows only)
+scripts/final_eval.py                # one-off test evaluation (guarded by a flag)
+scripts/error_analysis.py            # error analysis tables and figures
+reports/preprocessing_report.md      # what each preprocessing step did, with all counts
+reports/feature_comparison.json      # feature-set comparison
+reports/model_selection.{md,json}    # every candidate, every fold
+reports/selected_models.json         # best configuration per task
+reports/final_results.{md,json}      # test scores (grouped and random split)
+reports/test_predictions_task*.csv   # per-product grouped test predictions
+reports/error_analysis.md            # error analysis
+reports/figures/                     # report figures
 ```
 
 ## Reproduce
+Python 3.11; `requirements.txt` pins the exact package versions used for every result.
+Run from the repo root, in this order:
 ```bash
+python -m venv .venv
+.venv\Scripts\activate                             # Windows (macOS/Linux: source .venv/bin/activate)
 pip install -r requirements.txt
-python src/preprocess.py           # ~5 s
-python scripts/smoke_test.py       # ~5 min, optional
+
+python src/preprocess.py                           # ~5 s
+python scripts/smoke_test.py                       # ~10 min, optional sanity check
+python scripts/compare_features.py                 # ~15 min, base vs extended features
+python scripts/select_models.py                    # ~20 min, writes reports/selected_models.json
+python scripts/final_eval.py --i-am-done-tuning    # ~5 min, touches the test split
+python scripts/error_analysis.py                   # seconds, tables + figures
 ```
+Times are for a laptop CPU. The test split has already been evaluated once; changing models
+or features after looking at `final_results.md` makes the test estimate optimistic.
 
 ## Key facts after pre-processing
 - 195,605 raw rows → **7,494 unique products** (187,960 exact duplicates; 151 rows differing only in price collapsed).
@@ -72,6 +118,8 @@ not only description text.
   `src/features.py` and goes inside a scikit-learn `Pipeline`, so it is re-fitted on each training fold.
 - Task 2 uses `desc_no_se`, never `desc_clean` or the side-effect column.
 - Task 3 uses no description text.
-- Do not touch rows with `split == "test"` until final evaluation.
+- Rows with `split == "test"` are used only by `scripts/final_eval.py`, which has been run once.
+- Model selection (`select_models.py`) uses grouped CV on dev rows only; task 2 thresholds and
+  all hyperparameters were chosen there.
 
 Catalogue side-effect lists are not verified clinical data; nothing here is medical advice.
