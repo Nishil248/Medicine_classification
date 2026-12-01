@@ -1,0 +1,158 @@
+{
+  "task1": [
+    {
+      "role": "selected",
+      "model": "linear_svm",
+      "params": {
+        "C": 0.3
+      },
+      "split": "grouped",
+      "n_test": 1404,
+      "macro_f1": 0.5418734381957063,
+      "weighted_f1": 0.5209179168441287,
+      "accuracy": 0.5598290598290598
+    },
+    {
+      "role": "selected",
+      "model": "linear_svm",
+      "params": {
+        "C": 0.3
+      },
+      "split": "random",
+      "n_test": 1381,
+      "macro_f1": 0.9699152488402969,
+      "weighted_f1": 0.9734572270647518,
+      "accuracy": 0.9739319333816076
+    },
+    {
+      "role": "baseline",
+      "model": "majority",
+      "params": {},
+      "split": "grouped",
+      "n_test": 1404,
+      "macro_f1": 0.0,
+      "weighted_f1": 0.0,
+      "accuracy": 0.0
+    },
+    {
+      "role": "baseline",
+      "model": "majority",
+      "params": {},
+      "split": "random",
+      "n_test": 1381,
+      "macro_f1": 1.5718821717124084e-05,
+      "weighted_f1": 4.1886505372206104e-06,
+      "accuracy": 0.001448225923244026
+    }
+  ],
+  "task2": [
+    {
+      "role": "selected",
+      "model": "ovr_linear_svm",
+      "params": {
+        "C": 0.3,
+        "threshold": -0.3
+      },
+      "split": "grouped",
+      "n_test": 1496,
+      "micro_f1": 0.5932369517275178,
+      "macro_f1": 0.3252160979432303,
+      "samples_f1": 0.5012093935017785,
+      "micro_precision": 0.6398837055636316,
+      "micro_recall": 0.5529290853031861
+    },
+    {
+      "role": "selected",
+      "model": "ovr_linear_svm",
+      "params": {
+        "C": 0.3,
+        "threshold": -0.3
+      },
+      "split": "random",
+      "n_test": 1487,
+      "micro_f1": 0.9567705796395519,
+      "macro_f1": 0.9505960153661457,
+      "samples_f1": 0.9440146478726088,
+      "micro_precision": 0.952710076391415,
+      "micro_recall": 0.9608658432187844
+    },
+    {
+      "role": "baseline",
+      "model": "top_k_frequent",
+      "params": {},
+      "split": "grouped",
+      "n_test": 1496,
+      "micro_f1": 0.3400874545790479,
+      "macro_f1": 0.010523459990113797,
+      "samples_f1": 0.3109986482797053,
+      "micro_precision": 0.36911764705882355,
+      "micro_recall": 0.3152906246431426
+    },
+    {
+      "role": "baseline",
+      "model": "top_k_frequent",
+      "params": {},
+      "split": "random",
+      "n_test": 1487,
+      "micro_f1": 0.3075839098129644,
+      "macro_f1": 0.009525938856041015,
+      "samples_f1": 0.27975248072014164,
+      "micro_precision": 0.3229320780094149,
+      "micro_recall": 0.29362847009905835
+    }
+  ],
+  "task3": [
+    {
+      "role": "selected",
+      "model": "ridge",
+      "params": {
+        "alpha": 3
+      },
+      "split": "grouped",
+      "n_test": 1228,
+      "mae_log": 0.7285905321011955,
+      "r2_log": 0.4594571538685317,
+      "mae_rupees": 779.4151436353701,
+      "median_ae_rupees": 58.007620465982114,
+      "median_pct_error": 49.65835445323313
+    },
+    {
+      "role": "selected",
+      "model": "ridge",
+      "params": {
+        "alpha": 3
+      },
+      "split": "random",
+      "n_test": 1230,
+      "mae_log": 0.49493822634159523,
+      "r2_log": 0.7884510152007669,
+      "mae_rupees": 439.3465363289045,
+      "median_ae_rupees": 38.88679185951173,
+      "median_pct_error": 34.77552301461081
+    },
+    {
+      "role": "baseline",
+      "model": "category_median",
+      "params": {},
+      "split": "grouped",
+      "n_test": 1228,
+      "mae_log": 0.963366213585548,
+      "r2_log": 0.15631475601702727,
+      "mae_rupees": 844.1316813155347,
+      "median_ae_rupees": 75.96999999999997,
+      "median_pct_error": 66.58871059836713
+    },
+    {
+      "role": "baseline",
+      "model": "category_median",
+      "params": {},
+      "split": "random",
+      "n_test": 1230,
+      "mae_log": 0.7058681784117872,
+      "r2_log": 0.525506739763264,
+      "mae_rupees": 613.8921188646261,
+      "median_ae_rupees": 52.93000000000002,
+      "median_pct_error": 44.71050504001389
+    }
+  ]
+}

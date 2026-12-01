@@ -1,0 +1,1405 @@
+product_name,category,ingredient_group,predicted_category,correct
+Humalog Mix 25 100IU/ml Cartridge,Human Insulins And Analogues,insulin lispro + insulin lispro protamine,Human Insulins And Analogues,True
+Eglucent Mix 25 100IU/ml Suspension for Injection,Human Insulins And Analogues,insulin lispro + insulin lispro protamine,Human Insulins And Analogues,True
+Humalog Mix 50 100IU/ml Cartridge,Human Insulins And Analogues,insulin lispro + insulin lispro protamine,Human Insulins And Analogues,True
+Humalog Mix 25 Kwikpen 100IU/ml,Human Insulins And Analogues,insulin lispro + insulin lispro protamine,Human Insulins And Analogues,True
+Eglucent Mix 50 100IU/ml Suspension for Injection,Human Insulins And Analogues,insulin lispro + insulin lispro protamine,Human Insulins And Analogues,True
+Eglucent Mix 25 Kwikpen 100IU/ml,Human Insulins And Analogues,insulin lispro + insulin lispro protamine,Human Insulins And Analogues,True
+Levemir 100IU/ml Flexpen,Insulin Analogues Basal,insulin detemir,Insulin Analogues Basal,True
+Glycomet-GP 1 Tablet PR,Oral Antidiabetics,glimepiride + metformin,Oral Antidiabetics,True
+Glycomet-GP 2 Tablet PR,Oral Antidiabetics,glimepiride + metformin,Oral Antidiabetics,True
+Gemer 1 Tablet PR,Oral Antidiabetics,glimepiride + metformin,Oral Antidiabetics,True
+Glimestar-M 1 Tablet PR,Oral Antidiabetics,glimepiride + metformin,Oral Antidiabetics,True
+Gemer 2 Tablet PR,Oral Antidiabetics,glimepiride + metformin,Oral Antidiabetics,True
+Amaryl M 1mg Tablet PR,Oral Antidiabetics,glimepiride + metformin,Oral Antidiabetics,True
+Gluconorm G2 Tablet PR,Oral Antidiabetics,glimepiride + metformin,Oral Antidiabetics,True
+Glycomet-GP 2 Forte Tablet SR,Oral Antidiabetics,glimepiride + metformin,Oral Antidiabetics,True
+Alrista Forte Tablet,Other Drugs Used In Diabetes,epalrestat + methylcobalamin + pregabalin,Other Drugs Used In Diabetes,True
+Epalrica-MP Tablet,Other Drugs Used In Diabetes,epalrestat + methylcobalamin + pregabalin,Other Drugs Used In Diabetes,True
+Secnil Forte Tablet,Amebicides,secnidazole,Trichomonacides,False
+Tagera Forte 500mg Tablet,Amebicides,secnidazole,Trichomonacides,False
+Prozactin 1000mg Tablet,Amebicides,secnidazole,Trichomonacides,False
+Seczol DS 1000mg Tablet,Amebicides,secnidazole,Trichomonacides,False
+Flagentyl 1000mg Tablet,Amebicides,secnidazole,Trichomonacides,False
+Tagera 500mg Tablet,Amebicides,secnidazole,Trichomonacides,False
+Amitab 1000mg Tablet,Amebicides,secnidazole,Trichomonacides,False
+Entosec 1000mg Tablet,Amebicides,secnidazole,Trichomonacides,False
+Sez Forte 1gm Tablet,Amebicides,secnidazole,Trichomonacides,False
+Secnil 500mg Injection,Amebicides,secnidazole,Trichomonacides,False
+Seclong DS 1000mg Tablet,Amebicides,secnidazole,Trichomonacides,False
+Secnil 500mg Syrup,Amebicides,secnidazole,Trichomonacides,False
+Ambiform 1000mg Tablet,Amebicides,secnidazole,Trichomonacides,False
+Potentox 125 mg/500 mg Injection,Aminoglycosides,amikacin + cefepime,Cephalosporins,False
+Potentox 250 mg/1000 mg Injection,Aminoglycosides,amikacin + cefepime,Cephalosporins,False
+Potentox 500 mg/2000 mg Injection,Aminoglycosides,amikacin + cefepime,Cephalosporins,False
+Primegard 125 mg/500 mg Injection,Aminoglycosides,amikacin + cefepime,Cephalosporins,False
+NICPIME AM INJECTION 250 MG/1000 MG,Aminoglycosides,amikacin + cefepime,Cephalosporins,False
+Ivermectol 12 Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,Anthelmintics Excluding Schistosomicides,True
+Vermact 12 Tablet DT,Anthelmintics Excluding Schistosomicides,ivermectin,Anthelmintics Excluding Schistosomicides,True
+Scavista 12mg Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,Anthelmintics Excluding Schistosomicides,True
+Itin 12 Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,Anthelmintics Excluding Schistosomicides,True
+Ivecop 12 Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,Anthelmintics Excluding Schistosomicides,True
+Ivrea Shampoo,Anthelmintics Excluding Schistosomicides,ivermectin,Anthelmintics Excluding Schistosomicides,True
+Vermectin 12mg Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,Anthelmintics Excluding Schistosomicides,True
+Mectin 12mg Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,Anthelmintics Excluding Schistosomicides,True
+Ivecop 6 Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,Anthelmintics Excluding Schistosomicides,True
+Iverpan 12mg Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,Anthelmintics Excluding Schistosomicides,True
+Vermact 6mg Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,Anthelmintics Excluding Schistosomicides,True
+Iverscab 12mg Dispersible Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,Anthelmintics Excluding Schistosomicides,True
+Iverfast 12mg Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,Anthelmintics Excluding Schistosomicides,True
+Ivermectol 6 Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,Anthelmintics Excluding Schistosomicides,True
+Iverpil 12mg Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,Anthelmintics Excluding Schistosomicides,True
+Ivermect 12mg Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,Anthelmintics Excluding Schistosomicides,True
+Ivrea 1 Cream,Anthelmintics Excluding Schistosomicides,ivermectin,Anthelmintics Excluding Schistosomicides,True
+Jetta 12mg Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,Anthelmintics Excluding Schistosomicides,True
+Ivercid 12mg Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,Anthelmintics Excluding Schistosomicides,True
+Combutol 800 Tablet,Antitubercular Products,ethambutol,Antitubercular Products,True
+Combutol 1000 Tablet,Antitubercular Products,ethambutol,Antitubercular Products,True
+Ambistryn-S 0.75gm Injection,Antitubercular Products,streptomycin,Aminoglycosides,False
+Streptomycin 0.75gm Injection,Antitubercular Products,streptomycin,Aminoglycosides,False
+Combutol 600 Tablet,Antitubercular Products,ethambutol,Antitubercular Products,True
+Macox-ZH Kid Tablet DT,Antitubercular Products,isoniazid + pyrazinamide + rifampicin,Antitubercular Products,True
+Ambistryn-S 1gm Injection,Antitubercular Products,streptomycin,Aminoglycosides,False
+Mycobutol 800 Tablet,Antitubercular Products,ethambutol,Antitubercular Products,True
+Parkitidin Tablet,Antivirals Excluding Hiv Products,amantadine,Anti Parkinson Drugs,False
+Amantrel Tablet,Antivirals Excluding Hiv Products,amantadine,Anti Parkinson Drugs,False
+Amantrel Capsule,Antivirals Excluding Hiv Products,amantadine,Anti Parkinson Drugs,False
+Amantex Tablet,Antivirals Excluding Hiv Products,amantadine,Anti Parkinson Drugs,False
+Valgan Tablet,Antivirals Excluding Hiv Products,valganciclovir,Antivirals Excluding Hiv Products,True
+Valcyte 450mg Tablet,Antivirals Excluding Hiv Products,valganciclovir,Antivirals Excluding Hiv Products,True
+Augmentin 625 Duo Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Cephalosporins,False
+Clavam 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Cephalosporins,False
+Moxikind-CV 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Cephalosporins,False
+Amoxyclav 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Cephalosporins,False
+Moxclav 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Cephalosporins,False
+Mega-CV 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Cephalosporins,False
+Mox CV 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Cephalosporins,False
+Augmentin Duo Oral Suspension,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Cephalosporins,False
+Clavam Dry Syrup,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Cephalosporins,False
+Moxikind-CV 375 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Cephalosporins,False
+Augmentin 1.2gm Injection,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Medium And Narrow Spectrum Penicillins,False
+Augmentin 1000 Duo Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Cephalosporins,False
+Sensiclav 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Cephalosporins,False
+Augmentin 375 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Cephalosporins,False
+Bactoclav 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Cephalosporins,False
+Moxiforce-CV 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Cephalosporins,False
+Augmentin DDS Suspension,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Cephalosporins,False
+Clavam 375 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Cephalosporins,False
+Indclav 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Cephalosporins,False
+Moxikind-CV Dry Syrup,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Cephalosporins,False
+Novaclav 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Cephalosporins,False
+Novamox CV 625mg Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Cephalosporins,False
+Almox-CV 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,Cephalosporins,False
+Monocef-O 200 Tablet,Cephalosporins,cefpodoxime,Cephalosporins,True
+Gudcef 200 Tablet,Cephalosporins,cefpodoxime,Cephalosporins,True
+Cepodem 200 Tablet,Cephalosporins,cefpodoxime,Cephalosporins,True
+Enteroquinol 250mg Tablet,Cephalosporins,quiniodochlor,Anthelmintics Excluding Schistosomicides,False
+Macpod 200 Tablet,Cephalosporins,cefpodoxime,Cephalosporins,True
+Doxcef 200 Tablet,Cephalosporins,cefpodoxime,Cephalosporins,True
+Zedocef 200 Tablet,Cephalosporins,cefpodoxime,Cephalosporins,True
+Swich 200 Tablet,Cephalosporins,cefpodoxime,Cephalosporins,True
+Lenangio 10 Capsule,Drugs For Treatment Of Lepra,lenalidomide,Drugs For Treatment Of Lepra,True
+Lenalid 10 Capsule,Drugs For Treatment Of Lepra,lenalidomide,Drugs For Treatment Of Lepra,True
+Lenangio 5mg Capsule,Drugs For Treatment Of Lepra,lenalidomide,Drugs For Treatment Of Lepra,True
+Lenalid 25 Capsule,Drugs For Treatment Of Lepra,lenalidomide,Drugs For Treatment Of Lepra,True
+Lenangio 25mg Capsule,Drugs For Treatment Of Lepra,lenalidomide,Drugs For Treatment Of Lepra,True
+Lenmid 10 Capsule,Drugs For Treatment Of Lepra,lenalidomide,Drugs For Treatment Of Lepra,True
+Lenome 25mg Capsule,Drugs For Treatment Of Lepra,lenalidomide,Drugs For Treatment Of Lepra,True
+Lenalid 5 Capsule,Drugs For Treatment Of Lepra,lenalidomide,Drugs For Treatment Of Lepra,True
+Myelosafe Capsule,Drugs For Treatment Of Lepra,lenalidomide,Drugs For Treatment Of Lepra,True
+Lenome 10 Capsule,Drugs For Treatment Of Lepra,lenalidomide,Drugs For Treatment Of Lepra,True
+Celomide 10 Capsule,Drugs For Treatment Of Lepra,lenalidomide,Drugs For Treatment Of Lepra,True
+Lenalid 15 Capsule,Drugs For Treatment Of Lepra,lenalidomide,Drugs For Treatment Of Lepra,True
+B-Cin Tablet,Fluoroquinolones,balofloxacin,Broad Spectrum Penicillins,False
+Ciplox 2mg Injection,Fluoroquinolones,ciprofloxacin,Fluoroquinolones,True
+Levomac AZ Tablet,Fluoroquinolones,azithromycin + levofloxacin,Macrolides And Similar Types,False
+Ciprofloxacin Usp 200mg Infusion,Fluoroquinolones,ciprofloxacin,Fluoroquinolones,True
+Azibact L 500 mg/500 mg Tablet,Fluoroquinolones,azithromycin + levofloxacin,Macrolides And Similar Types,False
+Cifran 200mg Infusion,Fluoroquinolones,ciprofloxacin,Fluoroquinolones,True
+B-Cin 200mg Tablet,Fluoroquinolones,balofloxacin,Broad Spectrum Penicillins,False
+Lamivir HBV Tablet,Hiv Antivirals,lamivudine,Hiv Antivirals,True
+Trioday Tablet,Hiv Antivirals,efavirenz + lamivudine + tenofovir disoproxil,Hiv Antivirals,True
+Duovir N Tablet,Hiv Antivirals,lamivudine + nevirapine + zidovudine,Hiv Antivirals,True
+Avonza Tablet,Hiv Antivirals,efavirenz + lamivudine + tenofovir disoproxil,Hiv Antivirals,True
+Telura Tablet,Hiv Antivirals,efavirenz + lamivudine + tenofovir disoproxil,Hiv Antivirals,True
+Tenolam E Tablet,Hiv Antivirals,efavirenz + lamivudine + tenofovir disoproxil,Hiv Antivirals,True
+Lamivir 150 Tablet,Hiv Antivirals,lamivudine,Hiv Antivirals,True
+Efavir 600 Tablet,Hiv Antivirals,efavirenz,Hiv Antivirals,True
+Roxid 150 Tablet,Macrolides And Similar Types,roxithromycin,Macrolides And Similar Types,True
+Candid-CL Vaginal Suppository,Macrolides And Similar Types,clindamycin + clotrimazole,Topical Anti Acne Preparations,False
+Cansoft-CL Vaginal Suppository,Macrolides And Similar Types,clindamycin + clotrimazole,Topical Anti Acne Preparations,False
+Clingen Vaginal Suppository,Macrolides And Similar Types,clindamycin + clotrimazole,Topical Anti Acne Preparations,False
+Kaypen 250mg Tablet,Medium And Narrow Spectrum Penicillins,penicillin v,Medium And Narrow Spectrum Penicillins,True
+Fosirol Powder,Other Antibacterials,fosfomycin,Macrolides And Similar Types,False
+Fosfocin Powder,Other Antibacterials,fosfomycin,Macrolides And Similar Types,False
+Monurol Granules,Other Antibacterials,fosfomycin,Macrolides And Similar Types,False
+Novefos Powder,Other Antibacterials,fosfomycin,Macrolides And Similar Types,False
+Fosfoe Delicious Mango Powder,Other Antibacterials,fosfomycin,Macrolides And Similar Types,False
+Lupifos Powder,Other Antibacterials,fosfomycin,Macrolides And Similar Types,False
+Fosidal Powder,Other Antibacterials,fosfomycin,Macrolides And Similar Types,False
+Utizap Granules,Other Antibacterials,fosfomycin,Macrolides And Similar Types,False
+Fosfona Powder,Other Antibacterials,fosfomycin,Macrolides And Similar Types,False
+Utifly Sachet,Other Antibacterials,fosfomycin,Macrolides And Similar Types,False
+Fosforal 3gm Granules,Other Antibacterials,fosfomycin,Macrolides And Similar Types,False
+Fosrium Powder,Other Antibacterials,fosfomycin,Macrolides And Similar Types,False
+Novefos Tablet,Other Antibacterials,fosfomycin,Macrolides And Similar Types,False
+Fosfotas 4gm Injection,Other Antibacterials,fosfomycin,Macrolides And Similar Types,False
+Unicarbazan Forte Tablet,Other Anti Parasitic Agents,chlorpheniramine + diethylcarbamazine,Other Anti Parasitic Agents,True
+Deecee Forte 150 mg/2.5 mg Tablet,Other Anti Parasitic Agents,chlorpheniramine + diethylcarbamazine,Other Anti Parasitic Agents,True
+Eofil Forte 250 mg/4 mg Tablet,Other Anti Parasitic Agents,chlorpheniramine + diethylcarbamazine,Other Anti Parasitic Agents,True
+Dec Forte Tablet,Other Anti Parasitic Agents,chlorpheniramine + diethylcarbamazine,Other Anti Parasitic Agents,True
+DC Forte 150 mg/2.5 mg Tablet,Other Anti Parasitic Agents,chlorpheniramine + diethylcarbamazine,Other Anti Parasitic Agents,True
+Carbamyl Forte 150 mg/2.5 mg Tablet,Other Anti Parasitic Agents,chlorpheniramine + diethylcarbamazine,Other Anti Parasitic Agents,True
+Delcar Forte 250 mg/5 mg Tablet,Other Anti Parasitic Agents,chlorpheniramine + diethylcarbamazine,Other Anti Parasitic Agents,True
+Unicarbazan 50 mg/1.25 mg Tablet,Other Anti Parasitic Agents,chlorpheniramine + diethylcarbamazine,Other Anti Parasitic Agents,True
+Faronem 200 Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,True
+Faronem ER Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,True
+Farobact 200 Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,True
+Duonem 300 ER Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,True
+Merosure O Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,True
+Orpenem 300mg Tablet ER,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,True
+Merosure O ER 300 Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,True
+Farobact 300mg Tablet ER,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,True
+Exfaro 300 Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,True
+Faronac Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,True
+Orpenem 200 Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,True
+Farotive 300 ER Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,True
+Duonem 200 Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,True
+Faronac 300mg Tablet ER,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,True
+Exfaro 200 Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,True
+Faroalfa Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,True
+Fluka 150 Tablet,Systemic Agents For Fungal Infections,fluconazole,Eye Ear Anti Infectives,False
+Forcan 150 Tablet,Systemic Agents For Fungal Infections,fluconazole,Eye Ear Anti Infectives,False
+Nuforce 150 Tablet,Systemic Agents For Fungal Infections,fluconazole,Eye Ear Anti Infectives,False
+Zocon 150 Tablet,Systemic Agents For Fungal Infections,fluconazole,Eye Ear Anti Infectives,False
+AF 150 Tablet DT,Systemic Agents For Fungal Infections,fluconazole,Eye Ear Anti Infectives,False
+Zocon 200 Tablet,Systemic Agents For Fungal Infections,fluconazole,Eye Ear Anti Infectives,False
+AF 400 Tablet,Systemic Agents For Fungal Infections,fluconazole,Eye Ear Anti Infectives,False
+Syscan 150 Capsule,Systemic Agents For Fungal Infections,fluconazole,Ophthalmological Anti Infectives Medicines,False
+Onecan 150 Tablet,Systemic Agents For Fungal Infections,fluconazole,Eye Ear Anti Infectives,False
+Forcan 200 Tablet,Systemic Agents For Fungal Infections,fluconazole,Eye Ear Anti Infectives,False
+Fusys 150 Tablet,Systemic Agents For Fungal Infections,fluconazole,Eye Ear Anti Infectives,False
+Flucos 150 Tablet,Systemic Agents For Fungal Infections,fluconazole,Eye Ear Anti Infectives,False
+Zocon 400 Tablet,Systemic Agents For Fungal Infections,fluconazole,Eye Ear Anti Infectives,False
+AF 200 Tablet,Systemic Agents For Fungal Infections,fluconazole,Eye Ear Anti Infectives,False
+Zocon 50 DT Tablet,Systemic Agents For Fungal Infections,fluconazole,Eye Ear Anti Infectives,False
+Doxylab Capsule,Tetracyclines And Combinations,ambroxol + doxycycline,Tetracyclines And Combinations,True
+Resteclin 500 Capsule,Tetracyclines And Combinations,tetracycline,Tetracyclines And Combinations,True
+Dobact Dox 100 mg/100 mg Tablet,Tetracyclines And Combinations,bromelain + doxycycline,Tetracyclines And Combinations,True
+Resteclin 250 Capsule,Tetracyclines And Combinations,tetracycline,Tetracyclines And Combinations,True
+Involym Capsule,Tetracyclines And Combinations,lymecycline,Tetracyclines And Combinations,True
+Bacstol Tablet,Trimethoprim And Similar Formulations,trimethoprim,Trimethoprim And Similar Formulations,True
+Bacstol 200 Tablet,Trimethoprim And Similar Formulations,trimethoprim,Trimethoprim And Similar Formulations,True
+Tmp 300mg Tablet,Trimethoprim And Similar Formulations,trimethoprim,Trimethoprim And Similar Formulations,True
+Keno 200mg Tablet,Trimethoprim And Similar Formulations,trimethoprim,Trimethoprim And Similar Formulations,True
+Metstol 100mg Tablet,Trimethoprim And Similar Formulations,trimethoprim,Trimethoprim And Similar Formulations,True
+Malirid-DS Tablet,Other Anti Malarials,primaquine,Ophthalmological Anti Infectives Medicines,False
+E Mal 150mg Injection,Other Anti Malarials,arteether,Other Anti Malarials,True
+Match 150mg Injection,Other Anti Malarials,arteether,Other Anti Malarials,True
+Falcigo Plus Tablet,Other Anti Malarials,artesunate + mefloquine,Other Anti Malarials,True
+Malirid 7.5mg Tablet,Other Anti Malarials,primaquine,Ophthalmological Anti Infectives Medicines,False
+Rapither AB 150mg Injection,Other Anti Malarials,arteether,Other Anti Malarials,True
+Holoxan 1gm Injection,Alkylating Agents,ifosfamide,Alkylating Agents,True
+Belustine 40 Capsule,Alkylating Agents,lomustine,Alkylating Agents,True
+Lustine 40mg Capsule,Alkylating Agents,lomustine,Alkylating Agents,True
+Ipoget 1gm Injection,Alkylating Agents,ifosfamide,Alkylating Agents,True
+Lomtin 40mg Capsule,Alkylating Agents,lomustine,Alkylating Agents,True
+Veenat 400 Tablet,All Other Antineoplastics,imatinib,All Other Antineoplastics,True
+Imatib 400 Tablet,All Other Antineoplastics,imatinib,All Other Antineoplastics,True
+Imatinib 400 Tablet,All Other Antineoplastics,imatinib,All Other Antineoplastics,True
+Glivec 400mg Tablet,All Other Antineoplastics,imatinib,All Other Antineoplastics,True
+Eleftha 440mg Injection,All Other Antineoplastics,trastuzumab,All Other Antineoplastics,True
+Keytruda Injection,All Other Antineoplastics,pembrolizumab,All Other Antineoplastics,True
+Vivitra 440mg Injection,All Other Antineoplastics,trastuzumab,All Other Antineoplastics,True
+Imat 400 Tablet,All Other Antineoplastics,imatinib,All Other Antineoplastics,True
+Tykerb 250mg Tablet,Antimetabolites,lapatinib,All Other Antineoplastics,False
+Libset Tablet,Antimetabolites,lapatinib,All Other Antineoplastics,False
+Bleomycin Sulphate Injection,Antineoplastic Antibiotics,bleomycin,Antineoplastic Antibiotics,True
+Bleocel 15IU Injection,Antineoplastic Antibiotics,bleomycin,Antineoplastic Antibiotics,True
+Dauneon 20mg Injection,Antineoplastic Antibiotics,daunorubicin,Antineoplastic Antibiotics,True
+Daunomycin 20mg Injection,Antineoplastic Antibiotics,daunorubicin,Antineoplastic Antibiotics,True
+Daunotec 20mg Injection,Antineoplastic Antibiotics,daunorubicin,Antineoplastic Antibiotics,True
+Bleochem 15IU Injection,Antineoplastic Antibiotics,bleomycin,Antineoplastic Antibiotics,True
+Zavedos 5mg Injection,Antineoplastic Antibiotics,idarubicin,Antineoplastic Antibiotics,True
+Bleocip 15IU Injection,Antineoplastic Antibiotics,bleomycin,Antineoplastic Antibiotics,True
+Altraz Tablet,Cytostatic Hormone Antagonists,anastrozole,Cytostatic Hormone Antagonists,True
+Femistra Tablet,Cytostatic Hormone Antagonists,anastrozole,Cytostatic Hormone Antagonists,True
+Arimidex 1mg Tablet,Cytostatic Hormone Antagonists,anastrozole,Cytostatic Hormone Antagonists,True
+Armotraz Tablet,Cytostatic Hormone Antagonists,anastrozole,Cytostatic Hormone Antagonists,True
+Elinal Tablet,Cytostatic Hormone Antagonists,anastrozole,Cytostatic Hormone Antagonists,True
+Anabrez Tablet,Cytostatic Hormone Antagonists,anastrozole,Cytostatic Hormone Antagonists,True
+Glenstim Peg 6mg Injection,Immunostimulating Agents Excluding Interferons,granulocyte colony stimulating factor,Immunostimulating Agents Excluding Interferons,True
+Peg Frastim 6mg Injection,Immunostimulating Agents Excluding Interferons,granulocyte colony stimulating factor,Immunostimulating Agents Excluding Interferons,True
+MMF Tablet,Immunosuppressive Agents,mycophenolate mofetil,Immunosuppressive Agents,True
+Cellcept 500mg Tablet,Immunosuppressive Agents,mycophenolate mofetil,Immunosuppressive Agents,True
+Seromune 500 Tablet,Immunosuppressive Agents,mycophenolate mofetil,Immunosuppressive Agents,True
+Mycept 500 Tablet,Immunosuppressive Agents,mycophenolate mofetil,Immunosuppressive Agents,True
+Immutil Tablet,Immunosuppressive Agents,mycophenolate mofetil,Immunosuppressive Agents,True
+Mycept-S 360 Tablet,Immunosuppressive Agents,mycophenolate mofetil,Immunosuppressive Agents,True
+MMF -S Tablet,Immunosuppressive Agents,mycophenolate mofetil,Immunosuppressive Agents,True
+Mycofit 500 Tablet,Immunosuppressive Agents,mycophenolate mofetil,Immunosuppressive Agents,True
+Mycofit-S 360 Tablet,Immunosuppressive Agents,mycophenolate mofetil,Immunosuppressive Agents,True
+Mofilet 500 Tablet,Immunosuppressive Agents,mycophenolate mofetil,Immunosuppressive Agents,True
+Relibeta Injection,Interferons,interferon beta-1a,Interferons,True
+AVONEX 30 MCG INJECTION,Interferons,interferon beta-1a,Interferons,True
+Betaferon 250mcg Injection,Interferons,interferon beta-1a,Interferons,True
+Rebif 44mcg Injection,Interferons,interferon beta-1a,Interferons,True
+Neurovin Tablet,Vinca Alkaloids And Other Plant Products,vinpocetine,Kanpo And Chinese Medicines,False
+COGNITOL 5 MG TABLET,Vinca Alkaloids And Other Plant Products,vinpocetine,Kanpo And Chinese Medicines,False
+Vinpace 5mg Tablet,Vinca Alkaloids And Other Plant Products,vinpocetine,Kanpo And Chinese Medicines,False
+Vinpocare 5 Tablet,Vinca Alkaloids And Other Plant Products,vinpocetine,Kanpo And Chinese Medicines,False
+Ultracet Tablet,Antifibrinolytics,paracetamol/acetaminophen + tramadol,Non Narcotics And Anti Pyretics,False
+Calpol T Tablet,Antifibrinolytics,paracetamol/acetaminophen + tramadol,Non Narcotics And Anti Pyretics,False
+Ultracet Semi Tablet,Antifibrinolytics,paracetamol/acetaminophen + tramadol,Non Narcotics And Anti Pyretics,False
+Acuvin Tablet,Antifibrinolytics,paracetamol/acetaminophen + tramadol,Non Narcotics And Anti Pyretics,False
+Mega Flexon Tablet,Antifibrinolytics,paracetamol/acetaminophen + tramadol,Non Narcotics And Anti Pyretics,False
+Ultracet 500mg/50mg Tablet,Antifibrinolytics,paracetamol/acetaminophen + tramadol,Non Narcotics And Anti Pyretics,False
+Proxyvon Plus Capsule,Antifibrinolytics,paracetamol/acetaminophen + tramadol,Non Narcotics And Anti Pyretics,False
+Tolydol Tablet,Antifibrinolytics,paracetamol/acetaminophen + tramadol,Non Narcotics And Anti Pyretics,False
+Tramazac-P Tablet DT,Antifibrinolytics,paracetamol/acetaminophen + tramadol,Non Narcotics And Anti Pyretics,False
+Ultra Plus Tablet,Antifibrinolytics,paracetamol/acetaminophen + tramadol,Non Narcotics And Anti Pyretics,False
+Gudril Tablet,Antifibrinolytics,paracetamol/acetaminophen + tramadol,Non Narcotics And Anti Pyretics,False
+PT 325mg/37.5mg Tablet,Antifibrinolytics,paracetamol/acetaminophen + tramadol,Non Narcotics And Anti Pyretics,False
+Tramasure-Plus RF Tablet,Antifibrinolytics,paracetamol/acetaminophen + tramadol,Non Narcotics And Anti Pyretics,False
+Tricare Tablet,Antifibrinolytics,paracetamol/acetaminophen + tramadol,Non Narcotics And Anti Pyretics,False
+Holoxan 100mg/2gm Injection,Detoxifying Agents For Antineoplastic Treatment,ifosfamide + mesna,Detoxifying Agents For Antineoplastic Treatment,True
+Ifex M Injection,Detoxifying Agents For Antineoplastic Treatment,ifosfamide + mesna,Detoxifying Agents For Antineoplastic Treatment,True
+Holoxan Uromitexan 200mg/1gm Injection,Detoxifying Agents For Antineoplastic Treatment,ifosfamide + mesna,Detoxifying Agents For Antineoplastic Treatment,True
+Ifomid M 1G Injection,Detoxifying Agents For Antineoplastic Treatment,ifosfamide + mesna,Detoxifying Agents For Antineoplastic Treatment,True
+Soloxan-RD Injection,Detoxifying Agents For Antineoplastic Treatment,ifosfamide + mesna,Detoxifying Agents For Antineoplastic Treatment,True
+Ceftamide M 200mg/1000mg Injection,Detoxifying Agents For Antineoplastic Treatment,ifosfamide + mesna,Detoxifying Agents For Antineoplastic Treatment,True
+Microspan Infusion,Dextrans,low dextrans,Dextrans,True
+Fragmin 2500IU Injection,Heparins,dalteparin,Heparins,True
+Fragmin 5000IU Injection,Heparins,dalteparin,Heparins,True
+Rosuva Gold 20 Capsule,Platelet Aggregation Inhibitors,aspirin + clopidogrel + rosuvastatin,Platelet Aggregation Inhibitors,True
+Rozagold 20 Capsule,Platelet Aggregation Inhibitors,aspirin + clopidogrel + rosuvastatin,Platelet Aggregation Inhibitors,True
+Rozagold 10 Capsule,Platelet Aggregation Inhibitors,aspirin + clopidogrel + rosuvastatin,Platelet Aggregation Inhibitors,True
+Roseday-Gold Capsule,Platelet Aggregation Inhibitors,aspirin + clopidogrel + rosuvastatin,Platelet Aggregation Inhibitors,True
+Rosumac Gold Capsule,Platelet Aggregation Inhibitors,aspirin + clopidogrel + rosuvastatin,Platelet Aggregation Inhibitors,True
+Rosuva Gold 10 Capsule,Platelet Aggregation Inhibitors,aspirin + clopidogrel + rosuvastatin,Platelet Aggregation Inhibitors,True
+Novastat Gold Tablet,Platelet Aggregation Inhibitors,aspirin + clopidogrel + rosuvastatin,Platelet Aggregation Inhibitors,True
+Roseday-Gold 20 Capsule,Platelet Aggregation Inhibitors,aspirin + clopidogrel + rosuvastatin,Platelet Aggregation Inhibitors,True
+Celemix Infusion,Standard Solutions,sorbitol,Softners Emollients,False
+Fewash 1.2% Liquid,Standard Solutions,sorbitol solution,Softners Emollients,False
+Revolade 50mg Tablet,Systemic Heamostatics,eltrombopag,Antifibrinolytics,False
+Revolade 25mg Tablet,Systemic Heamostatics,eltrombopag,Antifibrinolytics,False
+Cardace H 5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,Ace Inhibitors Combined With Diuretics,True
+Cardace H 2.5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,Ace Inhibitors Combined With Diuretics,True
+Ramistar-H 5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,Ace Inhibitors Combined With Diuretics,True
+Cardace H 10 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,Ace Inhibitors Combined With Diuretics,True
+Ramcor-H 5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,Ace Inhibitors Combined With Diuretics,True
+Ramihart-H 5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,Ace Inhibitors Combined With Diuretics,True
+Hopace-H 5 Capsule,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,Ace Inhibitors Combined With Diuretics,True
+Ramistar-H 2.5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,Ace Inhibitors Combined With Diuretics,True
+Macpril H 5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,Ace Inhibitors Combined With Diuretics,True
+Ramihart-H 2.5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,Ace Inhibitors Combined With Diuretics,True
+Ramistar-H 10 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,Ace Inhibitors Combined With Diuretics,True
+Ramcor-H 2.5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,Ace Inhibitors Combined With Diuretics,True
+Hopace-H 2.5 Capsule,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,Ace Inhibitors Combined With Diuretics,True
+Ramipres-H Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,Ace Inhibitors Combined With Diuretics,True
+Macpril H 2.5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,Ace Inhibitors Combined With Diuretics,True
+Zorem-HT 2.5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,Ace Inhibitors Combined With Diuretics,True
+Ramisave H 5 Capsule,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,Ace Inhibitors Combined With Diuretics,True
+Zorem-HT 5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,Ace Inhibitors Combined With Diuretics,True
+Hopecard-H 5/12.5 Capsule,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,Ace Inhibitors Combined With Diuretics,True
+Rami Race H 2.5mg/12.5mg Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,Ace Inhibitors Combined With Diuretics,True
+Odipril-H Capsule,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,Ace Inhibitors Combined With Diuretics,True
+Cardace 2.5 Tablet,Ace Inhibitors Plain,ramipril,Ace Inhibitors Plain,True
+Cardace 5 Tablet,Ace Inhibitors Plain,ramipril,Ace Inhibitors Plain,True
+Ramistar 2.5 Tablet,Ace Inhibitors Plain,ramipril,Ace Inhibitors Plain,True
+Cardace 1.25 Tablet,Ace Inhibitors Plain,ramipril,Ace Inhibitors Plain,True
+Ramistar 5 Tablet,Ace Inhibitors Plain,ramipril,Ace Inhibitors Plain,True
+Hopace 2.5 Tablet,Ace Inhibitors Plain,ramipril,Ace Inhibitors Plain,True
+Ramcor 5 Capsule,Ace Inhibitors Plain,ramipril,Ace Inhibitors Plain,True
+Ramcor 2.5 Capsule,Ace Inhibitors Plain,ramipril,Ace Inhibitors Plain,True
+Ziram 5 Tablet,Ace Inhibitors Plain,ramipril,Ace Inhibitors Plain,True
+Ramipres 5 Tablet,Ace Inhibitors Plain,ramipril,Ace Inhibitors Plain,True
+Ramihart 5 Capsule,Ace Inhibitors Plain,ramipril,Ace Inhibitors Plain,True
+Ramistar 1.25 Tablet,Ace Inhibitors Plain,ramipril,Ace Inhibitors Plain,True
+Ziram 2.5 Tablet,Ace Inhibitors Plain,ramipril,Ace Inhibitors Plain,True
+Odipril 5 Capsule,Ace Inhibitors Plain,ramipril,Ace Inhibitors Plain,True
+Ramipril 2.5mg Capsule,Ace Inhibitors Plain,ramipril,Ace Inhibitors Plain,True
+Ramipres 2.5 Tablet,Ace Inhibitors Plain,ramipril,Ace Inhibitors Plain,True
+Hopace 5 Tablet,Ace Inhibitors Plain,ramipril,Ace Inhibitors Plain,True
+Cardace 10 Tablet,Ace Inhibitors Plain,ramipril,Ace Inhibitors Plain,True
+Macpril 5 Tablet,Ace Inhibitors Plain,ramipril,Ace Inhibitors Plain,True
+Ramihart 2.5 Capsule,Ace Inhibitors Plain,ramipril,Ace Inhibitors Plain,True
+Ezedoc 10 Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,All Other Cholesterol Triglyceride Regulators,True
+Ezentia Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,All Other Cholesterol Triglyceride Regulators,True
+Ezetib 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,All Other Cholesterol Triglyceride Regulators,True
+Ezetimide 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,All Other Cholesterol Triglyceride Regulators,True
+Ezechol 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,All Other Cholesterol Triglyceride Regulators,True
+Mibe 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,All Other Cholesterol Triglyceride Regulators,True
+Lipezet 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,All Other Cholesterol Triglyceride Regulators,True
+Ezedoc 5mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,All Other Cholesterol Triglyceride Regulators,True
+Ezitrol 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,All Other Cholesterol Triglyceride Regulators,True
+Zeteze 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,All Other Cholesterol Triglyceride Regulators,True
+Ezzicad 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,All Other Cholesterol Triglyceride Regulators,True
+Ezee Fresh Capsule,All Other Cholesterol Triglyceride Regulators,ezetimibe,All Other Cholesterol Triglyceride Regulators,True
+Zetica 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,All Other Cholesterol Triglyceride Regulators,True
+Etimibe 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,All Other Cholesterol Triglyceride Regulators,True
+Zetimax 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,All Other Cholesterol Triglyceride Regulators,True
+Ezibloc 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,All Other Cholesterol Triglyceride Regulators,True
+Ezlip 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,All Other Cholesterol Triglyceride Regulators,True
+Ezta 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,All Other Cholesterol Triglyceride Regulators,True
+Zeticure 10 Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,All Other Cholesterol Triglyceride Regulators,True
+Loram 2.5 Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,Angiotensin Ii Antagonists Ace Inhibitors,True
+Loram 5 Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,Angiotensin Ii Antagonists Ace Inhibitors,True
+LR 2.5 mg/50 mg Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,Angiotensin Ii Antagonists Ace Inhibitors,True
+LR Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,Angiotensin Ii Antagonists Ace Inhibitors,True
+Tozaar R Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,Angiotensin Ii Antagonists Ace Inhibitors,True
+Covarace 2.5 mg/50 mg Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,Angiotensin Ii Antagonists Ace Inhibitors,True
+Zorem LT 2.5mg/50mg Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,Angiotensin Ii Antagonists Ace Inhibitors,True
+Tozaar R 5mg/50mg Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,Angiotensin Ii Antagonists Ace Inhibitors,True
+Etotan-R 2.5mg/50mg Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,Angiotensin Ii Antagonists Ace Inhibitors,True
+Ramitan 2.5mg/50mg Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,Angiotensin Ii Antagonists Ace Inhibitors,True
+Forticard 5mg/50mg Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,Angiotensin Ii Antagonists Ace Inhibitors,True
+Covarace 5 mg/50 mg Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,Angiotensin Ii Antagonists Ace Inhibitors,True
+Revas R 5mg/50mg Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,Angiotensin Ii Antagonists Ace Inhibitors,True
+LR 1.25mg/25 mg Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,Angiotensin Ii Antagonists Ace Inhibitors,True
+Elram Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,Angiotensin Ii Antagonists Ace Inhibitors,True
+Ramitan 5mg/50mg Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,Angiotensin Ii Antagonists Ace Inhibitors,True
+Zorem LT 5 mg/50 mg Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,Angiotensin Ii Antagonists Ace Inhibitors,True
+LR 5 MG/50 MG TABLET,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,Angiotensin Ii Antagonists Ace Inhibitors,True
+Olmezest Beta 25 Tablet ER,Angiotensin Ii Antagonists Beta Blockers,metoprolol + olmesartan,Angiotensin Ii Antagonists Beta Blockers,True
+Olmezest Beta 50 Tablet ER,Angiotensin Ii Antagonists Beta Blockers,metoprolol + olmesartan,Angiotensin Ii Antagonists Beta Blockers,True
+Olmesar-M 50 Tablet ER,Angiotensin Ii Antagonists Beta Blockers,metoprolol + olmesartan,Angiotensin Ii Antagonists Beta Blockers,True
+Olmin Trio Tablet,Angiotensin Ii Antagonists Combined With Anti Hypertensives,chlorthalidone + cilnidipine + olmesartan,Angiotensin Ii Antagonists Combined With Anti Hypertensives,True
+Olkem Trio 6.25 Tablet,Angiotensin Ii Antagonists Combined With Anti Hypertensives,chlorthalidone + cilnidipine + olmesartan,Angiotensin Ii Antagonists Combined With Anti Hypertensives,True
+Nulong-Trio Tablet,Angiotensin Ii Antagonists Combined With Anti Hypertensives,chlorthalidone + cilnidipine + olmesartan,Angiotensin Ii Antagonists Combined With Anti Hypertensives,True
+Olmin Trio 40 Tablet,Angiotensin Ii Antagonists Combined With Anti Hypertensives,chlorthalidone + cilnidipine + olmesartan,Angiotensin Ii Antagonists Combined With Anti Hypertensives,True
+Olkem Trio 12.5 Tablet,Angiotensin Ii Antagonists Combined With Anti Hypertensives,chlorthalidone + cilnidipine + olmesartan,Angiotensin Ii Antagonists Combined With Anti Hypertensives,True
+Olkem Trio 40 Tablet,Angiotensin Ii Antagonists Combined With Anti Hypertensives,chlorthalidone + cilnidipine + olmesartan,Angiotensin Ii Antagonists Combined With Anti Hypertensives,True
+Topinate Cream,Plain Topical Corticosteroids,clobetasol,Topical Corticosteroid Combinations,False
+Clonate Ointment,Plain Topical Corticosteroids,clobetasol,Topical Corticosteroid Combinations,False
+Clonate Lotion,Plain Topical Corticosteroids,clobetasol,Topical Corticosteroid Combinations,False
+Tenovate Ointment,Plain Topical Corticosteroids,clobetasol,Topical Corticosteroid Combinations,False
+Clobet Cream,Plain Topical Corticosteroids,clobetasol,Topical Corticosteroid Combinations,False
+Zincoderm Cream,Plain Topical Corticosteroids,clobetasol,Topical Corticosteroid Combinations,False
+Clovate Cream,Plain Topical Corticosteroids,clobetasol,Topical Corticosteroid Combinations,False
+Cosvate Cream,Plain Topical Corticosteroids,clobetasol,Topical Corticosteroid Combinations,False
+Niosol Ointment,Plain Topical Corticosteroids,clobetasol,Topical Corticosteroid Combinations,False
+Topinate Gel,Plain Topical Corticosteroids,clobetasol,Plain Topical Corticosteroids,True
+Clinsol Gel,Topical Anti Acne Preparations,clindamycin + nicotinamide,Topical Anti Acne Preparations,True
+Faceclin Gel,Topical Anti Acne Preparations,clindamycin + nicotinamide,Topical Anti Acne Preparations,True
+Nioclean Gel,Topical Anti Acne Preparations,clindamycin + nicotinamide,Topical Anti Acne Preparations,True
+Glocin Gel,Topical Anti Acne Preparations,clindamycin + nicotinamide,Topical Anti Acne Preparations,True
+Nilac Gel,Topical Anti Acne Preparations,clindamycin + nicotinamide,Topical Anti Acne Preparations,True
+Clin-3 Gel,Topical Anti Acne Preparations,clindamycin + nicotinamide,Topical Anti Acne Preparations,True
+Femcinol A Gel,Topical Anti Acne Preparations,clindamycin + nicotinamide,Topical Anti Acne Preparations,True
+Cleargel Nico Gel,Topical Anti Acne Preparations,clindamycin + nicotinamide,Topical Anti Acne Preparations,True
+Clinmi Skin Gel,Topical Anti Acne Preparations,clindamycin + nicotinamide,Topical Anti Acne Preparations,True
+Nadoxin Cream,Topical Antibiotics And Or Sulphonamids,nadifloxacin,Ophthalmological Anti Infectives Medicines,False
+Nadibact Cream,Topical Antibiotics And Or Sulphonamids,nadifloxacin,Ophthalmological Anti Infectives Medicines,False
+Nebasulf Sprinkling Powder,Topical Antibiotics And Or Sulphonamids,bacitracin + neomycin + sulphacetamide,Topical Corticosteroid Combinations,False
+Nadoxin Gel,Topical Antibiotics And Or Sulphonamids,nadifloxacin,Fluoroquinolones,False
+Enzoheal Ointment,Topical Antibiotics And Or Sulphonamids,bromelain + mupirocin,Topical Antibiotics And Or Sulphonamids,True
+Nadimix Cream,Topical Antibiotics And Or Sulphonamids,miconazole + mometasone + nadifloxacin,Topical Corticosteroid Combinations,False
+Heximar-B Ointment,Topical Antipsoriasis Products,betamethasone + calcipotriol,Topical Antipsoriasis Products,True
+Daivobet Ointment,Topical Antipsoriasis Products,betamethasone + calcipotriol,Topical Antipsoriasis Products,True
+Sorfil S Ointment,Topical Antipsoriasis Products,betamethasone + calcipotriol,Topical Antipsoriasis Products,True
+Psoriex Plus Ointment,Topical Antipsoriasis Products,betamethasone + calcipotriol,Topical Antipsoriasis Products,True
+Quadriderm RF Cream,Topical Corticosteroid Combinations,beclometasone + clotrimazole + neomycin,Otological Anti Infectives Corticosteroid Combinations,False
+Surfaz-SN Cream,Topical Corticosteroid Combinations,beclometasone + clotrimazole + neomycin,Otological Anti Infectives Corticosteroid Combinations,False
+Betnovate-N Cream,Topical Corticosteroid Combinations,betamethasone + neomycin,Topical Corticosteroid Combinations,True
+Dermi 5 Cream,Topical Corticosteroid Combinations,clioquinol iodochlorhydroxyquin + clobetasol + clotrimazole + gentamicin + tolnaftate,Topical Corticosteroid Combinations,True
+Nuforce-Gm Cream,Topical Corticosteroid Combinations,beclometasone + clotrimazole + neomycin,Otological Anti Infectives Corticosteroid Combinations,False
+Candiderma Plus Cream,Topical Corticosteroid Combinations,beclometasone + clotrimazole + neomycin,Otological Anti Infectives Corticosteroid Combinations,False
+Candibiotic Plus Ear Drop,Topical Corticosteroid Combinations,beclometasone + clotrimazole + neomycin,Otological Anti Infectives Corticosteroid Combinations,False
+Cloben G Cream,Topical Corticosteroid Combinations,beclometasone + clotrimazole + neomycin,Otological Anti Infectives Corticosteroid Combinations,False
+Panderm + Cream,Topical Dermatological Antifungals,clobetasol + ofloxacin + ornidazole + terbinafine,Topical Corticosteroid Combinations,False
+Castor NF Cream,Topical Dermatological Antifungals,clobetasol + ofloxacin + ornidazole + terbinafine,Topical Corticosteroid Combinations,False
+Onabet 2% Cream,Topical Dermatological Antifungals,sertaconazole,Topical Dermatological Antifungals,True
+Terbinaforce-Plus Cream,Topical Dermatological Antifungals,clobetasol + ofloxacin + ornidazole + terbinafine,Topical Corticosteroid Combinations,False
+Dermikem OC Cream,Topical Dermatological Antifungals,clobetasol + ofloxacin + ornidazole + terbinafine,Topical Corticosteroid Combinations,False
+Laboderm-OC Cream,Topical Dermatological Antifungals,clobetasol + ofloxacin + ornidazole + terbinafine,Topical Corticosteroid Combinations,False
+Dexoderm Cream,Topical Dermatological Antifungals,clobetasol + ofloxacin + ornidazole + terbinafine,Topical Corticosteroid Combinations,False
+CANDID TOTAL CREAM,Topical Dermatological Antifungals,clobetasol + ofloxacin + ornidazole + terbinafine,Topical Corticosteroid Combinations,False
+Racigyl SB Powder for Oral Solution,All Other Antidiarrhoeals,racecadotril + saccharomyces boulardii,All Other Antidiarrhoeals,True
+Sucral Suspension,All Other Anti Ulcerants,sucralfate,All Other Anti Ulcerants,True
+Sucrafil Suspension Sugar Free,All Other Anti Ulcerants,sucralfate,All Other Anti Ulcerants,True
+Sparacid DS Suspension,All Other Anti Ulcerants,sucralfate,All Other Anti Ulcerants,True
+Sparacid Syrup,All Other Anti Ulcerants,sucralfate,All Other Anti Ulcerants,True
+Sucral Cream,All Other Anti Ulcerants,sucralfate,Anti Ulcerants With Antibiotics,False
+Ancool SF Suspension,All Other Anti Ulcerants,sucralfate,All Other Anti Ulcerants,True
+Sufrate O Suspension,All Other Anti Ulcerants,sucralfate,All Other Anti Ulcerants,True
+Macralfate Suspension,All Other Anti Ulcerants,sucralfate,All Other Anti Ulcerants,True
+SR Fil Enema,All Other Anti Ulcerants,sucralfate,All Other Anti Ulcerants,True
+Ondem -MD 4 Tablet,Antacids Antiflatulents And Carminatives,ondansetron,Serotonin Antagonist Antiemetics Antinauseants,False
+Vomikind -MD 4 Tablet,Antacids Antiflatulents And Carminatives,ondansetron,Serotonin Antagonist Antiemetics Antinauseants,False
+Emeset 4 Tablet,Antacids Antiflatulents And Carminatives,ondansetron,Serotonin Antagonist Antiemetics Antinauseants,False
+Ondem 4 Tablet,Antacids Antiflatulents And Carminatives,ondansetron,Serotonin Antagonist Antiemetics Antinauseants,False
+Zofer MD 4 Tablet,Antacids Antiflatulents And Carminatives,ondansetron,Serotonin Antagonist Antiemetics Antinauseants,False
+Vomikind Syrup,Antacids Antiflatulents And Carminatives,ondansetron,Serotonin Antagonist Antiemetics Antinauseants,False
+Emeset Injection 2ml,Antacids Antiflatulents And Carminatives,ondansetron,Serotonin Antagonist Antiemetics Antinauseants,False
+Ondem Syrup,Antacids Antiflatulents And Carminatives,ondansetron,Serotonin Antagonist Antiemetics Antinauseants,False
+Emeset Juicy Lemon Syrup,Antacids Antiflatulents And Carminatives,ondansetron,Serotonin Antagonist Antiemetics Antinauseants,False
+Ondem Injection,Antacids Antiflatulents And Carminatives,ondansetron,Serotonin Antagonist Antiemetics Antinauseants,False
+Zofer 4mg Tablet,Antacids Antiflatulents And Carminatives,ondansetron,Serotonin Antagonist Antiemetics Antinauseants,False
+Vomiford -MD Tablet,Antacids Antiflatulents And Carminatives,ondansetron,Serotonin Antagonist Antiemetics Antinauseants,False
+Emsetron 4mg Tablet,Antacids Antiflatulents And Carminatives,ondansetron,Serotonin Antagonist Antiemetics Antinauseants,False
+Periset MD Tablet,Antacids Antiflatulents And Carminatives,ondansetron,Serotonin Antagonist Antiemetics Antinauseants,False
+Ondem-MD 8 Tablet,Antacids Antiflatulents And Carminatives,ondansetron,Serotonin Antagonist Antiemetics Antinauseants,False
+Vomikind Injection,Antacids Antiflatulents And Carminatives,ondansetron,Serotonin Antagonist Antiemetics Antinauseants,False
+Emigo-MD Tablet,Antacids Antiflatulents And Carminatives,ondansetron,Serotonin Antagonist Antiemetics Antinauseants,False
+ZOFER 4 MG INJECTION,Antacids Antiflatulents And Carminatives,ondansetron,Serotonin Antagonist Antiemetics Antinauseants,False
+Emeset 8 Tablet,Antacids Antiflatulents And Carminatives,ondansetron,Serotonin Antagonist Antiemetics Antinauseants,False
+Zofer 2mg Oral Solution,Antacids Antiflatulents And Carminatives,ondansetron,Serotonin Antagonist Antiemetics Antinauseants,False
+Vomikind-Fast Strip,Antacids Antiflatulents And Carminatives,ondansetron,Serotonin Antagonist Antiemetics Antinauseants,False
+Cataspa Tablet,Antispasmodic Analgesic Combinations,diclofenac + dicyclomine,Antispasmodics Combined With Other Products,False
+Superspas RF Injection,Antispasmodic Analgesic Combinations,diclofenac + dicyclomine,Antispasmodic Analgesic Combinations,True
+Nobel Spas RF 10mg/ml/25mg/ml Injection,Antispasmodic Analgesic Combinations,diclofenac + dicyclomine,Antispasmodic Analgesic Combinations,True
+Spasmo Proxyvon Forte Injection,Antispasmodic Analgesic Combinations,diclofenac + dicyclomine,Antispasmodic Analgesic Combinations,True
+Aquadol Spas 20mg/50mg Injection,Antispasmodic Analgesic Combinations,diclofenac + dicyclomine,Antispasmodic Analgesic Combinations,True
+Dynapar Spas 10mg/50mg Tablet,Antispasmodic Analgesic Combinations,diclofenac + dicyclomine,Antispasmodics Combined With Other Products,False
+Aquadol Spas Tablet,Antispasmodic Analgesic Combinations,diclofenac + dicyclomine,Antispasmodics Combined With Other Products,False
+Stelbid Tablet,Antispasmodic Ataractic Combinations,isopropamide + trifluoperazine,Antispasmodic Ataractic Combinations,True
+Stelbid 2 Tablet,Antispasmodic Ataractic Combinations,isopropamide + trifluoperazine,Antispasmodic Ataractic Combinations,True
+Isorez 5mg/1mg Tablet,Antispasmodic Ataractic Combinations,isopropamide + trifluoperazine,Antispasmodic Ataractic Combinations,True
+Stelbid 5mg/2mg Tablet,Antispasmodic Ataractic Combinations,isopropamide + trifluoperazine,Antispasmodic Ataractic Combinations,True
+Drotin-M Tablet,Antispasmodics Combined With Other Products,drotaverine + mefenamic acid,Antispasmodics Combined With Other Products,True
+Dvn Plus 80 mg/250 mg Tablet,Antispasmodics Combined With Other Products,drotaverine + mefenamic acid,Antispasmodics Combined With Other Products,True
+Drotikind M 80 mg/250 mg Tablet,Antispasmodics Combined With Other Products,drotaverine + mefenamic acid,Antispasmodics Combined With Other Products,True
+Drofem Tablet,Antispasmodics Combined With Other Products,drotaverine + mefenamic acid,Antispasmodics Combined With Other Products,True
+Tavera M Tablet,Antispasmodics Combined With Other Products,drotaverine + mefenamic acid,Antispasmodics Combined With Other Products,True
+Dot M 80 mg/250 mg Tablet,Antispasmodics Combined With Other Products,drotaverine + mefenamic acid,Antispasmodics Combined With Other Products,True
+Tame D 80 mg/250 mg Tablet,Antispasmodics Combined With Other Products,drotaverine + mefenamic acid,Antispasmodics Combined With Other Products,True
+Spurge Tablet,Antispasmodics Combined With Other Products,drotaverine + mefenamic acid,Antispasmodics Combined With Other Products,True
+Clomin DM Tablet,Antispasmodics Combined With Other Products,drotaverine + mefenamic acid,Antispasmodics Combined With Other Products,True
+Drotine MF 80mg/250mg Tablet,Antispasmodics Combined With Other Products,drotaverine + mefenamic acid,Antispasmodics Combined With Other Products,True
+Omez Capsule,Anti Ulcerants Acid Pump Inhibitors,omeprazole,Anti Ulcerants Acid Pump Inhibitors,True
+Omee Capsule,Anti Ulcerants Acid Pump Inhibitors,omeprazole,Anti Ulcerants Acid Pump Inhibitors,True
+Ocid 20 Capsule,Anti Ulcerants Acid Pump Inhibitors,omeprazole,Anti Ulcerants Acid Pump Inhibitors,True
+Omepraz 20mg Capsule,Anti Ulcerants Acid Pump Inhibitors,omeprazole,Anti Ulcerants Acid Pump Inhibitors,True
+Omez 40 Tablet,Anti Ulcerants Acid Pump Inhibitors,omeprazole,Anti Ulcerants Acid Pump Inhibitors,True
+Aciloc 150 Tablet,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Rantac 150 Tablet,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Aciloc 300 Tablet,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Zinetac 150mg Tablet,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Rantac Mint Syrup,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Rantidine 150mg Tablet,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Rantac OD 300 Tablet CR,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Monorin 150 Tablet,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Aciloc Injection,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Rantac 300 Tablet,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Rantop Mango Syrup,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Histac 150 Tablet,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Rantac Infant Mint Syrup,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Rantac Injection 2ml,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Ranidom PD 75mg/5ml Syrup,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+R-Loc 150 Tablet,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Ranitin 150 Tablet,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Zinetac 300mg Tablet,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Histac Evt Tablet,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Zynol 150mg Tablet,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Histac 300 Tablet,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Montac Tablet,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Raninec 150mg Tablet,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Zinemac 150 Tablet,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Aciloc Only Oral Liquid,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Jeetac 150 Tablet,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Nicotac 150mg Tablet,Anti Ulcerants H2 Antagonists,ranitidine,Anti Ulcerants H2 Antagonists,True
+Misoprost 200 Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Cytolog Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Zitotec 200mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Miso 200mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Misoprost 25 Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Prestakind 200mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Misoclear 200mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Misoprost 600 Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Pph Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Mistol 200mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Miso-Gyn 200 Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+M Prost 200mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Cytolog 600 Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Mesopil 200mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Tector 200mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Zitotec 25mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Misoprost 100mg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Cedate F Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+L Pill 200mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Misorest 200mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Kontrac 200mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+L Pill 600mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Colestol 100mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Emtee 25mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Miso-Gyn 25mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Misrogen 200mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Misotol 200mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Misogen 200mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Misopres 200mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Mst Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Pregclear 200mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Misogest 200mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Misnol 200mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Colestol 200mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Cervisure 600mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Mizolast 200mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Misolog 200mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Uniprest Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Misobort 200mcg Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Misogest Tablet,Anti Ulcerants Prostaglandins,misoprostol,Other Sex Hormones And Similar Products,False
+Pylokit Kit,Anti Ulcerants With Antibiotics,clarithromycin + lansoprazole + tinidazole,Anti Ulcerants With Antibiotics,True
+Heligo 500 mg/250 mg/30 mg Kit,Anti Ulcerants With Antibiotics,clarithromycin + lansoprazole + tinidazole,Anti Ulcerants With Antibiotics,True
+Ltc Kit,Anti Ulcerants With Antibiotics,clarithromycin + lansoprazole + tinidazole,Anti Ulcerants With Antibiotics,True
+L.T.C. 500mg/250mg/30mg Tabcap,Anti Ulcerants With Antibiotics,clarithromycin + lansoprazole + tinidazole,Anti Ulcerants With Antibiotics,True
+Liv Pure DS Syrup,Cholagogue Lipotropic Combinations,tricholine,All Other Cholesterol Triglyceride Regulators,False
+Trisolin Syrup,Cholagogue Lipotropic Combinations,tricholine,All Other Cholesterol Triglyceride Regulators,False
+Tricit Syrup,Cholagogue Lipotropic Combinations,tricholine,All Other Cholesterol Triglyceride Regulators,False
+Trichodol Liquid,Cholagogue Lipotropic Combinations,tricholine,All Other Cholesterol Triglyceride Regulators,False
+Soblin Syrup,Cholagogue Lipotropic Combinations,tricholine,All Other Cholesterol Triglyceride Regulators,False
+Trisyp Syrup,Cholagogue Lipotropic Combinations,tricholine,All Other Cholesterol Triglyceride Regulators,False
+Castophene Tablet,Contact Laxatives,phenolphthalein,Contact Laxatives,True
+Aciloc RD 20 Tablet,Gastroprokinetics,domperidone + omeprazole,Gastroprokinetics,True
+Omez-Dsr Capsule,Gastroprokinetics,domperidone + omeprazole,Gastroprokinetics,True
+Ganaton Tablet,Gastroprokinetics,itopride,Gastroprokinetics,True
+Sompraz L Capsule SR,Gastroprokinetics,esomeprazole + levosulpiride,Anti Ulcerants Acid Pump Inhibitors,False
+Ganaton Total Capsule SR,Gastroprokinetics,itopride + pantoprazole,Gastroprokinetics,True
+Nexpro L Capsule ER,Gastroprokinetics,esomeprazole + levosulpiride,Anti Ulcerants Acid Pump Inhibitors,False
+Omee D Capsule,Gastroprokinetics,domperidone + omeprazole,Gastroprokinetics,True
+Cintodac Capsule,Gastroprokinetics,cinitapride + pantoprazole,Gastroprokinetics,True
+Hepamerz Tablet,Hepatic Protectors Lipotropics,l-ornithine l-aspartate + pancreatin,Hepatic Protectors Lipotropics,True
+Hepamerz 150mg/100mg Tablet,Hepatic Protectors Lipotropics,l-ornithine l-aspartate + pancreatin,Hepatic Protectors Lipotropics,True
+Livcare Syrup,Hepatic Protectors Lipotropics,l-ornithine l-aspartate + pancreatin,Hepatic Protectors Lipotropics,True
+Hepalair 150 mg/100 mg Tablet,Hepatic Protectors Lipotropics,l-ornithine l-aspartate + pancreatin,Hepatic Protectors Lipotropics,True
+Biohep Tablet,Hepatic Protectors Lipotropics,l-ornithine l-aspartate + pancreatin,Hepatic Protectors Lipotropics,True
+Ciplox 500 Tablet,Intestinal Anti Infective Antidiarrhoeals,ciprofloxacin,Fluoroquinolones,False
+Cifran 500 Tablet,Intestinal Anti Infective Antidiarrhoeals,ciprofloxacin,Fluoroquinolones,False
+Nor Metrogyl Suspension,Intestinal Anti Infective Antidiarrhoeals,metronidazole + norfloxacin,Intestinal Anti Infective Antidiarrhoeals,True
+Ciprodac 500 Tablet,Intestinal Anti Infective Antidiarrhoeals,ciprofloxacin,Fluoroquinolones,False
+Ciprobid 500 Tablet,Intestinal Anti Infective Antidiarrhoeals,ciprofloxacin,Fluoroquinolones,False
+Colistin Injection,Intestinal Anti Infective Antidiarrhoeals,colistimethate,Intestinal Anti Infective Antidiarrhoeals,True
+Cipro 500mg Tablet,Intestinal Anti Infective Antidiarrhoeals,ciprofloxacin,Fluoroquinolones,False
+Ciplox 250 Tablet,Intestinal Anti Infective Antidiarrhoeals,ciprofloxacin,Fluoroquinolones,False
+Balacol 750mg Capsule,Intestinal Anti Inflammatory Agents,balsalazide,Antacids Antiflatulents And Carminatives,False
+COLOREX 750MG CAPSULE,Intestinal Anti Inflammatory Agents,balsalazide,Antacids Antiflatulents And Carminatives,False
+Cozabal 750mg Tablet,Intestinal Anti Inflammatory Agents,balsalazide,Antacids Antiflatulents And Carminatives,False
+Intazide 750mg Capsule,Intestinal Anti Inflammatory Agents,balsalazide,Antacids Antiflatulents And Carminatives,False
+Balsacol 750mg Capsule,Intestinal Anti Inflammatory Agents,balsalazide,Antacids Antiflatulents And Carminatives,False
+Doxinate Plus Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,Tetracyclines And Combinations,False
+Vomilast Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,Tetracyclines And Combinations,False
+Doxinate Forte Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,Tetracyclines And Combinations,False
+Vomilast -OD Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,Tetracyclines And Combinations,False
+Sysfol Plus Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,Tetracyclines And Combinations,False
+Vominos Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,Tetracyclines And Combinations,False
+Sinate -OD Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,Tetracyclines And Combinations,False
+Doxyla B6 Plus Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,Tetracyclines And Combinations,False
+Rest Aid Plus Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,Tetracyclines And Combinations,False
+NV Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,Tetracyclines And Combinations,False
+Goodmorn Plus Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,Tetracyclines And Combinations,False
+Oxidox 10mg/10mg/2.5mg Capsule,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,Tetracyclines And Combinations,False
+Easypreg OD 20mg/20mg/5mg Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,Tetracyclines And Combinations,False
+Doxynate Plus 20mg/20mg/5mg Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,Tetracyclines And Combinations,False
+Sinate Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,Tetracyclines And Combinations,False
+Pregvom Plus 10mg/10mg/5mg Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,Tetracyclines And Combinations,False
+Panlipase Capsule,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Creon 25000 Capsule,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Creon 10000 Capsule,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Enzar-HS Capsule,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Panlipase 25000 Capsule,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Festal N Tablet,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Lupase 10000 Tablet,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Digemax Tablet,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Enzar 10000 Capsule,Pancreatic Enzymes,pancreatin,Intestinal Anti Inflammatory Agents,False
+Lupase 25000 Tablet,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Digeplex T Tablet,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Agna 10000 Capsule DR,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Digeplex 500mg Tablet,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Cadipan 300mg Capsule,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Panzynorm-HS Tablet,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Panstal Capsule,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Agna 25000 Capsule DR,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Panzynorm-N Tablet,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Creon 40000 Capsule,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Neutrizyme P Tablet,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Pancrehenz 25000 Capsule,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Serutan 212.5mg Tablet,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Panstal Plus 10000 Capsule DR,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Enzelo 150mg Tablet,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Enzox-Forte Tablet,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Enzabil Tablet,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Creon SD Minimicrospheres,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Enzase 10000 Tablet,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Panstal N Tablet,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Enzase 25000 Tablet,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Pancrehenz 10000 Capsule,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Enzar 40000 Capsule,Pancreatic Enzymes,pancreatin,Intestinal Anti Inflammatory Agents,False
+Lipcerna 25000 Capsule DR,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Panmate Capsule,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Enzelo 300mg Tablet,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Creopase Capsule,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Encremin Capsule,Pancreatic Enzymes,pancreatin,Hepatic Protectors Lipotropics,False
+Anafortan 25 mg/300 mg Tablet,Plain Antispasmodics And Anticholinergics,camylofin + paracetamol,Antispasmodic Analgesic Combinations,False
+Anaspas Tablet,Plain Antispasmodics And Anticholinergics,camylofin + diclofenac,Antispasmodics Combined With Other Products,False
+Anafortan Syrup,Plain Antispasmodics And Anticholinergics,camylofin + paracetamol,Antispasmodic Analgesic Combinations,False
+Bigspas-P Tablet,Plain Antispasmodics And Anticholinergics,camylofin + paracetamol,Antispasmodic Analgesic Combinations,False
+Spasmonorm Tablet,Plain Antispasmodics And Anticholinergics,camylofin + diclofenac,Antispasmodics Combined With Other Products,False
+Anafortan-MF 50mg/250mg Tablet,Plain Antispasmodics And Anticholinergics,camylofin + mefenamic acid,Antispasmodic Analgesic Combinations,False
+Anaspas 25mg Injection,Plain Antispasmodics And Anticholinergics,camylofin + diclofenac,Antispasmodics Combined With Other Products,False
+EME OD Tablet MD,Serotonin Antagonist Antiemetics Antinauseants,palonosetron,Serotonin Antagonist Antiemetics Antinauseants,True
+Palozac 0.50 Capsule,Serotonin Antagonist Antiemetics Antinauseants,palonosetron,Serotonin Antagonist Antiemetics Antinauseants,True
+Themiset 75mg Injection,Serotonin Antagonist Antiemetics Antinauseants,palonosetron,Serotonin Antagonist Antiemetics Antinauseants,True
+Palnox 0.25mg Injection,Serotonin Antagonist Antiemetics Antinauseants,palonosetron,Serotonin Antagonist Antiemetics Antinauseants,True
+Palzen 0.25mg Injection,Serotonin Antagonist Antiemetics Antinauseants,palonosetron,Serotonin Antagonist Antiemetics Antinauseants,True
+Aloxy Capsule,Serotonin Antagonist Antiemetics Antinauseants,palonosetron,Serotonin Antagonist Antiemetics Antinauseants,True
+Laxitol Syrup,Softners Emollients,benzoic acid + lactitol,Bulk Producers,False
+Eva Q Syrup Child Pack,Softners Emollients,benzoic acid + lactitol,Bulk Producers,False
+Ovares -SR Tablet,Androgens Excluding G3 E G3 F,dehydroepiandrosterone + folic acid,Androgens Excluding G3 E G3 F,True
+Ovares Soft Gelatin Capsule,Androgens Excluding G3 E G3 F,dehydroepiandrosterone + folic acid,Androgens Excluding G3 E G3 F,True
+Coedhea Plus Capsule,Androgens Excluding G3 E G3 F,dehydroepiandrosterone + l-methyl folate,Androgens Excluding G3 E G3 F,True
+Testanon 50mg/1ml Injection,Androgens Excluding G3 E G3 F,testosterone,Androgens Excluding G3 E G3 F,True
+Lupi-HMG 75 Injection,Gonadotrophins Including Other Ovulation Stimulants,menotrophin,Gonadotrophins Including Other Ovulation Stimulants,True
+Ova Plus 100mg Tablet,Gonadotrophins Including Other Ovulation Stimulants,enclomiphene,Gonadotrophins Including Other Ovulation Stimulants,True
+Lupi-HMG 150 Injection,Gonadotrophins Including Other Ovulation Stimulants,menotrophin,Gonadotrophins Including Other Ovulation Stimulants,True
+Goodova 50 Capsule,Gonadotrophins Including Other Ovulation Stimulants,clomiphene + melatonin,Gonadotrophins Including Other Ovulation Stimulants,True
+Clomipure 100 Capsule,Gonadotrophins Including Other Ovulation Stimulants,clomiphene + melatonin,Gonadotrophins Including Other Ovulation Stimulants,True
+Fas 3 Kit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Zocon AS Tablet,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+VDM Kit 150mg/1000mg/1000mg Tablet,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Leezole-3 -Kit Tablet,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Triokit 150mg/1000mg/1000mg Tablet,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Gynotrim Kit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Secnil Kit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Nuforce SZ Kit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Afs 3 Kit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Azithral XP 150mg/1000mg/1000mg Tablet,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Azobat 3 Kit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Triokit Combikit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Btc Kit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Fungid 3 Kit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Saf Pid 150 mg/1000 mg/1000 mg Tablet,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Onecan Trikit 150mg/1000mg/2000mg Kit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Seczi-3 Kit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Smf Kit 150 mg/500 mg/1000 mg Tablet,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Aziwin FS Kit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+A-3 Kit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Shie Kit 150 mg/1000 mg/1000 mg Tablet,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Azithro 150 mg/1000 mg/1000 mg Tablet,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Eve 150mg/1000mg/1000mg Kit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+AZAX FS KIT,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Azined SF Kit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Dol-Kit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+F Zole AS Kit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Saf Pid 150mg/1000mg/1000mg Tablet,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Triokit VG Capsule,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Safkit 150 mg/1000 mg/1000 mg Tablet,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Azile-SF Kit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,Gynaecological Antibiotics Sulphonamides,True
+Orofer S Injection,Haematinics Iron And All Combinations,iron,Haematinics Iron And All Combinations,True
+Orofer S 200 Injection,Haematinics Iron And All Combinations,iron,Haematinics Iron And All Combinations,True
+Ferikind-S 100 Injection,Haematinics Iron And All Combinations,iron,Haematinics Iron And All Combinations,True
+Jectocos 50mg Injection,Haematinics Iron And All Combinations,iron,Haematinics Iron And All Combinations,True
+Rubired S 100mg Injection,Haematinics Iron And All Combinations,iron,Haematinics Iron And All Combinations,True
+R.B Tone 50mg Injection,Haematinics Iron And All Combinations,iron,Haematinics Iron And All Combinations,True
+Irozorb S 50mg Injection,Haematinics Iron And All Combinations,iron,Haematinics Iron And All Combinations,True
+Primolut-N Tablet,Hormonal Contraceptives Systemic,norethisterone,Androgens Excluding G3 E G3 F,False
+Regestrone 5mg Tablet,Hormonal Contraceptives Systemic,norethisterone,Androgens Excluding G3 E G3 F,False
+Crina-NCR 10mg Tablet,Hormonal Contraceptives Systemic,norethisterone,Androgens Excluding G3 E G3 F,False
+Regestrone CR 10mg Tablet,Hormonal Contraceptives Systemic,norethisterone,Androgens Excluding G3 E G3 F,False
+Sysron-N Tablet,Hormonal Contraceptives Systemic,norethisterone,Androgens Excluding G3 E G3 F,False
+Gynaset Tablet,Hormonal Contraceptives Systemic,norethisterone,Androgens Excluding G3 E G3 F,False
+Norlut-N Tablet,Hormonal Contraceptives Systemic,norethisterone,Androgens Excluding G3 E G3 F,False
+Crina-NCR 15mg Tablet,Hormonal Contraceptives Systemic,norethisterone,Androgens Excluding G3 E G3 F,False
+Sysron-NCR Tablet,Hormonal Contraceptives Systemic,norethisterone,Androgens Excluding G3 E G3 F,False
+Cycloreg Tablet,Hormonal Contraceptives Systemic,norethisterone,Androgens Excluding G3 E G3 F,False
+DUB 5 Tablet,Hormonal Contraceptives Systemic,norethisterone,Androgens Excluding G3 E G3 F,False
+Methergin Tablet,Labour Inducers,methylergometrine,Labour Inhibitors,False
+Methergin Injection,Labour Inducers,methylergometrine,Labour Inducers,True
+Utergin 0.125mg Tablet,Labour Inducers,methylergometrine,Labour Inhibitors,False
+Methargo Tablet,Labour Inducers,methylergometrine,Labour Inhibitors,False
+Methygin 0.125mg Tablet,Labour Inducers,methylergometrine,Labour Inhibitors,False
+Methylergometrine 0.125mg Tablet,Labour Inducers,methylergometrine,Labour Inhibitors,False
+METHERGIN 0.25 MG INJECTION,Labour Inducers,methylergometrine,Labour Inducers,True
+Mem 0.2mg Injection,Labour Inducers,methylergometrine,Labour Inducers,True
+Ergolin 0.125mg Tablet,Labour Inducers,methylergometrine,Labour Inhibitors,False
+Metharmed 0.125mg Tablet,Labour Inducers,methylergometrine,Labour Inhibitors,False
+Methygin 0.2mg Injection,Labour Inducers,methylergometrine,Labour Inducers,True
+Mergin 0.125mg Tablet,Labour Inducers,methylergometrine,Labour Inhibitors,False
+Utergin 0.2mg Injection,Labour Inducers,methylergometrine,Labour Inducers,True
+Lerin Tablet,Labour Inducers,methylergometrine,Labour Inhibitors,False
+Methargal 0.125mg Tablet,Labour Inducers,methylergometrine,Labour Inhibitors,False
+Metharmed 0.2mg Injection,Labour Inducers,methylergometrine,Labour Inducers,True
+Ergolin 0.2mg Injection,Labour Inducers,methylergometrine,Labour Inducers,True
+Ergagin 0.125mg Tablet,Labour Inducers,methylergometrine,Labour Inhibitors,False
+Methadin 0.2mg Injection,Labour Inducers,methylergometrine,Labour Inducers,True
+Harmoni-F Tablet,Other Sex Hormones And Similar Products,cyproterone + ethinyl estradiol + folic acid,Hormonal Contraceptives Systemic,False
+Deca-Durabolin 50 Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Deca-Durabolin 25 Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Metadec 50 Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Deca-Durabolin 100 Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Nandrolone Decanoate 25mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Durabolin 25 Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Metadec 25 Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Decatrolin 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+DD 50 Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Deca Intabolin 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Metabol 25 Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Neurabol Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Avillin 25mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Decabolin 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+DECA DURABOLIN 50 MG INJECTION,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Alkem Nandrolone 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Metadec 100mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Biodebol 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Neurobol 25mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Zestabolin 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Decanevol 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Decatrolin 25mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Revidec 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Andol Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Decaneurophen 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Aumento Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+DD 100 Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Protabol 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Eldeca 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Deca Intabolin 25mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Zaneta 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Metabol 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Deca-Duralin 200mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,Anabolic Hormones Systemic,True
+Petresin 20IU Injection,Antidiuretic Hormones,vasopressin,Antidiuretic Hormones,True
+VPRESS 20 IU INJECTION,Antidiuretic Hormones,vasopressin,Antidiuretic Hormones,True
+Vasopar 20IU Injection,Antidiuretic Hormones,vasopressin,Antidiuretic Hormones,True
+Cpressin P 20IU Injection,Antidiuretic Hormones,vasopressin,Antidiuretic Hormones,True
+Cpressin 40IU Injection,Antidiuretic Hormones,vasopressin,Antidiuretic Hormones,True
+Vascel 20IU Injection,Antidiuretic Hormones,vasopressin,Antidiuretic Hormones,True
+Press UP 20IU Injection,Antidiuretic Hormones,vasopressin,Antidiuretic Hormones,True
+Vasmed Injection,Antidiuretic Hormones,vasopressin,Antidiuretic Hormones,True
+Argipress 20units Injection,Antidiuretic Hormones,vasopressin,Antidiuretic Hormones,True
+Orgalutran 0.25mg Injection,Antigonadotrphin Releasing Hormones,ganirelix,Antigonadotrphin Releasing Hormones,True
+GONARELIX 0.25 MG INJECTION,Antigonadotrphin Releasing Hormones,ganirelix,Antigonadotrphin Releasing Hormones,True
+Octride 0.1mg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Octride Depot 30mg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Sandostatin LAR 30mg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Octride Depot 20mg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Sandostatin LAR 20mg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Actide 0.1mg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Octride Depot 10mg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Otide 0.1mg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Octride 0.05mg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Neoctide 0.1mg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Octride Lactic Acid Formula 50mcg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Okeron 0.1mg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Octotide 0.1mg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Octreo 100mcg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Sandostatin 0.1mg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Actide 0.05mg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Neoctide 0.05mg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Otide 0.05mg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Octreo 50mcg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Octotide 0.05mg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+V-Stat 100mcg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Odon 100 Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Odon 50 Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Octatide 50mcg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Octronis 100mcg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Sandostatin LAR 10mg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Sandostatin 0.05mg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Ferotide 0.1mg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Okeron 0.05mg Injection,Antigrowth Hormones,octreotide,Antigrowth Hormones,True
+Tamfil S Capsule PR,Anti Rheumatics Corticosteroid Combinations Systemic,deflazacort + tamsulosin,Anti Rheumatics Corticosteroid Combinations Systemic,True
+Defcort TM Tablet,Anti Rheumatics Corticosteroid Combinations Systemic,deflazacort + tamsulosin,Anti Rheumatics Corticosteroid Combinations Systemic,True
+Tamsukem Plus Capsule PR,Anti Rheumatics Corticosteroid Combinations Systemic,deflazacort + tamsulosin,Anti Rheumatics Corticosteroid Combinations Systemic,True
+Tamflo DFZ Capsule PR,Anti Rheumatics Corticosteroid Combinations Systemic,deflazacort + tamsulosin,Anti Rheumatics Corticosteroid Combinations Systemic,True
+Methimez 10 Tablet,Anti Thyroid Preparation,methimazole,Anti Thyroid Preparation,True
+Methimez 5 Tablet,Anti Thyroid Preparation,methimazole,Anti Thyroid Preparation,True
+Methimercazole 10 Tablet,Anti Thyroid Preparation,methimazole,Anti Thyroid Preparation,True
+Methimercazole 5 Tablet,Anti Thyroid Preparation,methimazole,Anti Thyroid Preparation,True
+Medrol 4mg Tablet,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+Predmet 4 Tablet,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+Medrol 8mg Tablet,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+Predmet 8 Tablet,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+Medrol 16mg Tablet,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+Predmet 16 Tablet,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+Solu-Medrol 1gm Injection,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+Solu-Medrol 40mg Injection,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+Nucort-M4 Tablet DT,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+Ivepred 16 Tablet,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+Zempred 8 Tablet,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+Solu-Medrol 500mg Injection,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+Depo-Medrol 40mg Injection,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+Ivepred 4 Tablet,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+Nucort-M8 Tablet DT,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+Solu-Medrol 125mg Injection,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+Zempred 4 Tablet,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+MP 16 Tablet,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+Depo-Medrol 80mg Injection,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+Zempred 16 Tablet,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+Macpred 4 Tablet,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+DEPOPRED 40 MG INJECTION,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+MP 4mg Tablet,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+Neo-Drol 40mg Injection,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+Ivepred 40mg Injection,Systemic Corticosteroids Plain,methylprednisolone,Eye Ear Corticosteroids,False
+Thyronorm 25mcg Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyronorm 50mcg Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyrox 50 Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Eltroxin 100mcg Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyrox 25 Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Eltroxin 50mcg Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyronorm 100mcg Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyronorm 75mcg Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyronorm 12.5mcg Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Eltroxin 25mcg Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyrox 100 Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyrox 75 Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Eltroxin 75mcg Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyroxoin Sodium 25mcg Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyrox 12.5 Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyronorm 62.5mcg Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyronorm 125mcg Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyronorm 37.5mcg Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyronorm 88mcg Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyronorm 150mcg Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Eltroxin 125mcg Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Euthyrox 50 Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyrox 125 Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Euthyrox 25 Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyrox 88 Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Euthyrox 100 Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyrox 150 Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Euthyrox 75 Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyrox 62.5mcg Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyronorm 112mcg Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Eltroxin 88mcg Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyroup 50 Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyrocare 100mcg Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyrochek 25mcg Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Lethyrox 50 Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Lethyrox 25 Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyrofit 25 Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyroup 25 Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Thyrox 200 Tablet,Thyroid Preparation,thyroxine,Drugs Used In Alcohol Dependence,False
+Cerevate 90mg Tablet,All Other Cns Drugs,cerebroprotein hydrolysate,Nootropics,False
+Cognifast Tablet,All Other Cns Drugs,cerebroprotein hydrolysate,Nootropics,False
+Cognistar 60 Injection,All Other Cns Drugs,cerebroprotein hydrolysate,Nootropics,False
+Cerebrolysin Injection,All Other Cns Drugs,cerebroprotein hydrolysate,Nootropics,False
+Cogniza 90mg Tablet,All Other Cns Drugs,cerebroprotein hydrolysate,Nootropics,False
+Cerevion Tablet,All Other Cns Drugs,cerebroprotein hydrolysate,Nootropics,False
+Cerebrain 90mg Tablet,All Other Cns Drugs,cerebroprotein hydrolysate,Nootropics,False
+Cerevate 60mg Injection,All Other Cns Drugs,cerebroprotein hydrolysate,Nootropics,False
+Cerehenz 60mg Injection,All Other Cns Drugs,cerebroprotein hydrolysate,Nootropics,False
+Cognione 90mg Tablet,All Other Cns Drugs,cerebroprotein hydrolysate,Nootropics,False
+Cogniza 60mg Injection,All Other Cns Drugs,cerebroprotein hydrolysate,Nootropics,False
+Ceretop 90mg Tablet,All Other Cns Drugs,cerebroprotein hydrolysate,Nootropics,False
+Cognistar 30 Injection,All Other Cns Drugs,cerebroprotein hydrolysate,Nootropics,False
+Cerebrocip 60mg Injection,All Other Cns Drugs,cerebroprotein hydrolysate,Nootropics,False
+Cognifast 60mg Injection,All Other Cns Drugs,cerebroprotein hydrolysate,Nootropics,False
+Donep 5 Tablet,Anti Alzheimer Products,donepezil,Anti Alzheimer Products,True
+Aricep 5 Tablet,Anti Alzheimer Products,donepezil,Anti Alzheimer Products,True
+Alzil 5 Tablet,Anti Alzheimer Products,donepezil,Anti Alzheimer Products,True
+Donep 10 Tablet,Anti Alzheimer Products,donepezil,Anti Alzheimer Products,True
+Aricep 10 Tablet,Anti Alzheimer Products,donepezil,Anti Alzheimer Products,True
+Donetaz SR 11.5 Tablet,Anti Alzheimer Products,donepezil,Anti Alzheimer Products,True
+Donecept 5 Tablet,Anti Alzheimer Products,donepezil,Anti Alzheimer Products,True
+Nexito Plus Tablet,Anti Depressants And Mood Stabilisers,clonazepam + escitalopram,Anti Epileptics,False
+Nexito Forte Tablet,Anti Depressants And Mood Stabilisers,clonazepam + escitalopram,Anti Epileptics,False
+Clonafit Plus Tablet,Anti Depressants And Mood Stabilisers,clonazepam + escitalopram,Anti Epileptics,False
+Stalopam Plus Tablet,Anti Depressants And Mood Stabilisers,clonazepam + escitalopram,Anti Epileptics,False
+Nexito LS Tablet,Anti Depressants And Mood Stabilisers,clonazepam + escitalopram,Anti Epileptics,False
+Depran-L Tablet,Anti Depressants And Mood Stabilisers,clonazepam + escitalopram,Anti Epileptics,False
+Depran 10 Tablet,Anti Depressants And Mood Stabilisers,clonazepam + escitalopram,Anti Epileptics,False
+Feliz S Plus Tablet,Anti Depressants And Mood Stabilisers,clonazepam + escitalopram,Anti Epileptics,False
+Szetalo Plus Tablet,Anti Depressants And Mood Stabilisers,clonazepam + escitalopram,Anti Epileptics,False
+Rexipra Plus Tablet,Anti Depressants And Mood Stabilisers,clonazepam + escitalopram,Anti Epileptics,False
+Lyrica 75mg Capsule,Anti Epileptics,pregabalin,Anti Epileptics,True
+Pregalin 75 Capsule,Anti Epileptics,pregabalin,Anti Epileptics,True
+Oxetol 300 Tablet,Anti Epileptics,oxcarbazepine,Anti Epileptics,True
+Divaa -OD 500 Tablet ER,Anti Epileptics,divalproex,Anti Depressants And Mood Stabilisers,False
+Dicorate ER 500 Tablet,Anti Epileptics,divalproex,Anti Depressants And Mood Stabilisers,False
+Maxgalin 75 Capsule,Anti Epileptics,pregabalin,Anti Epileptics,True
+Dicorate ER 500 Tablet,Anti Epileptics,divalproex,Anti Depressants And Mood Stabilisers,False
+Suminat 50 Tablet,Anti Migraine Preparations,sumatriptan,Anti Migraine Preparations,True
+Suminat 25 Tablet,Anti Migraine Preparations,sumatriptan,Anti Migraine Preparations,True
+Suminat Nasal Spray,Anti Migraine Preparations,sumatriptan,Anti Migraine Preparations,True
+Sumitrex 50mg Tablet,Anti Migraine Preparations,sumatriptan,Anti Migraine Preparations,True
+Suminat 100 Tablet,Anti Migraine Preparations,sumatriptan,Anti Migraine Preparations,True
+Sumitrex 25mg Tablet,Anti Migraine Preparations,sumatriptan,Anti Migraine Preparations,True
+Suminat Fast 25mg Tablet,Anti Migraine Preparations,sumatriptan,Anti Migraine Preparations,True
+Imijet 500mg Injection,Anti Migraine Preparations,sumatriptan,Anti Migraine Preparations,True
+Pramipex 0.25 Tablet,Anti Parkinson Drugs,pramipexole,Anti Parkinson Drugs,True
+Pramipex 0.5 Tablet,Anti Parkinson Drugs,pramipexole,Anti Parkinson Drugs,True
+Pramipex 0.125 Tablet,Anti Parkinson Drugs,pramipexole,Anti Parkinson Drugs,True
+Pramirol 0.25 Tablet,Anti Parkinson Drugs,pramipexole,Anti Parkinson Drugs,True
+Pramipex ER 0.375 Tablet,Anti Parkinson Drugs,pramipexole,Anti Parkinson Drugs,True
+Pramipex 1 Tablet,Anti Parkinson Drugs,pramipexole,Anti Parkinson Drugs,True
+Pramipex ER 0.75 Tablet,Anti Parkinson Drugs,pramipexole,Anti Parkinson Drugs,True
+Pramirol SR 0.26 Tablet,Anti Parkinson Drugs,pramipexole,Anti Parkinson Drugs,True
+Pramirol 0.5 Tablet,Anti Parkinson Drugs,pramipexole,Anti Parkinson Drugs,True
+Nicotex 4mg Paan Sugar Free Chewing Gums,Anti Smoking Products,nicotine,B Complex,False
+Nicotex 4mg Mint Plus Sugar Free Chewing Gums,Anti Smoking Products,nicotine,B Complex,False
+Nicogum 4 Nicotine Gum Fresh Mint Sugar Free,Anti Smoking Products,nicotine,B Complex,False
+Nicotex 4mg with Teeth Whitening Mint Plus,Anti Smoking Products,nicotine,B Complex,False
+Nicotex 4mg Sugar Free Classic Fresh Mint Chewing Gums,Anti Smoking Products,nicotine,B Complex,False
+Nicotex Sugar Free 4mg Chewing Gums,Anti Smoking Products,nicotine,B Complex,False
+Nixit 4mg Frost mint Lozenges,Anti Smoking Products,nicotine,B Complex,False
+Nicogum 2 Mini Mint Plus Sugar Free Lozenges,Anti Smoking Products,nicotine,B Complex,False
+Nicorette 4mg Chewing Gums,Anti Smoking Products,nicotine,B Complex,False
+Nicotex 4mg Fruity Mint Sugar Free Chewing Gums,Anti Smoking Products,nicotine,B Complex,False
+Nicotex 4mg Cinnamon Sugar Free Chewing Gums,Anti Smoking Products,nicotine,B Complex,False
+Niclonz 4 Mint Sugar Free Pastilles,Anti Smoking Products,nicotine,B Complex,False
+Nicotex Plus 4mg Chewing Gums Mint Plus,Anti Smoking Products,nicotine,B Complex,False
+2baconil 4mg Nicotine Gums for Quit Smoking / Tobacco (For More Than 20 Cigarette/Day Smoker) Mint,Anti Smoking Products,nicotine,B Complex,False
+Nicotex Plus 4mg Mint Chewing Gums,Anti Smoking Products,nicotine,B Complex,False
+Vertin 16 Tablet,Antivertigo Products,betahistine,Topical Nasal Preparations Steroidal,False
+Vertin Tablet,Antivertigo Products,betahistine,Topical Nasal Preparations Steroidal,False
+Vertistar -MD 16 Tablet,Antivertigo Products,betahistine,Topical Nasal Preparations Steroidal,False
+Betavert 16 Tablet,Antivertigo Products,betahistine,Topical Nasal Preparations Steroidal,False
+Vertin 24 Tablet,Antivertigo Products,betahistine,Topical Nasal Preparations Steroidal,False
+Vertistar - MD 8 Tablet,Antivertigo Products,betahistine,Topical Nasal Preparations Steroidal,False
+Zevert MD 16 Tablet,Antivertigo Products,betahistine,Topical Nasal Preparations Steroidal,False
+Vertinat 8mg Tablet,Antivertigo Products,betahistine,Topical Nasal Preparations Steroidal,False
+Verbet 16 Tablet,Antivertigo Products,betahistine,Topical Nasal Preparations Steroidal,False
+Vertin OD 48mg Tablet SR,Antivertigo Products,betahistine,Topical Nasal Preparations Steroidal,False
+Betavert 24 Tablet,Antivertigo Products,betahistine,Topical Nasal Preparations Steroidal,False
+Zevert 16 Tablet DT,Antivertigo Products,betahistine,Topical Nasal Preparations Steroidal,False
+Vertin OD 24mg Tablet SR,Antivertigo Products,betahistine,Topical Nasal Preparations Steroidal,False
+Sizodon MD 0.5 Tablet,Atypical Antipsychotics,risperidone,Atypical Antipsychotics,True
+Arip MT 5 Tablet,Atypical Antipsychotics,aripiprazole,Atypical Antipsychotics,True
+Arpizol 5 Tablet,Atypical Antipsychotics,aripiprazole,Atypical Antipsychotics,True
+Risdone 1 Tablet,Atypical Antipsychotics,risperidone,Atypical Antipsychotics,True
+Risdone MT 0.5 Tablet MD,Atypical Antipsychotics,risperidone,Atypical Antipsychotics,True
+Arip MT 10 Tablet,Atypical Antipsychotics,aripiprazole,Atypical Antipsychotics,True
+Arpizol 10 Tablet,Atypical Antipsychotics,aripiprazole,Atypical Antipsychotics,True
+Sizodon 1 Tablet,Atypical Antipsychotics,risperidone,Atypical Antipsychotics,True
+Risdone 2 Tablet,Atypical Antipsychotics,risperidone,Atypical Antipsychotics,True
+Placida Tablet,Conventional Antipsychotics,flupenthixol + melitracen,Conventional Antipsychotics,True
+Franxit 0.5 mg/10 mg Tablet,Conventional Antipsychotics,flupenthixol + melitracen,Conventional Antipsychotics,True
+DEANXIT 0.5 MG/10 MG TABLET,Conventional Antipsychotics,flupenthixol + melitracen,Conventional Antipsychotics,True
+EXZILOR 0.5 MG/10 MG TABLET,Conventional Antipsychotics,flupenthixol + melitracen,Conventional Antipsychotics,True
+Versidep 0.5mg/10mg Tablet,Conventional Antipsychotics,flupenthixol + melitracen,Conventional Antipsychotics,True
+Frestina Tablet,Conventional Antipsychotics,flupenthixol + melitracen,Conventional Antipsychotics,True
+Fluxit Tablet,Conventional Antipsychotics,flupenthixol + melitracen,Conventional Antipsychotics,True
+Melanxit 0.5mg/10mg Tablet,Conventional Antipsychotics,flupenthixol + melitracen,Conventional Antipsychotics,True
+Flupetra 0.5mg/10mg Tablet,Conventional Antipsychotics,flupenthixol + melitracen,Conventional Antipsychotics,True
+Ambulax-FM Tablet,Conventional Antipsychotics,flupenthixol + melitracen,Conventional Antipsychotics,True
+Dizone Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Disulfiram 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Cronodol 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Crotonol 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Esperal Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Recopress 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Alconol 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Dizone 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Chronol 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Deadict 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Genericart Disulfiram 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Alcoban 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Recopress 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Deadict 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Antadict 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Difuram 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Soberol 250 Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Firam 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Alwid 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Desulf 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Tyfusin 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Dsf 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+DFM 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Alconix 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Cronotol 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Disfit 500 Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+De Quit 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Quit 500 Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Tyfusin 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,Drugs Used In Alcohol Dependence,True
+Naltima 50 Tablet,Drugs Used In Opioid Dependence,naltrexone,Drugs Used In Opioid Dependence,True
+Nodict 50mg Tablet,Drugs Used In Opioid Dependence,naltrexone,Drugs Used In Opioid Dependence,True
+Naltrex 50mg Tablet,Drugs Used In Opioid Dependence,naltrexone,Drugs Used In Opioid Dependence,True
+Addtrex Tablet,Drugs Used In Opioid Dependence,naltrexone,Drugs Used In Opioid Dependence,True
+Nalcon 50mg Tablet,Drugs Used In Opioid Dependence,naltrexone,Drugs Used In Opioid Dependence,True
+Naltrawave Tablet,Drugs Used In Opioid Dependence,naltrexone,Drugs Used In Opioid Dependence,True
+Naltreat Tablet,Drugs Used In Opioid Dependence,naltrexone,Drugs Used In Opioid Dependence,True
+Zolfresh 10mg Tablet,Hypnotics Sedatives,zolpidem,Hypnotics Sedatives,True
+Zolfresh 5 Tablet,Hypnotics Sedatives,zolpidem,Hypnotics Sedatives,True
+Nitrest 10 Tablet,Hypnotics Sedatives,zolpidem,Hypnotics Sedatives,True
+Nitrest 5 Tablet,Hypnotics Sedatives,zolpidem,Hypnotics Sedatives,True
+Inzofresh 10 Tablet,Hypnotics Sedatives,zolpidem,Hypnotics Sedatives,True
+Sleep Well 10mg Tablet,Hypnotics Sedatives,zolpidem,Hypnotics Sedatives,True
+Stilnoct 6.25mg Tablet,Hypnotics Sedatives,zolpidem,Hypnotics Sedatives,True
+Stilnoct 12.5mg Tablet,Hypnotics Sedatives,zolpidem,Hypnotics Sedatives,True
+Inspiral 10mg Tablet SR,Nootropics,methylphenidate,All Other Cns Drugs,False
+Addwize 10mg Tablet,Nootropics,methylphenidate,All Other Cns Drugs,False
+Inspiral 5mg Tablet,Nootropics,methylphenidate,All Other Cns Drugs,False
+Inspiral 20mg Tablet SR,Nootropics,methylphenidate,All Other Cns Drugs,False
+Meth OD 10mg Tablet,Nootropics,methylphenidate,All Other Cns Drugs,False
+Concerta 18mg Tablet,Nootropics,methylphenidate,All Other Cns Drugs,False
+Librium 10 Tablet,Tranquillisers,chlordiazepoxide,Antispasmodic Ataractic Combinations,False
+Clonafit Beta Tablet,Tranquillisers,clonazepam + propranolol,Anti Epileptics,False
+Petril Beta 10 Tablet,Tranquillisers,clonazepam + propranolol,Anti Epileptics,False
+Petril Beta 20 Tablet,Tranquillisers,clonazepam + propranolol,Anti Epileptics,False
+Librium 25 Tablet,Tranquillisers,chlordiazepoxide,Antispasmodic Ataractic Combinations,False
+Buspin 5mg Tablet,Tranquillisers,buspirone,Atypical Antipsychotics,False
+Equilibrium 10mg Tablet,Tranquillisers,chlordiazepoxide,Antispasmodic Ataractic Combinations,False
+Psorid 100 Capsule,Artificial Tears And Ocular Lubricants,ciclosporin,Immunosuppressive Agents,False
+Cyclomune 0.05% Eye Drop,Artificial Tears And Ocular Lubricants,ciclosporin,Miotics And Antiglaucoma Preparations,False
+Latoprost Eye Drop,Miotics And Antiglaucoma Preparations,latanoprost,Miotics And Antiglaucoma Preparations,True
+Latoprost RT BKC Free Eye Drop,Miotics And Antiglaucoma Preparations,latanoprost,Miotics And Antiglaucoma Preparations,True
+Xalatan Eye Drop,Miotics And Antiglaucoma Preparations,latanoprost,Miotics And Antiglaucoma Preparations,True
+Alphagan Z Ophthalmic Solution,Miotics And Antiglaucoma Preparations,brimonidine + stabilized oxychloro,Miotics And Antiglaucoma Preparations,True
+Bidin LS Eye Drop,Miotics And Antiglaucoma Preparations,brimonidine,Miotics And Antiglaucoma Preparations,True
+Lacoma PF Eye Drop BAK Free,Miotics And Antiglaucoma Preparations,latanoprost,Miotics And Antiglaucoma Preparations,True
+Alphagan P Ophthalmic Solution,Miotics And Antiglaucoma Preparations,brimonidine + stabilized oxychloro,Miotics And Antiglaucoma Preparations,True
+9 PM Eye Drop,Miotics And Antiglaucoma Preparations,latanoprost,Miotics And Antiglaucoma Preparations,True
+Recofast Tablet,Mydriatics And Cyclopegics,phenylephrine + triprolidine,Ocular Anti Allergics Decongestants Antiseptics,False
+Recofast Syrup,Mydriatics And Cyclopegics,phenylephrine + triprolidine,Other Opthalmologicals,False
+Ocurest Sterile Eye Drop,Ocular Anti Allergics Decongestants Antiseptics,naphazoline + phenylephrine,Ocular Anti Allergics Decongestants Antiseptics,True
+I-Kul Plus Ophthalmic Solution,Ocular Anti Allergics Decongestants Antiseptics,naphazoline + phenylephrine,Ocular Anti Allergics Decongestants Antiseptics,True
+I Boric Eye Drop,Ocular Anti Allergics Decongestants Antiseptics,naphazoline + phenylephrine,Ocular Anti Allergics Decongestants Antiseptics,True
+Opticool Eye Drop,Ocular Anti Allergics Decongestants Antiseptics,naphazoline + phenylephrine,Ocular Anti Allergics Decongestants Antiseptics,True
+Clearine Eye Drops,Ocular Anti Allergics Decongestants Antiseptics,boric acid + naphazoline,Ocular Anti Allergics Decongestants Antiseptics,True
+I Clear Eye Drop,Ocular Anti Allergics Decongestants Antiseptics,naphazoline + phenylephrine,Ocular Anti Allergics Decongestants Antiseptics,True
+Relax Eye Drop,Ocular Anti Allergics Decongestants Antiseptics,naphazoline + phenylephrine,Ocular Anti Allergics Decongestants Antiseptics,True
+Nefcoz Eye Drop,Ocular Anti Allergics Decongestants Antiseptics,naphazoline + phenylephrine,Ocular Anti Allergics Decongestants Antiseptics,True
+Althrocin 500 Tablet,Ophthalmological Anti Infectives Medicines,erythromycin,Macrolides And Similar Types,False
+Mikacin 500mg Injection,Ophthalmological Anti Infectives Medicines,amikacin,Aminoglycosides,False
+Althrocin 250 Tablet,Ophthalmological Anti Infectives Medicines,erythromycin,Macrolides And Similar Types,False
+Ocupol DX Eye Ointment,Ophthalmological Anti Infectives Medicines,chloramphenicol + dexamethasone + polymyxin b,Eye Ear Anti Infectives,False
+Amikacin Sulphate 500mg Injection,Ophthalmological Anti Infectives Medicines,amikacin,Aminoglycosides,False
+Diflucor Eye Drops,Ophthalmological Corticosteroids,difluprednate,Ophthalmological Corticosteroids,True
+Flupred 0.05% Eye Drop,Ophthalmological Corticosteroids,difluprednate,Ophthalmological Corticosteroids,True
+Enpred Eye Drop,Ophthalmological Corticosteroids,difluprednate,Ophthalmological Corticosteroids,True
+Megabrom Eye Drop,Opthalmological Nsaids,bromfenac,Opthalmological Nsaids,True
+Flur Ophthalmic Solution,Opthalmological Nsaids,flurbiprofen,Opthalmological Nsaids,True
+Moxicip KT Eye Drop,Opthalmological Nsaids,ketorolac + moxifloxacin,Opthalmological Nsaids,True
+Ciplox Eye/Ear Drops,Eye Ear Anti Infectives,ciprofloxacin,Broad Spectrum Penicillins,False
+Ceflox Eye/Ear Drops,Eye Ear Anti Infectives,ciprofloxacin,Broad Spectrum Penicillins,False
+Toba Eye Drop,Eye Ear Anti Infectives,tobramycin,Ophthalmological Anti Infectives,False
+Tobacin Eye/Ear Drops,Eye Ear Anti Infectives,tobramycin,Ophthalmological Anti Infectives,False
+Tobastar Eye/Ear Drops,Eye Ear Anti Infectives,tobramycin,Ophthalmological Anti Infectives,False
+Zoxan Eye/Ear Drops,Eye Ear Anti Infectives,ciprofloxacin,Broad Spectrum Penicillins,False
+Ciplox D Eye/Ear Drops,Eye Ear Anti Infectives Corticosteroid Combinations,ciprofloxacin + dexamethasone,Eye Ear Anti Infectives Corticosteroid Combinations,True
+Betnesol-N Eye/Ear Drops,Eye Ear Anti Infectives Corticosteroid Combinations,betamethasone + neomycin,Eye Ear Anti Infectives,False
+Ceflox-D Eye/Ear Drops,Eye Ear Anti Infectives Corticosteroid Combinations,betamethasone + ciprofloxacin,Eye Ear Anti Infectives Corticosteroid Combinations,True
+Zoxan-D Eye/Ear Drops,Eye Ear Anti Infectives Corticosteroid Combinations,ciprofloxacin + dexamethasone,Eye Ear Anti Infectives Corticosteroid Combinations,True
+Dexcin Eye/Ear Drops,Eye Ear Anti Infectives Corticosteroid Combinations,dexamethasone + neomycin,Eye Ear Anti Infectives Corticosteroid Combinations,True
+Dexacort N Eye/Ear Drops,Eye Ear Anti Infectives Corticosteroid Combinations,dexamethasone + neomycin,Eye Ear Anti Infectives Corticosteroid Combinations,True
+FML NEO Liquifilm,Eye Ear Anti Infectives Corticosteroid Combinations,fluorometholone + neomycin,Eye Ear Anti Infectives Corticosteroid Combinations,True
+Alciflox D Eye Drop,Eye Ear Anti Infectives Corticosteroid Combinations,ciprofloxacin + dexamethasone,Eye Ear Anti Infectives Corticosteroid Combinations,True
+Locula 20% Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,Ophthalmological Anti Infectives,True
+Locula 10% Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,Ophthalmological Anti Infectives,True
+Locula 30% Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,Ophthalmological Anti Infectives,True
+Albucid 30% Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,Ophthalmological Anti Infectives,True
+Rosal Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,Ophthalmological Anti Infectives,True
+Ocu Sulf Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,Ophthalmological Anti Infectives,True
+Andremide 20% Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,Ophthalmological Anti Infectives,True
+Andremide Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,Ophthalmological Anti Infectives,True
+Alight Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,Ophthalmological Anti Infectives,True
+Paristin Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,Ophthalmological Anti Infectives,True
+Scarmide 20% Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,Ophthalmological Anti Infectives,True
+Alektra 20% Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,Ophthalmological Anti Infectives,True
+Paristin Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,Ophthalmological Anti Infectives,True
+Pam 500mg Injection,Antidotes,pralidoxime,Cephalosporins,False
+V-Pam Injection,Antidotes,pralidoxime,Cephalosporins,False
+Aldopam 500mg Injection,Antidotes,pralidoxime,Cephalosporins,False
+Aquapam Injection,Antidotes,pralidoxime,Cephalosporins,False
+Pam Up 500mg Injection,Antidotes,pralidoxime,Cephalosporins,False
+Adipam 25mg Injection,Antidotes,pralidoxime,Cephalosporins,False
+Clopam 500mg Injection,Antidotes,pralidoxime,Cephalosporins,False
+ZED-PAM 500mg Injection,Antidotes,pralidoxime,Cephalosporins,False
+Clopam 1gm Injection,Antidotes,pralidoxime,Cephalosporins,False
+Toxipam 500mg Injection,Antidotes,pralidoxime,Cephalosporins,False
+Redpam 25mg Injection,Antidotes,pralidoxime,Cephalosporins,False
+Neopam 25mg Injection,Antidotes,pralidoxime,Cephalosporins,False
+Unipam 1gm Injection,Antidotes,pralidoxime,Cephalosporins,False
+Nispam 1gm Injection,Antidotes,pralidoxime,Cephalosporins,False
+Purepam Injection,Antidotes,pralidoxime,Cephalosporins,False
+Neopam 500mg Injection,Antidotes,pralidoxime,Cephalosporins,False
+Cbc Pam 500mg Injection,Antidotes,pralidoxime,Cephalosporins,False
+Methazil Ear Drop,Other Otologicals,menthol + salicylic acid,Eye Ear Anti Infectives Corticosteroid Combinations,False
+Otocin-C Ear Drop,Otological Anti Infectives Corticosteroid Combinations,acetic acid + benzocaine + chloramphenicol + prednisolone,Otological Anti Infectives Corticosteroid Combinations,True
+Otomed Ear Drop,Otological Anti Infectives Corticosteroid Combinations,beclometasone + clotrimazole + ofloxacin,Eye Ear Anti Infectives,False
+Otinex Ear Drop,Otological Anti Infectives Corticosteroid Combinations,acetic acid + benzocaine + chloramphenicol + prednisolone,Otological Anti Infectives Corticosteroid Combinations,True
+Otichek Ear Drop,Otological Anti Infectives Corticosteroid Combinations,beclometasone + clotrimazole + ofloxacin,Eye Ear Anti Infectives,False
+Perfocyn Ear Drop,Otological Anti Infectives Corticosteroid Combinations,chloramphenicol + prednisolone,Otological Anti Infectives Corticosteroid Combinations,True
+Troymidate Injection,Anaesthetics General Injectables,etomidate,Anaesthetics General Injectables,True
+Etomidate Lipuro 20mg Infusion,Anaesthetics General Injectables,etomidate,Anaesthetics General Injectables,True
+Hypnodate Injection,Anaesthetics General Injectables,etomidate,Anaesthetics General Injectables,True
+Otogesic Ear Drop,Anaesthetics Local,dibucaine,Anaesthetics Local,True
+Lidocam Chewable Tablet,Anaesthetics Local,benzoxonium + lidocaine,Anaesthetics Local,True
+Lidocam Mouth Wash,Anaesthetics Local,benzoxonium + lidocaine,Anaesthetics Local,True
+Goutnil 0.5mg Tablet,Anti Gout Preparations,colchicine,Anti Rheumatics Non Steroidal Systemic,False
+Zycolchin Tablet,Anti Gout Preparations,colchicine,Anti Rheumatics Non Steroidal Systemic,False
+Colochicine 0.5mg Tablet,Anti Gout Preparations,colchicine,Anti Rheumatics Non Steroidal Systemic,False
+Enzomac Plus Tablet,Anti Inflammatory Enzymes,bromelain + diclofenac + rutoside + trypsin,Anti Inflammatory Enzymes,True
+Chymoral-BR Tablet,Anti Inflammatory Enzymes,bromelain + rutoside + trypsin chymotrypsin,Anti Inflammatory Enzymes,True
+Rutoheal-D Tablet,Anti Inflammatory Enzymes,bromelain + diclofenac + rutoside + trypsin,Anti Inflammatory Enzymes,True
+Lyser Forte Tablet,Anti Inflammatory Enzymes,serratiopeptidase,Anti Inflammatory Enzymes,True
+Zymoflam D Tablet,Anti Inflammatory Enzymes,bromelain + diclofenac + rutoside + trypsin,Anti Inflammatory Enzymes,True
+Meftal-Spas Tablet,Anti Rheumatics Non Steroidal Systemic,dicyclomine + mefenamic acid,Antispasmodic Analgesic Combinations,False
+Flexon MR Tablet,Anti Rheumatics Non Steroidal Systemic,chlorzoxazone + ibuprofen + paracetamol,Anti Inflammatory Enzymes,False
+Dynapar Tablet,Anti Rheumatics Non Steroidal Systemic,diclofenac + paracetamol,Anti Rheumatics Non Steroidal Systemic,True
+Diclomol Tablet,Anti Rheumatics Non Steroidal Systemic,diclofenac + paracetamol,Anti Rheumatics Non Steroidal Systemic,True
+Flexura D Tablet,Anti Rheumatics Non Steroidal Systemic,diclofenac + metaxalone,Muscle Relaxants Centrally Acting,False
+Diclofenac Sodium & Paracetamol 50mg/500mg Tablet,Anti Rheumatics Non Steroidal Systemic,diclofenac + paracetamol,Anti Rheumatics Non Steroidal Systemic,True
+Fenak Plus Tablet,Anti Rheumatics Non Steroidal Systemic,diclofenac + paracetamol,Anti Rheumatics Non Steroidal Systemic,True
+Diclowin Plus Tablet,Anti Rheumatics Non Steroidal Systemic,diclofenac + paracetamol,Anti Rheumatics Non Steroidal Systemic,True
+Osteofos 70 Tablet,Medicines For Osteoporosis,alendronic acid,Medicines For Osteoporosis,True
+Osteofos 35 Tablet,Medicines For Osteoporosis,alendronic acid,Medicines For Osteoporosis,True
+Fosavance 70 mg/5600 IU Tablet,Medicines For Osteoporosis,alendronic acid + vitamin d3,Medicines For Osteoporosis,True
+Alensol-D Tablet,Medicines For Osteoporosis,alendronic acid + vitamin d3,Medicines For Osteoporosis,True
+Newbona Jelly,Medicines For Osteoporosis,alendronic acid,Medicines For Osteoporosis,True
+Stoplos A Plus Tablet Lemon,Medicines For Osteoporosis,alendronic acid,Medicines For Osteoporosis,True
+Bifosa 70 Tablet,Medicines For Osteoporosis,alendronic acid,Medicines For Osteoporosis,True
+Alendrate 70mg Tablet,Medicines For Osteoporosis,alendronic acid,Medicines For Osteoporosis,True
+Myotop 150 Tablet,Muscle Relaxants Centrally Acting,tolperisone,Muscle Relaxants Centrally Acting,True
+Tolperitas 150 Tablet,Muscle Relaxants Centrally Acting,tolperisone,Muscle Relaxants Centrally Acting,True
+Myotop 450 SR Tablet,Muscle Relaxants Centrally Acting,tolperisone,Muscle Relaxants Centrally Acting,True
+Tolifast 150 Tablet,Muscle Relaxants Centrally Acting,tolperisone,Muscle Relaxants Centrally Acting,True
+Tolkem Tablet,Muscle Relaxants Centrally Acting,tolperisone,Muscle Relaxants Centrally Acting,True
+Tolpidol D Tablet,Muscle Relaxants Centrally Acting,tolperisone,Muscle Relaxants Centrally Acting,True
+Tolperitas-SR 450 Tablet,Muscle Relaxants Centrally Acting,tolperisone,Muscle Relaxants Centrally Acting,True
+Synaptol SR 150 Tablet,Muscle Relaxants Centrally Acting,tolperisone,Muscle Relaxants Centrally Acting,True
+Neovec 10mg Injection,Muscle Relaxants Peripherally Acting,vecuronium,Muscle Relaxants Peripherally Acting,True
+Neovec 4mg Injection,Muscle Relaxants Peripherally Acting,vecuronium,Muscle Relaxants Peripherally Acting,True
+Vecuron 10mg Injection,Muscle Relaxants Peripherally Acting,vecuronium,Muscle Relaxants Peripherally Acting,True
+Samvec 4mg Injection,Muscle Relaxants Peripherally Acting,vecuronium,Muscle Relaxants Peripherally Acting,True
+Zyvec 10 Injection,Muscle Relaxants Peripherally Acting,vecuronium,Muscle Relaxants Peripherally Acting,True
+Norcuron 4mg Injection,Muscle Relaxants Peripherally Acting,vecuronium,Muscle Relaxants Peripherally Acting,True
+Troyvec 10mg Injection,Muscle Relaxants Peripherally Acting,vecuronium,Muscle Relaxants Peripherally Acting,True
+Neovec 20mg Injection,Muscle Relaxants Peripherally Acting,vecuronium,Muscle Relaxants Peripherally Acting,True
+Kabivec 10mg Injection,Muscle Relaxants Peripherally Acting,vecuronium,Muscle Relaxants Peripherally Acting,True
+Tapfree ER 50 Tablet,Narcotics,paracetamol + tapentadol,Narcotics,True
+Nacphin Injection,Narcotics,nalbuphine,Narcotics,True
+Nalfy 10mg Injection,Narcotics,nalbuphine,Narcotics,True
+Verpat 50mg Injection,Narcotics,pethidine,Non Narcotics And Anti Pyretics,False
+Pethitroy 50mg Injection,Narcotics,pethidine,Non Narcotics And Anti Pyretics,False
+Fortwin 1ml Injection,Non Narcotics And Anti Pyretics,pentazocine,Narcotics,False
+Fortwin 30mg Injection,Non Narcotics And Anti Pyretics,pentazocine,Narcotics,False
+Mega FreeFlex Joint Health Tablet,Products For Treatment Of Osteoarthritis,chondroitin + glucosamine,Products For Treatment Of Osteoarthritis,True
+Softvisc Lubricant Eye Drop,Products For Treatment Of Osteoarthritis,d-panthenol + hyaluronic acid,Products For Treatment Of Osteoarthritis,True
+Lubrijoint Activ Tablet,Products For Treatment Of Osteoarthritis,chondroitin + glucosamine,Products For Treatment Of Osteoarthritis,True
+Nurokind Ortho Tablet,Products For Treatment Of Osteoarthritis,glucosamine + methyl sulfonyl methane,Products For Treatment Of Osteoarthritis,True
+Xeljanz 5mg Tablet,Products For Treatment Of Rheumatoid Arthritis,tofacitinib,Products For Treatment Of Rheumatoid Arthritis,True
+Dolestin 500 Tablet,Products For Treatment Of Rheumatoid Arthritis,univestin,Antacids Antiflatulents And Carminatives,False
+Dolestin 250 Tablet,Products For Treatment Of Rheumatoid Arthritis,univestin,Antacids Antiflatulents And Carminatives,False
+Naprosyn 500 Tablet,Topical Anti Rheumatic Non Steroidal,naproxen,Anti Rheumatics Non Steroidal Systemic,False
+Naprosyn Tablet,Topical Anti Rheumatic Non Steroidal,naproxen,Anti Rheumatics Non Steroidal Systemic,False
+Tantum Oral rinse,Topical Anti Rheumatic Non Steroidal,benzydamine,Other Stomatologicals,False
+Maxtra Gargle,Topical Anti Rheumatic Non Steroidal,benzydamine,Other Stomatologicals,False
+Grilinctus-L Oral Suspension,Antitussive Bronchodilator Expectorant,levocloperastine,Antitussives Without Codeine,False
+Lupituss Oral Suspension,Antitussive Bronchodilator Expectorant,levocloperastine,Antitussives Without Codeine,False
+Zerotuss Oral Suspension,Antitussive Bronchodilator Expectorant,levocloperastine,Antitussives Without Codeine,False
+Phensedyl LR Oral Suspension,Antitussive Bronchodilator Expectorant,levocloperastine,Antitussives Without Codeine,False
+Alex-L Mango Cough Syrup,Antitussive Bronchodilator Expectorant,levocloperastine,Antitussives Without Codeine,False
+Alex-L Mango Sugar Free Cough Syrup,Antitussive Bronchodilator Expectorant,levocloperastine,Antitussives Without Codeine,False
+Lupituss SF Suspension,Antitussive Bronchodilator Expectorant,levocloperastine,Antitussives Without Codeine,False
+Dolotuss SF Oral Suspension Sugar Free,Antitussive Bronchodilator Expectorant,levocloperastine,Antitussives Without Codeine,False
+Planokuf Syrup,Antitussives With Codeine,chlorpheniramine + codeine + menthol,Antitussives With Codeine,True
+Sudin D Syrup,Antitussives Without Codeine,dextromethorphan + diphenhydramine,Antitussives Without Codeine,True
+Aldryl Syrup,Antitussives Without Codeine,citric acid + diphenhydramine,Antitussive Bronchodilator Expectorant,False
+Lupihist Plus Syrup,Antitussives Without Codeine,citric acid + diphenhydramine,Antitussive Bronchodilator Expectorant,False
+Mucobar Forte Tablet,Antitussives Without Codeine,chlorpheniramine + dextromethorphan + pseudoephedrine,Antitussive Bronchodilator Expectorant,False
+Montair 10 Tablet,Bronchodilators,montelukast,Systemic Antihistamines,False
+Budecort 0.5mg Respules 2ml,Bronchodilators,budesonide,Bronchodilators,True
+Unicontin-E 400 Tablet CR,Bronchodilators,theophylline,Non Steroidal Respiratory Anti Inflammatories,False
+Budecort 200 Inhaler,Bronchodilators,budesonide,Bronchodilators,True
+Telekast 10 Tablet,Bronchodilators,montelukast,Systemic Antihistamines,False
+Levolin 50mcg Inhaler,Bronchodilators,levosalbutamol,Other Cough Cold Preparations,False
+Montek 10 Tablet,Bronchodilators,montelukast,Systemic Antihistamines,False
+Levolin 1mg Syrup,Bronchodilators,levosalbutamol,Other Cough Cold Preparations,False
+Montek AB Tablet SR,Non Steroidal Respiratory Anti Inflammatories,acebrophylline + montelukast,Antitussive Bronchodilator Expectorant,False
+Telekast A Tablet PR,Non Steroidal Respiratory Anti Inflammatories,acebrophylline + montelukast,Antitussive Bronchodilator Expectorant,False
+Oxybro Plus Tablet SR,Non Steroidal Respiratory Anti Inflammatories,acebrophylline + montelukast,Antitussive Bronchodilator Expectorant,False
+Glemont-A Tablet SR,Non Steroidal Respiratory Anti Inflammatories,acebrophylline + montelukast,Antitussive Bronchodilator Expectorant,False
+Montemac A Tablet,Non Steroidal Respiratory Anti Inflammatories,acebrophylline + montelukast,Antitussive Bronchodilator Expectorant,False
+Muciday Tablet SR,Non Steroidal Respiratory Anti Inflammatories,acebrophylline + montelukast,Antitussive Bronchodilator Expectorant,False
+Lasma AB 200mg/10mg Tablet,Non Steroidal Respiratory Anti Inflammatories,acebrophylline + montelukast,Antitussive Bronchodilator Expectorant,False
+Spiromont-A Tablet,Non Steroidal Respiratory Anti Inflammatories,acebrophylline + montelukast,Antitussive Bronchodilator Expectorant,False
+Acibro Plus Tablet SR,Non Steroidal Respiratory Anti Inflammatories,acebrophylline + montelukast,Antitussive Bronchodilator Expectorant,False
+Venphylin-M Tablet SR,Non Steroidal Respiratory Anti Inflammatories,acebrophylline + montelukast,Antitussive Bronchodilator Expectorant,False
+Ablife M 200mg/10mg Tablet,Non Steroidal Respiratory Anti Inflammatories,acebrophylline + montelukast,Antitussive Bronchodilator Expectorant,False
+Ascoril D Plus Syrup Sugar Free,Other Cough Cold Preparations,chlorpheniramine + dextromethorphan + phenylephrine,Other Cough Cold Preparations,True
+Grilinctus-BM Syrup,Other Cough Cold Preparations,bromhexine + terbutaline,Other Cough Cold Preparations,True
+TusQ-DX Liquid,Other Cough Cold Preparations,chlorpheniramine + dextromethorphan + phenylephrine,Other Cough Cold Preparations,True
+Alex Syrup,Other Cough Cold Preparations,chlorpheniramine + dextromethorphan + phenylephrine,Other Cough Cold Preparations,True
+Asthakind-DX Syrup Sugar Free,Other Cough Cold Preparations,chlorpheniramine + dextromethorphan + phenylephrine,Other Cough Cold Preparations,True
+Chericof Syrup,Other Cough Cold Preparations,chlorpheniramine + dextromethorphan + phenylephrine,Other Cough Cold Preparations,True
+L-Hist Total Tablet,Other Cough Cold Preparations,ambroxol + levocetirizine + paracetamol + phenylephrine,Systemic Antihistamines,False
+D Cold Total Tablet,Other Cough Cold Preparations,caffeine + paracetamol + phenylephrine,Other Cough Cold Preparations,True
+Dns Solution,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+Sodium Chloride Injection,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+NS 500ml Infusion,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+Nasoclear Gel,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+Nasomist Nasal Drops,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+Nasowash Starter Kit,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+NS 3% Infusion,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+Nasoclear Plus Nasal Drops,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+Otrivin Baby Saline Nasal Spray,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+NS Infusion,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+Noblok Nasal Spray,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+Normal Saline Infusion,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+N S 0.9% Infusion,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+Infutec NS Infusion,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+Normal Saline 0.9% Infusion,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+NS 0.9% Infusion,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+Normal Saline 0.9% Infusion,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+NASIVION S NASAL SPRAY,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+Nazo Nasal Drops,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+Cliarway Nasal Drops,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+NS 0.9% Injection,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+Normal Saline Solution,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+D.N.S. Dexts Solution,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+N S 0.9% Infusion,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+Saltnase 60 Tablet with Nasal Rinse Bottle,Respiratory Stimulants,sodium chloride,Standard Solutions,False
+Avil 25 Tablet,Systemic Antihistamines,pheniramine,Other Antiemetics And Antinauseants,False
+Cetrizine Tablet,Systemic Antihistamines,cetirizine,Systemic Antihistamines,True
+Okacet Tablet,Systemic Antihistamines,cetirizine,Systemic Antihistamines,True
+Avil Injection,Systemic Antihistamines,pheniramine,Ocular Anti Allergics Decongestants Antiseptics,False
+Dazit Tablet,Systemic Antihistamines,desloratadine,Systemic Antihistamines,True
+Cetzine Tablet,Systemic Antihistamines,cetirizine,Systemic Antihistamines,True
+CZ 3 Tablet,Systemic Antihistamines,cetirizine,Systemic Antihistamines,True
+Avil 25 Tablet,Systemic Antihistamines,pheniramine,Other Antiemetics And Antinauseants,False
+Avil Injection,Systemic Antihistamines,pheniramine,Ocular Anti Allergics Decongestants Antiseptics,False
+Arzep Nasal Spray,Topical Nasal Preparations Non Steroidal,azelastine,Topical Nasal Preparations Non Steroidal,True
+Azelast Nasal Spray,Topical Nasal Preparations Non Steroidal,azelastine,Topical Nasal Preparations Non Steroidal,True
+Azep Nasal Spray,Topical Nasal Preparations Non Steroidal,azelastine,Topical Nasal Preparations Non Steroidal,True
+Flomist Nasal Spray,Topical Nasal Preparations Steroidal,fluticasone,Topical Nasal Preparations Steroidal,True
+Flutivate Cream,Topical Nasal Preparations Steroidal,fluticasone,Topical Nasal Preparations Steroidal,True
+Fluticone-FT Nasal Spray,Topical Nasal Preparations Steroidal,fluticasone,Topical Nasal Preparations Steroidal,True
+Avamys Nasal Spray,Topical Nasal Preparations Steroidal,fluticasone,Topical Nasal Preparations Steroidal,True
+Furamist Nasal Spray,Topical Nasal Preparations Steroidal,fluticasone,Topical Nasal Preparations Steroidal,True
+Flutiflo Nasal Spray,Topical Nasal Preparations Steroidal,fluticasone,Topical Nasal Preparations Steroidal,True
+Allegra Nasal Spray,Topical Nasal Preparations Steroidal,fluticasone,Topical Nasal Preparations Steroidal,True
+Flutiflo FT Nasal Spray,Topical Nasal Preparations Steroidal,fluticasone,Topical Nasal Preparations Steroidal,True
+Flutivate E Cream,Topical Nasal Preparations Steroidal,fluticasone,Topical Nasal Preparations Steroidal,True
+Nazomac-F Nasal Spray,Topical Nasal Preparations Steroidal,fluticasone,Topical Nasal Preparations Steroidal,True
+Floresp Nasal Spray,Topical Nasal Preparations Steroidal,fluticasone,Topical Nasal Preparations Steroidal,True
+Fluticone Nasal Spray,Topical Nasal Preparations Steroidal,fluticasone,Topical Nasal Preparations Steroidal,True
+Testoviron Depot 250 Injection,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Aquaviron Injection 1ml,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Cernos Gel,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Cernos Soft Gelatin Capsule,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Androfil 40mg Capsule,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Testosterone Undecanoate 40mg Capsule,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Cernos Depot Injection,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Testoki Tablet,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Testoviron Depot 100 Injection,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Sustanon 100 Injection,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Androgel,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Nuvir 40mg Capsule,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Androtas Gel,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Androfil Gel,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Andriol 40mg Testocap,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Testoki 40mg Capsule,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Arnold 250mg Injection,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Sustain 250mg Injection,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Menolon Injection,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+T-Him Depot Injection,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Andriol 40mg Capsule,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Retesto Injection,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Testoretard 250mg Injection,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+CERNOS 100 MG INJECTION,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Testoheal Soft Gelatin Capsule,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Menolon Soft Gelatin Capsule,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Androsure 40mg Capsule,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Androsure Gel,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Testoheal Gel,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+TESTOFIL 40 MG CAPSULE,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Sustaviron 250 Injection,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Testoretard 100mg Injection,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Testofil Depot 1000mg Injection,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Hitman-Nx 250mg Injection,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Asset 250mg Injection,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Androsure 1000mg Injection,All Other Therapeutic Products,testosterone,Androgens Excluding G3 E G3 F,False
+Manforce 100mg Tablet,Erectile Dysfunction Products,sildenafil,Erectile Dysfunction Products,True
+Viagra 100mg Tablet,Erectile Dysfunction Products,sildenafil,Erectile Dysfunction Products,True
+Vigore 100 Red Tablet,Erectile Dysfunction Products,sildenafil,Erectile Dysfunction Products,True
+Manforce 50mg Tablet,Erectile Dysfunction Products,sildenafil,Erectile Dysfunction Products,True
+Viagra 50mg Tablet,Erectile Dysfunction Products,sildenafil,Erectile Dysfunction Products,True
+Suhagra 100 Tablet,Erectile Dysfunction Products,sildenafil,Erectile Dysfunction Products,True
+Suhagra 50 Tablet,Erectile Dysfunction Products,sildenafil,Erectile Dysfunction Products,True
+Vigore 50 Red Tablet,Erectile Dysfunction Products,sildenafil,Erectile Dysfunction Products,True
+Penegra 100 Tablet,Erectile Dysfunction Products,sildenafil,Erectile Dysfunction Products,True
+Vigora 50mg Tablet MD,Erectile Dysfunction Products,sildenafil,Erectile Dysfunction Products,True
+Vega 100mg Tablet,Erectile Dysfunction Products,sildenafil,Erectile Dysfunction Products,True
+Alivher Tablet,Erectile Dysfunction Products,sildenafil,Erectile Dysfunction Products,True
+Vigora 100mg Oral Jelly,Erectile Dysfunction Products,sildenafil,Erectile Dysfunction Products,True
+Penegra 50 Tablet,Erectile Dysfunction Products,sildenafil,Erectile Dysfunction Products,True
+Caverta 50 Tablet,Erectile Dysfunction Products,sildenafil,Erectile Dysfunction Products,True
+Sildenafil Citrate 50mg Tablet,Erectile Dysfunction Products,sildenafil,Erectile Dysfunction Products,True
+PAH 20 Tablet,Erectile Dysfunction Products,sildenafil,Erectile Dysfunction Products,True
+Caverta 25 Tablet,Erectile Dysfunction Products,sildenafil,Erectile Dysfunction Products,True
+Power Vegra 100mg Tablet,Erectile Dysfunction Products,sildenafil,Erectile Dysfunction Products,True
+Assurans Tablet,Erectile Dysfunction Products,sildenafil,Erectile Dysfunction Products,True
+Zenegra 100 Tablet,Erectile Dysfunction Products,sildenafil,Erectile Dysfunction Products,True
+Metrogyl DG Forte Gel,Other Stomatologicals,chlorhexidine + metronidazole,Other Stomatologicals,True
+Metrohex Gel,Other Stomatologicals,chlorhexidine + metronidazole,Other Stomatologicals,True
+Metrogyl DG Gel,Other Stomatologicals,chlorhexidine + metronidazole,Other Stomatologicals,True
+Nitra Met Gel,Other Stomatologicals,chlorhexidine + metronidazole,Other Stomatologicals,True
+Urikind-K Solution,All Other Urological Products,citric acid + potassium citrate,All Other Urological Products,True
+K-Cit Oral Solution,All Other Urological Products,citric acid + potassium citrate,All Other Urological Products,True
+Urotone Tablet,All Other Urological Products,bethanechol,Urinary Incontinence Products,False
+Potrate Syrup,All Other Urological Products,citric acid + potassium citrate,All Other Urological Products,True
+Betheran 25mg Tablet,All Other Urological Products,bethanechol,Urinary Incontinence Products,False
+Macpee Tablet,All Other Urological Products,bethanechol,Urinary Incontinence Products,False
+Urivoid Tablet,All Other Urological Products,bethanechol,Urinary Incontinence Products,False
+Proliser Syrup Sugar Free,All Other Urological Products,citric acid + potassium citrate,All Other Urological Products,True
+Urimax 0.4 Capsule MR,Benign Prostatic Hypertrophy Bph Products,tamsulosin,Benign Prostatic Hypertrophy Bph Products,True
+Veltam 0.4 Tablet MR,Benign Prostatic Hypertrophy Bph Products,tamsulosin,Benign Prostatic Hypertrophy Bph Products,True
+Contiflo Icon 0.4mg Tablet PR,Benign Prostatic Hypertrophy Bph Products,tamsulosin,Benign Prostatic Hypertrophy Bph Products,True
+Urimax F Capsule MR,Benign Prostatic Hypertrophy Bph Products,finasteride + tamsulosin,Benign Prostatic Hypertrophy Bph Products,True
+Veltam-F Tablet MR,Benign Prostatic Hypertrophy Bph Products,finasteride + tamsulosin,Benign Prostatic Hypertrophy Bph Products,True
+Flodart Tablet PR,Benign Prostatic Hypertrophy Bph Products,tamsulosin,Benign Prostatic Hypertrophy Bph Products,True
+Dynapres 0.4 Capsule PR,Benign Prostatic Hypertrophy Bph Products,tamsulosin,Benign Prostatic Hypertrophy Bph Products,True
+Flokind-F Tablet SR,Benign Prostatic Hypertrophy Bph Products,finasteride + tamsulosin,Benign Prostatic Hypertrophy Bph Products,True
+Mirago 50 Tablet ER,Urinary Incontinence Products,mirabegron,Urinary Incontinence Products,True
+Mirago 25 Tablet ER,Urinary Incontinence Products,mirabegron,Urinary Incontinence Products,True
+Mirbeg 50 Tablet ER,Urinary Incontinence Products,mirabegron,Urinary Incontinence Products,True
+Bladmir 50mg Tablet,Urinary Incontinence Products,mirabegron,Urinary Incontinence Products,True
+Mirbeg 25 Tablet ER,Urinary Incontinence Products,mirabegron,Urinary Incontinence Products,True
+Bladmir 25 Tablet ER,Urinary Incontinence Products,mirabegron,Urinary Incontinence Products,True
+VesiBeta 50 Tablet ER,Urinary Incontinence Products,mirabegron,Urinary Incontinence Products,True
+Mirabet 25 Tablet ER,Urinary Incontinence Products,mirabegron,Urinary Incontinence Products,True
+Lupin Mira 25 Tablet ER,Urinary Incontinence Products,mirabegron,Urinary Incontinence Products,True
+Megatas 50 Tablet ER,Urinary Incontinence Products,mirabegron,Urinary Incontinence Products,True
+Mirabig 50mg Tablet ER,Urinary Incontinence Products,mirabegron,Urinary Incontinence Products,True
+Typbar TCV Vaccine,All Other Vaccines,purified vi polysaccharide typhoid vaccine,Pure Vaccines,False
+Biovac Typhoid 25mcg Injection,All Other Vaccines,purified vi polysaccharide typhoid vaccine,Pure Vaccines,False
+Typbar Vaccine,All Other Vaccines,purified vi polysaccharide typhoid vaccine,Pure Vaccines,False
+Typhivax 0.25mcg Injection,All Other Vaccines,purified vi polysaccharide typhoid vaccine,Pure Vaccines,False
+Stamaril Vaccine,All Other Vaccines,yellow fever virus live attenuated,Pure Vaccines,False
+Menactra Vaccine,Pure Vaccines,meningococcal vaccine group a c y & w-135,Pure Vaccines,True
+Revac-B Plus Adult Vaccine,Pure Vaccines,hepatitis b vaccine rdna,Pure Vaccines,True
+R-VAC Vaccine,Pure Vaccines,rubella vaccine live,Pure Vaccines,True
+GeneVac-B Adult Vaccine,Pure Vaccines,hepatitis b vaccine rdna,Pure Vaccines,True
+Bevac Vaccine,Pure Vaccines,hepatitis b vaccine rdna,Pure Vaccines,True
+Opv Vaccine,Pure Vaccines,polio vaccine,Pure Vaccines,True
+Longifene Syrup,Appetite Stimulants,buclizine,Other Antiemetics And Antinauseants,False
+Longifene-DS Syrup,Appetite Stimulants,buclizine,Other Antiemetics And Antinauseants,False
+Longifene Tablet,Appetite Stimulants,buclizine,Other Antiemetics And Antinauseants,False
+Longifene-DS Tablet,Appetite Stimulants,buclizine,Other Antiemetics And Antinauseants,False
+Ebexid 25mg/15mg/1mg Tablet,B Complex,nicotinamide + thyroxine + vitamin b6 pyridoxine,B Complex,True
+Elfolin Plus Tablet,B Complex,l-methyl folate + methylcobalamin + pyridoxal-5-phasphate,Methylcobalamin Combinations,False
+Ebexid 20mg/15mg/2mg Tablet,B Complex,nicotinamide + thyroxine + vitamin b6 pyridoxine,B Complex,True
+Ebexid B Tablet,B Complex,nicotinamide + thyroxine + vitamin b6 pyridoxine,B Complex,True
+BEPLEX FORTE 100 MG/10 MG INJECTION,B Complex,d-panthenol + thiamine vitamin b1,Modern Anti Oxidants,False
+Macraberin Forte Injection,B Complex,d-panthenol + methylcobalamin + nicotinamide + thiamine vitamin b1 + vitamin b6 pyridoxine,B Complex,True
+Gracyfol Tablet,B Complex,l-methyl folate + methylcobalamin + pyridoxal-5-phasphate,Methylcobalamin Combinations,False
+Pregnistar Tablet,B Complex,nicotinamide + thyroxine + vitamin b6 pyridoxine,B Complex,True
+Cal D 500mg Tablet,Calcium Products,calcium,Calcium Products,True
+Ezorb DS Tablet,Calcium Products,calcium,Calcium Products,True
+Phosbind 667mg Tablet,Calcium Products,calcium,Calcium Products,True
+Lowphos Tablet,Calcium Products,calcium,Calcium Products,True
+Cal D 250mg Tablet,Calcium Products,calcium,Calcium Products,True
+Orthocal 500mg Tablet,Calcium Products,calcium,Calcium Products,True
+Pee Cee Tablet,Calcium Products,calcium,Calcium Products,True
+Conciphos Tablet,Calcium Products,calcium,Calcium Products,True
+Ical 560mg Tablet,Calcium Products,calcium,Calcium Products,True
+ZCM Tablet,Calcium Products,calcium,Calcium Products,True
+Bilovas Plus 60mg/10mg Tablet,Kanpo And Chinese Medicines,ginkgo biloba + vinpocetine,Kanpo And Chinese Medicines,True
+Benalgis Tablet,Methylcobalamin Combinations,benfotiamine,B Complex,False
+Ageless Tablet,Methylcobalamin Combinations,benfotiamine + levo-carnitine + resveratrol + vitamin b6 pyridoxine,Other Nutrients,False
+Aisa Tablet,Methylcobalamin Combinations,benfotiamine + levo-carnitine + resveratrol + vitamin b6 pyridoxine,Other Nutrients,False
+Norwayz Tablet,Modern Anti Oxidants,idebenone,Anti Alzheimer Products,False
+IDEBEST 45MG TABLET,Modern Anti Oxidants,idebenone,Anti Alzheimer Products,False
+Ideben Tablet,Modern Anti Oxidants,idebenone,Anti Alzheimer Products,False
+ID-45 Tablet,Modern Anti Oxidants,idebenone,Anti Alzheimer Products,False
+Benovat 45mg Tablet,Modern Anti Oxidants,idebenone,Anti Alzheimer Products,False
+Ideox 45mg Tablet,Modern Anti Oxidants,idebenone,Anti Alzheimer Products,False
+Idegen 45mg Tablet,Modern Anti Oxidants,idebenone,Anti Alzheimer Products,False
+Setaxone 45mg Tablet,Modern Anti Oxidants,idebenone,Anti Alzheimer Products,False
+Argifizz 1000mg Tablet,Other Nutrients,l-arginine,Other Nutrients,True
+Arginall 500mg Capsule,Other Nutrients,l-arginine,Other Nutrients,True
+Ubicar Tablet,Other Vitamins,coenzyme q10 + levo-carnitine,Other Nutrients,False
+Q-Car Tablet,Other Vitamins,coenzyme q10 + levo-carnitine,Other Nutrients,False
+Q-Zen-C Tablet,Other Vitamins,coenzyme q10 + levo-carnitine,Other Nutrients,False
+Nutrihale Tablet,Other Vitamins,coenzyme q10 + levo-carnitine,Other Nutrients,False
+Nutrihale Syrup,Other Vitamins,coenzyme q10 + levo-carnitine,Other Nutrients,False
+Alpha D3 0.5mcg Capsule,Other Vitamins,alfacalcidol,Other Vitamins,True

@@ -1,0 +1,1229 @@
+product_name,category,ingredient_group,price,predicted_price
+Insuman 100IU Solution for Injection,Human Insulin Premix,human premix,213.18,361.79
+Humalog Mix 25 100IU/ml Cartridge,Human Insulins And Analogues,insulin lispro + insulin lispro protamine,633.25,473.74
+Eglucent Mix 25 100IU/ml Suspension for Injection,Human Insulins And Analogues,insulin lispro + insulin lispro protamine,633.25,394.66
+Humalog Mix 50 100IU/ml Cartridge,Human Insulins And Analogues,insulin lispro + insulin lispro protamine,633.25,473.74
+Humalog Mix 25 Kwikpen 100IU/ml,Human Insulins And Analogues,insulin lispro + insulin lispro protamine,795.6,473.74
+Eglucent Mix 50 100IU/ml Suspension for Injection,Human Insulins And Analogues,insulin lispro + insulin lispro protamine,633.25,394.66
+Eglucent Mix 25 Kwikpen 100IU/ml,Human Insulins And Analogues,insulin lispro + insulin lispro protamine,723.35,394.66
+Levemir 100IU/ml Flexpen,Insulin Analogues Basal,insulin detemir,1120.3,750.46
+Glycomet-GP 1 Tablet PR,Oral Antidiabetics,glimepiride + metformin,82.14,86.58
+Glycomet-GP 2 Tablet PR,Oral Antidiabetics,glimepiride + metformin,120.66,86.59
+Gemer 1 Tablet PR,Oral Antidiabetics,glimepiride + metformin,65.66,118.33
+Glimestar-M 1 Tablet PR,Oral Antidiabetics,glimepiride + metformin,50.86,76.13
+Gemer 2 Tablet PR,Oral Antidiabetics,glimepiride + metformin,96.05,118.34
+Amaryl M 1mg Tablet PR,Oral Antidiabetics,glimepiride + metformin,134.05,145.11
+Gluconorm G2 Tablet PR,Oral Antidiabetics,glimepiride + metformin,184.53,120.58
+Glycomet-GP 2 Forte Tablet SR,Oral Antidiabetics,glimepiride + metformin,84.78,95.65
+Alrista Forte Tablet,Other Drugs Used In Diabetes,epalrestat + methylcobalamin + pregabalin,194.65,164.0
+Epalrica-MP Tablet,Other Drugs Used In Diabetes,epalrestat + methylcobalamin + pregabalin,174.67,175.57
+Secnil Forte Tablet,Amebicides,secnidazole,135.76,70.18
+Tagera Forte 500mg Tablet,Amebicides,secnidazole,31.35,52.09
+Prozactin 1000mg Tablet,Amebicides,secnidazole,29.75,38.5
+Flagentyl 1000mg Tablet,Amebicides,secnidazole,27.78,70.18
+Tagera 500mg Tablet,Amebicides,secnidazole,27.16,52.09
+Amitab 1000mg Tablet,Amebicides,secnidazole,33.91,65.55
+Entosec 1000mg Tablet,Amebicides,secnidazole,28.34,55.35
+Sez Forte 1gm Tablet,Amebicides,secnidazole,53.12,45.34
+Secnil 500mg Injection,Amebicides,secnidazole,64.34,81.7
+Seclong DS 1000mg Tablet,Amebicides,secnidazole,22.1,37.45
+Secnil 500mg Syrup,Amebicides,secnidazole,17.41,77.22
+Ambiform 1000mg Tablet,Amebicides,secnidazole,27.71,56.16
+Potentox 125 mg/500 mg Injection,Aminoglycosides,amikacin + cefepime,174.25,137.79
+Potentox 250 mg/1000 mg Injection,Aminoglycosides,amikacin + cefepime,321.3,152.16
+Potentox 500 mg/2000 mg Injection,Aminoglycosides,amikacin + cefepime,572.05,168.04
+Primegard 125 mg/500 mg Injection,Aminoglycosides,amikacin + cefepime,113.05,108.71
+Ivermectol 12 Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,72.25,48.09
+Vermact 12 Tablet DT,Anthelmintics Excluding Schistosomicides,ivermectin,31.67,30.73
+Itin 12 Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,40.8,42.36
+Ivecop 12 Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,22.95,42.99
+Ivrea Shampoo,Anthelmintics Excluding Schistosomicides,ivermectin,96.05,84.46
+Mectin 12mg Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,12.75,39.6
+Ivecop 6 Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,12.75,39.28
+Iverpan 12mg Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,12.75,39.6
+Vermact 6mg Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,19.23,28.05
+Iverscab 12mg Dispersible Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,45.05,37.95
+Iverfast 12mg Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,15.3,39.6
+Ivermectol 6 Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,35.7,43.95
+Iverpil 12mg Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,13.58,32.64
+Ivermect 12mg Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,45.9,39.6
+Ivrea 1 Cream,Anthelmintics Excluding Schistosomicides,ivermectin,126.65,60.72
+Jetta 12mg Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,19.97,49.49
+Ivercid 12mg Tablet,Anthelmintics Excluding Schistosomicides,ivermectin,49.38,41.52
+Fluvir 75mg Capsule,Anti Flu Drugs,oseltamivir,490.0,194.36
+Antiflu 75mg Capsule,Anti Flu Drugs,oseltamivir,629.2,199.95
+Olsivir Capsule,Anti Flu Drugs,oseltamivir,490.0,254.07
+Fluvir Oral Suspension,Anti Flu Drugs,oseltamivir,570.0,194.44
+Antiflu 12mg/ml Syrup,Anti Flu Drugs,oseltamivir,574.75,191.23
+Parkitidin Tablet,Antivirals Excluding Hiv Products,amantadine,102.0,235.06
+Amantrel Tablet,Antivirals Excluding Hiv Products,amantadine,156.15,208.22
+Amantrel Capsule,Antivirals Excluding Hiv Products,amantadine,156.15,278.93
+Amantex Tablet,Antivirals Excluding Hiv Products,amantadine,153.0,245.39
+Valgan Tablet,Antivirals Excluding Hiv Products,valganciclovir,1219.24,295.45
+Augmentin 625 Duo Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,170.5,85.89
+Clavam 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,170.47,92.01
+Moxikind-CV 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,130.68,61.47
+Amoxyclav 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,96.26,107.19
+Moxclav 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,170.5,95.64
+Mega-CV 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,135.42,60.92
+Mox CV 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,170.5,95.64
+Augmentin Duo Oral Suspension,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,51.41,95.5
+Clavam Dry Syrup,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,51.22,63.6
+Moxikind-CV 375 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,127.5,55.93
+Augmentin 1.2gm Injection,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,116.99,121.79
+Augmentin 1000 Duo Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,422.92,92.83
+Sensiclav 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,128.76,71.48
+Augmentin 375 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,194.65,78.19
+Bactoclav 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,167.36,81.62
+Moxiforce-CV 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,130.68,61.47
+Augmentin DDS Suspension,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,121.59,87.31
+Clavam 375 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,161.5,83.76
+Indclav 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,167.96,80.6
+Moxikind-CV Dry Syrup,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,48.09,45.24
+Novaclav 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,100.41,84.65
+Novamox CV 625mg Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,167.33,84.65
+Almox-CV 625 Tablet,Broad Spectrum Penicillins,amoxycillin + clavulanic acid,97.21,78.92
+Ticarnic 3.1 Injection,Carbenicillin And Similar Types,clavulanic acid + ticarcillin,630.7,649.2
+Clatiplus 3000mg/100mg Injection,Carbenicillin And Similar Types,clavulanic acid + ticarcillin,772.65,640.92
+Timentin 3.1 Injection,Carbenicillin And Similar Types,clavulanic acid + ticarcillin,711.66,469.76
+Ticarset 3000mg/100mg Injection,Carbenicillin And Similar Types,clavulanic acid + ticarcillin,833.0,665.39
+Ticarnate 3.1gm Injection,Carbenicillin And Similar Types,clavulanic acid + ticarcillin,849.15,615.64
+Timcyn 3000 mg/100 mg Injection,Carbenicillin And Similar Types,clavulanic acid + ticarcillin,542.26,850.87
+Ticar C 3000mg/100mg Injection,Carbenicillin And Similar Types,clavulanic acid + ticarcillin,1100.75,464.43
+Ticlawin Injection,Carbenicillin And Similar Types,clavulanic acid + ticarcillin,764.15,239.06
+Ticarnip 3000mg/1000mg Injection,Carbenicillin And Similar Types,clavulanic acid + ticarcillin,807.5,435.37
+Yestic 3.1g Injection,Carbenicillin And Similar Types,clavulanic acid + ticarcillin,752.8,460.33
+Ticantrol 3000mg/100mg Injection,Carbenicillin And Similar Types,clavulanic acid + ticarcillin,765.0,691.18
+Ticalclav 3000mg/100mg Injection,Carbenicillin And Similar Types,clavulanic acid + ticarcillin,845.75,444.11
+Ticarvib Injection,Carbenicillin And Similar Types,clavulanic acid + ticarcillin,637.5,431.98
+Monocef-O 200 Tablet,Cephalosporins,cefpodoxime,131.54,112.69
+Gudcef 200 Tablet,Cephalosporins,cefpodoxime,123.42,113.69
+Cepodem 200 Tablet,Cephalosporins,cefpodoxime,141.95,176.43
+Macpod 200 Tablet,Cephalosporins,cefpodoxime,130.9,132.09
+Doxcef 200 Tablet,Cephalosporins,cefpodoxime,118.62,179.77
+Zedocef 200 Tablet,Cephalosporins,cefpodoxime,130.9,132.09
+Swich 200 Tablet,Cephalosporins,cefpodoxime,156.4,169.77
+Lenangio 10 Capsule,Drugs For Treatment Of Lepra,lenalidomide,861.05,226.43
+Lenalid 10 Capsule,Drugs For Treatment Of Lepra,lenalidomide,3838.75,255.02
+Lenangio 5mg Capsule,Drugs For Treatment Of Lepra,lenalidomide,537.2,207.63
+Lenalid 25 Capsule,Drugs For Treatment Of Lepra,lenalidomide,7902.32,288.37
+Lenangio 25mg Capsule,Drugs For Treatment Of Lepra,lenalidomide,2345.15,256.06
+Lenmid 10 Capsule,Drugs For Treatment Of Lepra,lenalidomide,848.82,160.63
+Lenome 25mg Capsule,Drugs For Treatment Of Lepra,lenalidomide,2584.79,214.14
+Lenalid 5 Capsule,Drugs For Treatment Of Lepra,lenalidomide,4386.0,233.85
+Myelosafe Capsule,Drugs For Treatment Of Lepra,lenalidomide,83.3,168.54
+Lenome 10 Capsule,Drugs For Treatment Of Lepra,lenalidomide,1437.46,189.35
+Celomide 10 Capsule,Drugs For Treatment Of Lepra,lenalidomide,1445.0,220.88
+Lenalid 15 Capsule,Drugs For Treatment Of Lepra,lenalidomide,5350.62,269.05
+B-Cin Tablet,Fluoroquinolones,balofloxacin,162.86,92.36
+Ciplox 2mg Injection,Fluoroquinolones,ciprofloxacin,45.9,74.66
+Ciprofloxacin Usp 200mg Infusion,Fluoroquinolones,ciprofloxacin,9.92,170.7
+Cifran 200mg Infusion,Fluoroquinolones,ciprofloxacin,46.07,218.51
+B-Cin 200mg Tablet,Fluoroquinolones,balofloxacin,217.34,101.97
+Lamivir HBV Tablet,Hiv Antivirals,lamivudine,122.39,460.55
+Trioday Tablet,Hiv Antivirals,efavirenz + lamivudine + tenofovir disoproxil,2762.61,1572.51
+Duovir N Tablet,Hiv Antivirals,lamivudine + nevirapine + zidovudine,563.07,774.22
+Avonza Tablet,Hiv Antivirals,efavirenz + lamivudine + tenofovir disoproxil,1840.25,1881.77
+Telura Tablet,Hiv Antivirals,efavirenz + lamivudine + tenofovir disoproxil,2551.7,1979.86
+Tenolam E Tablet,Hiv Antivirals,efavirenz + lamivudine + tenofovir disoproxil,2602.7,1528.73
+Lamivir 150 Tablet,Hiv Antivirals,lamivudine,103.79,487.74
+Efavir 600 Tablet,Hiv Antivirals,efavirenz,1643.4,897.91
+Roxid 150 Tablet,Macrolides And Similar Types,roxithromycin,136.85,104.5
+Candid-CL Vaginal Suppository,Macrolides And Similar Types,clindamycin + clotrimazole,113.47,285.51
+Cansoft-CL Vaginal Suppository,Macrolides And Similar Types,clindamycin + clotrimazole,88.61,253.67
+Clingen Vaginal Suppository,Macrolides And Similar Types,clindamycin + clotrimazole,112.2,148.25
+Fosirol Powder,Other Antibacterials,fosfomycin,360.48,187.71
+Fosfocin Powder,Other Antibacterials,fosfomycin,253.3,135.43
+Monurol Granules,Other Antibacterials,fosfomycin,354.45,207.6
+Novefos Powder,Other Antibacterials,fosfomycin,352.75,211.92
+Fosfoe Delicious Mango Powder,Other Antibacterials,fosfomycin,322.15,189.95
+Lupifos Powder,Other Antibacterials,fosfomycin,323.0,215.92
+Fosidal Powder,Other Antibacterials,fosfomycin,323.0,264.54
+Utizap Granules,Other Antibacterials,fosfomycin,293.25,155.27
+Fosfona Powder,Other Antibacterials,fosfomycin,306.0,270.0
+Utifly Sachet,Other Antibacterials,fosfomycin,340.0,175.08
+Fosforal 3gm Granules,Other Antibacterials,fosfomycin,229.5,158.7
+Fosrium Powder,Other Antibacterials,fosfomycin,323.0,215.92
+Novefos Tablet,Other Antibacterials,fosfomycin,293.25,242.91
+Fosfotas 4gm Injection,Other Antibacterials,fosfomycin,3131.4,614.69
+Unicarbazan Forte Tablet,Other Anti Parasitic Agents,chlorpheniramine + diethylcarbamazine,25.92,26.5
+Deecee Forte 150 mg/2.5 mg Tablet,Other Anti Parasitic Agents,chlorpheniramine + diethylcarbamazine,26.35,19.37
+Eofil Forte 250 mg/4 mg Tablet,Other Anti Parasitic Agents,chlorpheniramine + diethylcarbamazine,38.25,26.55
+Dec Forte Tablet,Other Anti Parasitic Agents,chlorpheniramine + diethylcarbamazine,42.5,20.9
+DC Forte 150 mg/2.5 mg Tablet,Other Anti Parasitic Agents,chlorpheniramine + diethylcarbamazine,20.08,22.95
+Carbamyl Forte 150 mg/2.5 mg Tablet,Other Anti Parasitic Agents,chlorpheniramine + diethylcarbamazine,15.3,20.08
+Delcar Forte 250 mg/5 mg Tablet,Other Anti Parasitic Agents,chlorpheniramine + diethylcarbamazine,22.87,23.68
+Unicarbazan 50 mg/1.25 mg Tablet,Other Anti Parasitic Agents,chlorpheniramine + diethylcarbamazine,13.57,20.92
+Faronem 200 Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,439.45,506.85
+Faronem ER Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,579.7,740.86
+Farobact 200 Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,442.77,449.11
+Duonem 300 ER Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,588.11,751.28
+Merosure O Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,392.7,487.79
+Orpenem 300mg Tablet ER,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,475.91,555.45
+Merosure O ER 300 Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,493.68,713.02
+Farobact 300mg Tablet ER,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,534.82,656.52
+Exfaro 300 Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,535.5,560.44
+Faronac Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,416.5,433.19
+Orpenem 200 Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,408.0,379.92
+Farotive 300 ER Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,484.5,664.32
+Duonem 200 Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,216.07,513.98
+Faronac 300mg Tablet ER,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,485.35,633.26
+Exfaro 200 Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,400.35,529.08
+Faroalfa Tablet,Other Beta Lactam Antibacterials Excluding Penicillins Cephalosporins,faropenem,510.0,418.99
+Fluka 150 Tablet,Systemic Agents For Fungal Infections,fluconazole,11.24,58.51
+Forcan 150 Tablet,Systemic Agents For Fungal Infections,fluconazole,11.24,58.51
+Nuforce 150 Tablet,Systemic Agents For Fungal Infections,fluconazole,18.62,42.4
+Zocon 150 Tablet,Systemic Agents For Fungal Infections,fluconazole,27.82,44.07
+AF 150 Tablet DT,Systemic Agents For Fungal Infections,fluconazole,8.81,29.68
+Zocon 200 Tablet,Systemic Agents For Fungal Infections,fluconazole,35.62,45.95
+AF 400 Tablet,Systemic Agents For Fungal Infections,fluconazole,19.55,34.25
+Syscan 150 Capsule,Systemic Agents For Fungal Infections,fluconazole,17.51,81.78
+Onecan 150 Tablet,Systemic Agents For Fungal Infections,fluconazole,44.96,56.86
+Forcan 200 Tablet,Systemic Agents For Fungal Infections,fluconazole,71.29,60.98
+Fusys 150 Tablet,Systemic Agents For Fungal Infections,fluconazole,67.44,67.09
+Flucos 150 Tablet,Systemic Agents For Fungal Infections,fluconazole,44.92,61.45
+Zocon 400 Tablet,Systemic Agents For Fungal Infections,fluconazole,29.62,50.8
+AF 200 Tablet,Systemic Agents For Fungal Infections,fluconazole,11.05,30.95
+Zocon 50 DT Tablet,Systemic Agents For Fungal Infections,fluconazole,40.76,37.62
+Doxylab Capsule,Tetracyclines And Combinations,ambroxol + doxycycline,41.01,44.11
+Resteclin 500 Capsule,Tetracyclines And Combinations,tetracycline,24.87,138.61
+Dobact Dox 100 mg/100 mg Tablet,Tetracyclines And Combinations,bromelain + doxycycline,97.58,60.12
+Resteclin 250 Capsule,Tetracyclines And Combinations,tetracycline,14.01,125.53
+Involym Capsule,Tetracyclines And Combinations,lymecycline,351.9,273.37
+Bacstol Tablet,Trimethoprim And Similar Formulations,trimethoprim,67.74,23.48
+Bacstol 200 Tablet,Trimethoprim And Similar Formulations,trimethoprim,97.7,26.0
+Tmp 300mg Tablet,Trimethoprim And Similar Formulations,trimethoprim,7.05,32.58
+Keno 200mg Tablet,Trimethoprim And Similar Formulations,trimethoprim,51.0,29.02
+Metstol 100mg Tablet,Trimethoprim And Similar Formulations,trimethoprim,50.15,25.57
+Malirid-DS Tablet,Other Anti Malarials,primaquine,29.85,50.37
+E Mal 150mg Injection,Other Anti Malarials,arteether,355.72,171.8
+Match 150mg Injection,Other Anti Malarials,arteether,87.11,138.97
+Falcigo Plus Tablet,Other Anti Malarials,artesunate + mefloquine,448.29,199.58
+Malirid 7.5mg Tablet,Other Anti Malarials,primaquine,13.8,45.95
+Rapither AB 150mg Injection,Other Anti Malarials,arteether,66.3,160.11
+Holoxan 1gm Injection,Alkylating Agents,ifosfamide,334.81,566.67
+Belustine 40 Capsule,Alkylating Agents,lomustine,956.25,289.42
+Lustine 40mg Capsule,Alkylating Agents,lomustine,326.4,354.87
+Ipoget 1gm Injection,Alkylating Agents,ifosfamide,419.05,470.64
+Lomtin 40mg Capsule,Alkylating Agents,lomustine,611.15,436.98
+Veenat 400 Tablet,All Other Antineoplastics,imatinib,898.45,12469.93
+Imatib 400 Tablet,All Other Antineoplastics,imatinib,1018.3,7872.24
+Imatinib 400 Tablet,All Other Antineoplastics,imatinib,2125.0,8882.19
+Glivec 400mg Tablet,All Other Antineoplastics,imatinib,2007.82,14823.95
+Eleftha 440mg Injection,All Other Antineoplastics,trastuzumab,16995.75,16386.64
+Keytruda Injection,All Other Antineoplastics,pembrolizumab,236500.0,16033.63
+Vivitra 440mg Injection,All Other Antineoplastics,trastuzumab,53633.92,15920.03
+Tykerb 250mg Tablet,Antimetabolites,lapatinib,12015.0,1234.0
+Libset Tablet,Antimetabolites,lapatinib,5095.75,1432.65
+Bleomycin Sulphate Injection,Antineoplastic Antibiotics,bleomycin,556.55,558.77
+Bleocel 15IU Injection,Antineoplastic Antibiotics,bleomycin,309.64,622.85
+Dauneon 20mg Injection,Antineoplastic Antibiotics,daunorubicin,213.31,682.96
+Daunomycin 20mg Injection,Antineoplastic Antibiotics,daunorubicin,339.08,1071.14
+Daunotec 20mg Injection,Antineoplastic Antibiotics,daunorubicin,338.83,772.72
+Bleochem 15IU Injection,Antineoplastic Antibiotics,bleomycin,502.71,396.31
+Zavedos 5mg Injection,Antineoplastic Antibiotics,idarubicin,6330.88,815.18
+Bleocip 15IU Injection,Antineoplastic Antibiotics,bleomycin,502.71,453.46
+Alzumab 25mg Injection,Anti Tnf Products,itolizumab,6995.3,3158.91
+Altraz Tablet,Cytostatic Hormone Antagonists,anastrozole,688.5,154.63
+Femistra Tablet,Cytostatic Hormone Antagonists,anastrozole,228.0,162.97
+Armotraz Tablet,Cytostatic Hormone Antagonists,anastrozole,534.56,142.31
+Elinal Tablet,Cytostatic Hormone Antagonists,anastrozole,377.78,262.09
+Anabrez Tablet,Cytostatic Hormone Antagonists,anastrozole,224.19,160.7
+Honvan Tablet,Cytostatic Hormones,fosfestrol,247.6,341.47
+Honvan MT 300mg Injection,Cytostatic Hormones,fosfestrol,22.82,432.74
+Glenstim Peg 6mg Injection,Immunostimulating Agents Excluding Interferons,granulocyte colony stimulating factor,3115.25,802.42
+Peg Frastim 6mg Injection,Immunostimulating Agents Excluding Interferons,granulocyte colony stimulating factor,3413.6,713.83
+MMF Tablet,Immunosuppressive Agents,mycophenolate mofetil,566.1,235.46
+Cellcept 500mg Tablet,Immunosuppressive Agents,mycophenolate mofetil,555.39,578.46
+Seromune 500 Tablet,Immunosuppressive Agents,mycophenolate mofetil,411.36,280.68
+Mycept 500 Tablet,Immunosuppressive Agents,mycophenolate mofetil,665.12,328.11
+Immutil Tablet,Immunosuppressive Agents,mycophenolate mofetil,613.7,338.5
+Mycept-S 360 Tablet,Immunosuppressive Agents,mycophenolate mofetil,510.0,313.11
+MMF -S Tablet,Immunosuppressive Agents,mycophenolate mofetil,510.0,224.68
+Mycofit 500 Tablet,Immunosuppressive Agents,mycophenolate mofetil,730.87,330.72
+Mycofit-S 360 Tablet,Immunosuppressive Agents,mycophenolate mofetil,1030.2,315.6
+Mofilet 500 Tablet,Immunosuppressive Agents,mycophenolate mofetil,730.86,516.11
+Relibeta Injection,Interferons,interferon beta-1a,5767.25,2181.52
+AVONEX 30 MCG INJECTION,Interferons,interferon beta-1a,8123.45,1167.96
+Betaferon 250mcg Injection,Interferons,interferon beta-1a,5913.87,1472.42
+Rebif 44mcg Injection,Interferons,interferon beta-1a,5125.5,1131.41
+Neurovin Tablet,Vinca Alkaloids And Other Plant Products,vinpocetine,91.8,254.66
+COGNITOL 5 MG TABLET,Vinca Alkaloids And Other Plant Products,vinpocetine,84.15,298.03
+Vinpace 5mg Tablet,Vinca Alkaloids And Other Plant Products,vinpocetine,64.17,246.3
+Vinpocare 5 Tablet,Vinca Alkaloids And Other Plant Products,vinpocetine,221.0,293.9
+Styptocid 1mg Injection,Antagonists Antidotes To Anticoagulants,carbazochrome,11.05,53.29
+Styptochrome 0.75mg Injection,Antagonists Antidotes To Anticoagulants,carbazochrome,16.57,77.02
+Stadren 5mg Injection,Antagonists Antidotes To Anticoagulants,carbazochrome,30.6,69.74
+Kerutin-C Injection,Antagonists Antidotes To Anticoagulants,carbazochrome,17.04,50.73
+Stopcrome 2ml Injection,Antagonists Antidotes To Anticoagulants,carbazochrome,6.12,34.41
+Holoxan 100mg/2gm Injection,Detoxifying Agents For Antineoplastic Treatment,ifosfamide + mesna,1053.44,120.38
+Ifex M Injection,Detoxifying Agents For Antineoplastic Treatment,ifosfamide + mesna,311.67,137.63
+Holoxan Uromitexan 200mg/1gm Injection,Detoxifying Agents For Antineoplastic Treatment,ifosfamide + mesna,396.11,109.44
+Ifomid M 1G Injection,Detoxifying Agents For Antineoplastic Treatment,ifosfamide + mesna,357.38,134.25
+Soloxan-RD Injection,Detoxifying Agents For Antineoplastic Treatment,ifosfamide + mesna,345.1,224.89
+Ceftamide M 200mg/1000mg Injection,Detoxifying Agents For Antineoplastic Treatment,ifosfamide + mesna,398.65,161.44
+Microspan Infusion,Dextrans,low dextrans,365.5,235.89
+Fragmin 2500IU Injection,Heparins,dalteparin,363.16,340.83
+Fragmin 5000IU Injection,Heparins,dalteparin,621.1,340.83
+Rosuva Gold 20 Capsule,Platelet Aggregation Inhibitors,aspirin + clopidogrel + rosuvastatin,245.65,109.84
+Rozagold 20 Capsule,Platelet Aggregation Inhibitors,aspirin + clopidogrel + rosuvastatin,245.65,109.84
+Rozagold 10 Capsule,Platelet Aggregation Inhibitors,aspirin + clopidogrel + rosuvastatin,153.0,109.63
+Roseday-Gold Capsule,Platelet Aggregation Inhibitors,aspirin + clopidogrel + rosuvastatin,104.38,80.2
+Rosumac Gold Capsule,Platelet Aggregation Inhibitors,aspirin + clopidogrel + rosuvastatin,160.65,81.98
+Rosuva Gold 10 Capsule,Platelet Aggregation Inhibitors,aspirin + clopidogrel + rosuvastatin,153.0,109.63
+Novastat Gold Tablet,Platelet Aggregation Inhibitors,aspirin + clopidogrel + rosuvastatin,123.08,83.24
+Roseday-Gold 20 Capsule,Platelet Aggregation Inhibitors,aspirin + clopidogrel + rosuvastatin,177.65,80.35
+Celemix Infusion,Standard Solutions,sorbitol,1407.81,130.85
+Revolade 50mg Tablet,Systemic Heamostatics,eltrombopag,14434.0,101.26
+Revolade 25mg Tablet,Systemic Heamostatics,eltrombopag,6837.0,91.9
+Reokay Injection,Vitamin K Antagonists,menadione bisulfite,5.52,27.38
+Cardace H 5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,186.39,101.27
+Cardace H 2.5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,114.45,100.81
+Ramistar-H 5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,226.4,84.09
+Cardace H 10 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,224.32,102.02
+Ramcor-H 5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,109.99,61.14
+Ramihart-H 5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,98.17,52.99
+Hopace-H 5 Capsule,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,140.25,94.54
+Ramistar-H 2.5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,106.48,83.71
+Macpril H 5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,110.5,61.65
+Ramihart-H 2.5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,71.88,52.75
+Ramistar-H 10 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,276.67,84.72
+Ramcor-H 2.5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,90.14,60.87
+Hopace-H 2.5 Capsule,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,88.4,94.12
+Ramipres-H Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,94.1,72.7
+Macpril H 2.5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,62.05,61.37
+Zorem-HT 2.5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,74.8,85.79
+Ramisave H 5 Capsule,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,108.13,109.15
+Zorem-HT 5 Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,119.0,86.18
+Hopecard-H 5/12.5 Capsule,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,88.82,70.6
+Rami Race H 2.5mg/12.5mg Tablet,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,57.8,87.45
+Odipril-H Capsule,Ace Inhibitors Combined With Diuretics,hydrochlorothiazide + ramipril,42.5,78.58
+Cardace 2.5 Tablet,Ace Inhibitors Plain,ramipril,56.88,85.38
+Cardace 5 Tablet,Ace Inhibitors Plain,ramipril,111.53,92.27
+Ramistar 2.5 Tablet,Ace Inhibitors Plain,ramipril,70.01,70.87
+Cardace 1.25 Tablet,Ace Inhibitors Plain,ramipril,68.03,80.12
+Ramistar 5 Tablet,Ace Inhibitors Plain,ramipril,92.02,76.61
+Hopace 2.5 Tablet,Ace Inhibitors Plain,ramipril,46.36,59.32
+Ramcor 5 Capsule,Ace Inhibitors Plain,ramipril,70.16,74.83
+Ramcor 2.5 Capsule,Ace Inhibitors Plain,ramipril,44.93,69.23
+Ziram 5 Tablet,Ace Inhibitors Plain,ramipril,43.55,50.14
+Ramipres 5 Tablet,Ace Inhibitors Plain,ramipril,74.35,66.51
+Ramihart 5 Capsule,Ace Inhibitors Plain,ramipril,45.36,64.88
+Ramistar 1.25 Tablet,Ace Inhibitors Plain,ramipril,71.65,66.49
+Ziram 2.5 Tablet,Ace Inhibitors Plain,ramipril,24.14,46.36
+Odipril 5 Capsule,Ace Inhibitors Plain,ramipril,55.25,71.9
+Ramipril 2.5mg Capsule,Ace Inhibitors Plain,ramipril,38.25,79.7
+Ramipres 2.5 Tablet,Ace Inhibitors Plain,ramipril,47.14,61.53
+Hopace 5 Tablet,Ace Inhibitors Plain,ramipril,162.08,64.13
+Cardace 10 Tablet,Ace Inhibitors Plain,ramipril,286.62,100.68
+Macpril 5 Tablet,Ace Inhibitors Plain,ramipril,74.35,56.14
+Ramihart 2.5 Capsule,Ace Inhibitors Plain,ramipril,35.21,60.01
+Cardace Protect 5 Tablet,Ace Inhibitors Statins Fibrate,atorvastatin + ramipril,225.7,186.33
+Cardace Protect 2.5 Tablet,Ace Inhibitors Statins Fibrate,atorvastatin + ramipril,137.24,185.36
+Stator R 5mg/10mg Tablet,Ace Inhibitors Statins Fibrate,atorvastatin + ramipril,97.75,170.29
+Atocor R 5mg/10mg Tablet,Ace Inhibitors Statins Fibrate,atorvastatin + ramipril,96.9,189.8
+Modlip R 5mg/10mg Tablet,Ace Inhibitors Statins Fibrate,atorvastatin + ramipril,83.3,139.98
+Modlip R 2.5mg/10mg Tablet,Ace Inhibitors Statins Fibrate,atorvastatin + ramipril,59.5,139.25
+Atocor R 2.5mg/10mg Tablet,Ace Inhibitors Statins Fibrate,atorvastatin + ramipril,79.9,188.81
+Ezedoc 10 Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,121.46,161.89
+Ezentia Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,133.45,158.89
+Ezetib 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,50.15,146.34
+Ezetimide 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,59.25,161.89
+Ezechol 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,90.95,131.22
+Mibe 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,50.07,143.39
+Lipezet 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,104.48,178.0
+Ezedoc 5mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,72.46,148.42
+Ezitrol 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,102.0,101.45
+Zeteze 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,63.84,158.89
+Ezzicad 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,56.61,178.88
+Ezee Fresh Capsule,All Other Cholesterol Triglyceride Regulators,ezetimibe,68.0,175.91
+Zetica 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,106.25,146.34
+Etimibe 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,103.79,198.4
+Zetimax 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,103.74,116.35
+Ezibloc 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,102.0,95.71
+Ezlip 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,67.32,137.48
+Ezta 10mg Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,104.02,161.13
+Zeticure 10 Tablet,All Other Cholesterol Triglyceride Regulators,ezetimibe,76.5,125.42
+Loram 2.5 Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,125.76,83.91
+Loram 5 Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,129.41,84.02
+LR 2.5 mg/50 mg Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,48.87,92.43
+LR Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,65.25,92.56
+Tozaar R Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,65.45,83.91
+Covarace 2.5 mg/50 mg Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,60.06,91.14
+Zorem LT 2.5mg/50mg Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,57.8,95.17
+Tozaar R 5mg/50mg Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,82.87,84.02
+Etotan-R 2.5mg/50mg Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,50.15,75.2
+Ramitan 2.5mg/50mg Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,86.21,83.31
+Forticard 5mg/50mg Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,64.37,81.48
+Covarace 5 mg/50 mg Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,68.65,91.27
+LR 1.25mg/25 mg Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,60.05,83.88
+Elram Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,43.56,75.3
+Ramitan 5mg/50mg Tablet,Angiotensin Ii Antagonists Ace Inhibitors,losartan + ramipril,123.25,83.43
+Olmezest Beta 25 Tablet ER,Angiotensin Ii Antagonists Beta Blockers,metoprolol + olmesartan,131.75,198.63
+Olmezest Beta 50 Tablet ER,Angiotensin Ii Antagonists Beta Blockers,metoprolol + olmesartan,142.8,217.11
+Olmesar-M 50 Tablet ER,Angiotensin Ii Antagonists Beta Blockers,metoprolol + olmesartan,129.2,162.6
+Olmin Trio Tablet,Angiotensin Ii Antagonists Combined With Anti Hypertensives,chlorthalidone + cilnidipine + olmesartan,123.78,163.73
+Olkem Trio 6.25 Tablet,Angiotensin Ii Antagonists Combined With Anti Hypertensives,chlorthalidone + cilnidipine + olmesartan,121.97,159.08
+Nulong-Trio Tablet,Angiotensin Ii Antagonists Combined With Anti Hypertensives,chlorthalidone + cilnidipine + olmesartan,110.5,141.87
+Olmin Trio 40 Tablet,Angiotensin Ii Antagonists Combined With Anti Hypertensives,chlorthalidone + cilnidipine + olmesartan,174.42,178.58
+Olkem Trio 12.5 Tablet,Angiotensin Ii Antagonists Combined With Anti Hypertensives,chlorthalidone + cilnidipine + olmesartan,136.42,159.84
+Olkem Trio 40 Tablet,Angiotensin Ii Antagonists Combined With Anti Hypertensives,chlorthalidone + cilnidipine + olmesartan,197.62,174.34
+Topinate Cream,Plain Topical Corticosteroids,clobetasol,55.25,47.97
+Clonate Ointment,Plain Topical Corticosteroids,clobetasol,177.65,91.97
+Clonate Lotion,Plain Topical Corticosteroids,clobetasol,126.65,150.77
+Tenovate Ointment,Plain Topical Corticosteroids,clobetasol,69.87,83.14
+Clobet Cream,Plain Topical Corticosteroids,clobetasol,28.83,73.72
+Zincoderm Cream,Plain Topical Corticosteroids,clobetasol,71.82,85.33
+Clovate Cream,Plain Topical Corticosteroids,clobetasol,63.75,87.63
+Cosvate Cream,Plain Topical Corticosteroids,clobetasol,104.93,98.68
+Niosol Ointment,Plain Topical Corticosteroids,clobetasol,131.75,87.05
+Topinate Gel,Plain Topical Corticosteroids,clobetasol,73.95,67.59
+Plermin Gel,Skin Dermal Epidermal Preparations,becaplermin,1861.5,483.04
+Clinsol Gel,Topical Anti Acne Preparations,clindamycin + nicotinamide,63.75,86.63
+Faceclin Gel,Topical Anti Acne Preparations,clindamycin + nicotinamide,135.15,145.81
+Nioclean Gel,Topical Anti Acne Preparations,clindamycin + nicotinamide,116.45,122.37
+Glocin Gel,Topical Anti Acne Preparations,clindamycin + nicotinamide,119.0,93.35
+Nilac Gel,Topical Anti Acne Preparations,clindamycin + nicotinamide,119.0,111.11
+Clin-3 Gel,Topical Anti Acne Preparations,clindamycin + nicotinamide,110.5,79.96
+Femcinol A Gel,Topical Anti Acne Preparations,clindamycin + nicotinamide,131.75,107.44
+Cleargel Nico Gel,Topical Anti Acne Preparations,clindamycin + nicotinamide,135.15,129.27
+Clinmi Skin Gel,Topical Anti Acne Preparations,clindamycin + nicotinamide,117.3,107.44
+Nadoxin Cream,Topical Antibiotics And Or Sulphonamids,nadifloxacin,134.75,107.04
+Nadibact Cream,Topical Antibiotics And Or Sulphonamids,nadifloxacin,101.15,90.47
+Nebasulf Sprinkling Powder,Topical Antibiotics And Or Sulphonamids,bacitracin + neomycin + sulphacetamide,50.58,40.73
+Nadoxin Gel,Topical Antibiotics And Or Sulphonamids,nadifloxacin,110.5,150.33
+Enzoheal Ointment,Topical Antibiotics And Or Sulphonamids,bromelain + mupirocin,138.0,131.73
+Nadimix Cream,Topical Antibiotics And Or Sulphonamids,miconazole + mometasone + nadifloxacin,96.9,142.03
+Heximar-B Ointment,Topical Antipsoriasis Products,betamethasone + calcipotriol,433.5,152.74
+Sorfil S Ointment,Topical Antipsoriasis Products,betamethasone + calcipotriol,1096.5,157.42
+Psoriex Plus Ointment,Topical Antipsoriasis Products,betamethasone + calcipotriol,767.9,172.96
+Quadriderm RF Cream,Topical Corticosteroid Combinations,beclometasone + clotrimazole + neomycin,107.1,82.03
+Surfaz-SN Cream,Topical Corticosteroid Combinations,beclometasone + clotrimazole + neomycin,67.79,81.22
+Betnovate-N Cream,Topical Corticosteroid Combinations,betamethasone + neomycin,28.31,36.49
+Dermi 5 Cream,Topical Corticosteroid Combinations,clioquinol iodochlorhydroxyquin + clobetasol + clotrimazole + gentamicin + tolnaftate,42.07,24.27
+Nuforce-Gm Cream,Topical Corticosteroid Combinations,beclometasone + clotrimazole + neomycin,41.06,41.44
+Candiderma Plus Cream,Topical Corticosteroid Combinations,beclometasone + clotrimazole + neomycin,120.27,72.87
+Candibiotic Plus Ear Drop,Topical Corticosteroid Combinations,beclometasone + clotrimazole + neomycin,68.85,79.38
+Cloben G Cream,Topical Corticosteroid Combinations,beclometasone + clotrimazole + neomycin,92.52,52.48
+Onabet 2% Cream,Topical Dermatological Antifungals,sertaconazole,347.0,180.15
+Racigyl SB Powder for Oral Solution,All Other Antidiarrhoeals,racecadotril + saccharomyces boulardii,20.57,56.73
+Sucral Suspension,All Other Anti Ulcerants,sucralfate,133.28,225.56
+Sucrafil Suspension Sugar Free,All Other Anti Ulcerants,sucralfate,128.77,177.07
+Sparacid DS Suspension,All Other Anti Ulcerants,sucralfate,66.37,327.88
+Sparacid Syrup,All Other Anti Ulcerants,sucralfate,60.93,228.95
+Sucral Cream,All Other Anti Ulcerants,sucralfate,89.25,134.38
+Ancool SF Suspension,All Other Anti Ulcerants,sucralfate,147.56,262.38
+Sufrate O Suspension,All Other Anti Ulcerants,sucralfate,221.0,205.18
+Macralfate Suspension,All Other Anti Ulcerants,sucralfate,122.82,196.8
+SR Fil Enema,All Other Anti Ulcerants,sucralfate,87.55,499.78
+Amicline Tablet,Amebicides Gastro,diloxanide,9.8,134.57
+Mobitide 500mg Tablet,Amebicides Gastro,diloxanide,9.87,133.18
+Ondem -MD 4 Tablet,Antacids Antiflatulents And Carminatives,ondansetron,44.48,32.36
+Vomikind -MD 4 Tablet,Antacids Antiflatulents And Carminatives,ondansetron,33.74,21.4
+Emeset 4 Tablet,Antacids Antiflatulents And Carminatives,ondansetron,44.49,29.72
+Ondem 4 Tablet,Antacids Antiflatulents And Carminatives,ondansetron,44.48,32.36
+Zofer MD 4 Tablet,Antacids Antiflatulents And Carminatives,ondansetron,44.48,33.66
+Vomikind Syrup,Antacids Antiflatulents And Carminatives,ondansetron,28.07,41.24
+Emeset Injection 2ml,Antacids Antiflatulents And Carminatives,ondansetron,108.88,38.39
+Ondem Syrup,Antacids Antiflatulents And Carminatives,ondansetron,31.85,61.9
+Emeset Juicy Lemon Syrup,Antacids Antiflatulents And Carminatives,ondansetron,31.89,56.92
+Ondem Injection,Antacids Antiflatulents And Carminatives,ondansetron,11.08,38.77
+Zofer 4mg Tablet,Antacids Antiflatulents And Carminatives,ondansetron,45.53,33.66
+Vomiford -MD Tablet,Antacids Antiflatulents And Carminatives,ondansetron,38.25,22.16
+Emsetron 4mg Tablet,Antacids Antiflatulents And Carminatives,ondansetron,35.19,33.66
+Periset MD Tablet,Antacids Antiflatulents And Carminatives,ondansetron,44.65,24.79
+Ondem-MD 8 Tablet,Antacids Antiflatulents And Carminatives,ondansetron,92.62,35.27
+Vomikind Injection,Antacids Antiflatulents And Carminatives,ondansetron,28.71,25.71
+Emigo-MD Tablet,Antacids Antiflatulents And Carminatives,ondansetron,44.56,33.62
+ZOFER 4 MG INJECTION,Antacids Antiflatulents And Carminatives,ondansetron,10.44,43.44
+Emeset 8 Tablet,Antacids Antiflatulents And Carminatives,ondansetron,92.62,32.4
+Zofer 2mg Oral Solution,Antacids Antiflatulents And Carminatives,ondansetron,31.74,66.84
+Vomikind-Fast Strip,Antacids Antiflatulents And Carminatives,ondansetron,10.74,15.48
+Cataspa Tablet,Antispasmodic Analgesic Combinations,diclofenac + dicyclomine,27.65,15.3
+Superspas RF Injection,Antispasmodic Analgesic Combinations,diclofenac + dicyclomine,11.47,21.66
+Nobel Spas RF 10mg/ml/25mg/ml Injection,Antispasmodic Analgesic Combinations,diclofenac + dicyclomine,10.51,19.35
+Spasmo Proxyvon Forte Injection,Antispasmodic Analgesic Combinations,diclofenac + dicyclomine,15.72,28.8
+Aquadol Spas 20mg/50mg Injection,Antispasmodic Analgesic Combinations,diclofenac + dicyclomine,26.77,21.72
+Aquadol Spas Tablet,Antispasmodic Analgesic Combinations,diclofenac + dicyclomine,21.08,16.72
+Stelbid Tablet,Antispasmodic Ataractic Combinations,isopropamide + trifluoperazine,35.92,86.74
+Stelbid 2 Tablet,Antispasmodic Ataractic Combinations,isopropamide + trifluoperazine,37.09,87.1
+Isorez 5mg/1mg Tablet,Antispasmodic Ataractic Combinations,isopropamide + trifluoperazine,30.6,70.71
+Stelbid 5mg/2mg Tablet,Antispasmodic Ataractic Combinations,isopropamide + trifluoperazine,32.66,87.1
+Drotin-M Tablet,Antispasmodics Combined With Other Products,drotaverine + mefenamic acid,136.18,154.57
+Dvn Plus 80 mg/250 mg Tablet,Antispasmodics Combined With Other Products,drotaverine + mefenamic acid,121.42,136.14
+Drotikind M 80 mg/250 mg Tablet,Antispasmodics Combined With Other Products,drotaverine + mefenamic acid,67.69,106.03
+Drofem Tablet,Antispasmodics Combined With Other Products,drotaverine + mefenamic acid,50.49,110.16
+Tavera M Tablet,Antispasmodics Combined With Other Products,drotaverine + mefenamic acid,51.0,109.66
+Dot M 80 mg/250 mg Tablet,Antispasmodics Combined With Other Products,drotaverine + mefenamic acid,43.63,135.94
+Tame D 80 mg/250 mg Tablet,Antispasmodics Combined With Other Products,drotaverine + mefenamic acid,64.6,119.4
+Spurge Tablet,Antispasmodics Combined With Other Products,drotaverine + mefenamic acid,84.15,131.29
+Clomin DM Tablet,Antispasmodics Combined With Other Products,drotaverine + mefenamic acid,55.93,96.8
+Drotine MF 80mg/250mg Tablet,Antispasmodics Combined With Other Products,drotaverine + mefenamic acid,55.25,135.94
+Omez Capsule,Anti Ulcerants Acid Pump Inhibitors,omeprazole,46.95,121.39
+Omee Capsule,Anti Ulcerants Acid Pump Inhibitors,omeprazole,47.23,93.45
+Ocid 20 Capsule,Anti Ulcerants Acid Pump Inhibitors,omeprazole,40.62,98.51
+Omepraz 20mg Capsule,Anti Ulcerants Acid Pump Inhibitors,omeprazole,48.21,93.45
+Omez 40 Tablet,Anti Ulcerants Acid Pump Inhibitors,omeprazole,79.01,99.62
+Aciloc 150 Tablet,Anti Ulcerants H2 Antagonists,ranitidine,20.28,27.13
+Rantac 150 Tablet,Anti Ulcerants H2 Antagonists,ranitidine,20.94,45.88
+Aciloc 300 Tablet,Anti Ulcerants H2 Antagonists,ranitidine,35.36,30.04
+Rantac Mint Syrup,Anti Ulcerants H2 Antagonists,ranitidine,68.86,53.42
+Rantac OD 300 Tablet CR,Anti Ulcerants H2 Antagonists,ranitidine,50.19,70.33
+Aciloc Injection,Anti Ulcerants H2 Antagonists,ranitidine,3.01,27.08
+Rantac 300 Tablet,Anti Ulcerants H2 Antagonists,ranitidine,44.33,50.72
+Rantac Infant Mint Syrup,Anti Ulcerants H2 Antagonists,ranitidine,20.65,53.42
+Rantac Injection 2ml,Anti Ulcerants H2 Antagonists,ranitidine,9.16,45.8
+Montac Tablet,Anti Ulcerants H2 Antagonists,ranitidine,13.13,26.53
+Aciloc Only Oral Liquid,Anti Ulcerants H2 Antagonists,ranitidine,68.54,26.57
+Jeetac 150 Tablet,Anti Ulcerants H2 Antagonists,ranitidine,22.44,24.63
+Pylokit Kit,Anti Ulcerants With Antibiotics,clarithromycin + lansoprazole + tinidazole,94.62,84.02
+Heligo 500 mg/250 mg/30 mg Kit,Anti Ulcerants With Antibiotics,clarithromycin + lansoprazole + tinidazole,64.34,99.13
+Ltc Kit,Anti Ulcerants With Antibiotics,clarithromycin + lansoprazole + tinidazole,66.3,70.6
+Trichodol Liquid,Cholagogue Lipotropic Combinations,tricholine,208.73,237.99
+Soblin Syrup,Cholagogue Lipotropic Combinations,tricholine,65.0,133.09
+Trisyp Syrup,Cholagogue Lipotropic Combinations,tricholine,47.25,133.09
+Aciloc RD 20 Tablet,Gastroprokinetics,domperidone + omeprazole,36.29,36.11
+Omez-Dsr Capsule,Gastroprokinetics,domperidone + omeprazole,137.27,107.56
+Ganaton Tablet,Gastroprokinetics,itopride,106.93,106.59
+Sompraz L Capsule SR,Gastroprokinetics,esomeprazole + levosulpiride,197.2,183.46
+Ganaton Total Capsule SR,Gastroprokinetics,itopride + pantoprazole,326.91,252.08
+Nexpro L Capsule ER,Gastroprokinetics,esomeprazole + levosulpiride,221.08,168.98
+Omee D Capsule,Gastroprokinetics,domperidone + omeprazole,123.25,78.0
+Cintodac Capsule,Gastroprokinetics,cinitapride + pantoprazole,276.17,142.01
+Hepamerz Tablet,Hepatic Protectors Lipotropics,l-ornithine l-aspartate + pancreatin,155.55,205.11
+Livcare Syrup,Hepatic Protectors Lipotropics,l-ornithine l-aspartate + pancreatin,78.62,237.87
+Hepalair 150 mg/100 mg Tablet,Hepatic Protectors Lipotropics,l-ornithine l-aspartate + pancreatin,72.25,130.63
+Biohep Tablet,Hepatic Protectors Lipotropics,l-ornithine l-aspartate + pancreatin,79.3,161.88
+Ciplox 500 Tablet,Intestinal Anti Infective Antidiarrhoeals,ciprofloxacin,34.62,155.9
+Cifran 500 Tablet,Intestinal Anti Infective Antidiarrhoeals,ciprofloxacin,34.61,176.03
+Ciprodac 500 Tablet,Intestinal Anti Infective Antidiarrhoeals,ciprofloxacin,34.58,106.08
+Ciprobid 500 Tablet,Intestinal Anti Infective Antidiarrhoeals,ciprofloxacin,34.58,178.51
+Colistin Injection,Intestinal Anti Infective Antidiarrhoeals,colistimethate,1019.15,138.71
+Cipro 500mg Tablet,Intestinal Anti Infective Antidiarrhoeals,ciprofloxacin,17.0,162.13
+Ciplox 250 Tablet,Intestinal Anti Infective Antidiarrhoeals,ciprofloxacin,19.68,141.2
+Cozabal 750mg Tablet,Intestinal Anti Inflammatory Agents,balsalazide,76.5,187.31
+Balsacol 750mg Capsule,Intestinal Anti Inflammatory Agents,balsalazide,82.98,266.98
+Doxinate Plus Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,178.59,55.35
+Vomilast Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,42.5,40.89
+Doxinate Forte Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,87.09,60.83
+Vomilast -OD Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,70.12,62.39
+Sysfol Plus Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,35.7,28.61
+Vominos Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,51.0,57.8
+Sinate -OD Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,169.15,70.43
+Doxyla B6 Plus Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,43.35,55.35
+Rest Aid Plus Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,119.76,52.67
+NV Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,28.9,51.07
+Goodmorn Plus Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,161.75,45.08
+Oxidox 10mg/10mg/2.5mg Capsule,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,110.07,70.7
+Easypreg OD 20mg/20mg/5mg Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,73.02,80.1
+Doxynate Plus 20mg/20mg/5mg Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,55.25,57.8
+Sinate Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,110.5,46.2
+Pregvom Plus 10mg/10mg/5mg Tablet,Other Antiemetics And Antinauseants,doxylamine + folic acid + vitamin b6 pyridoxine,7.01,66.85
+Lubowel 24 Soft Gelatin Capsule,Other Laxatives,lubiprostone,294.1,477.53
+Lubowel 8 Soft Gelatin Capsule,Other Laxatives,lubiprostone,172.55,476.46
+Panlipase Capsule,Pancreatic Enzymes,pancreatin,193.8,194.75
+Creon 25000 Capsule,Pancreatic Enzymes,pancreatin,695.97,240.77
+Creon 10000 Capsule,Pancreatic Enzymes,pancreatin,371.48,218.15
+Enzar-HS Capsule,Pancreatic Enzymes,pancreatin,446.21,192.92
+Panlipase 25000 Capsule,Pancreatic Enzymes,pancreatin,459.0,214.95
+Festal N Tablet,Pancreatic Enzymes,pancreatin,85.85,187.2
+Lupase 10000 Tablet,Pancreatic Enzymes,pancreatin,164.43,148.05
+Digemax Tablet,Pancreatic Enzymes,pancreatin,280.07,127.79
+Enzar 10000 Capsule,Pancreatic Enzymes,pancreatin,204.08,115.88
+Lupase 25000 Tablet,Pancreatic Enzymes,pancreatin,328.78,163.43
+Digeplex T Tablet,Pancreatic Enzymes,pancreatin,126.48,104.05
+Agna 10000 Capsule DR,Pancreatic Enzymes,pancreatin,198.22,341.7
+Cadipan 300mg Capsule,Pancreatic Enzymes,pancreatin,127.5,129.62
+Panzynorm-HS Tablet,Pancreatic Enzymes,pancreatin,403.07,166.96
+Panstal Capsule,Pancreatic Enzymes,pancreatin,136.42,172.49
+Agna 25000 Capsule DR,Pancreatic Enzymes,pancreatin,462.82,378.65
+Panzynorm-N Tablet,Pancreatic Enzymes,pancreatin,201.7,151.24
+Creon 40000 Capsule,Pancreatic Enzymes,pancreatin,900.97,250.84
+Neutrizyme P Tablet,Pancreatic Enzymes,pancreatin,76.11,117.2
+Pancrehenz 25000 Capsule,Pancreatic Enzymes,pancreatin,374.0,229.68
+Serutan 212.5mg Tablet,Pancreatic Enzymes,pancreatin,90.05,146.09
+Panstal Plus 10000 Capsule DR,Pancreatic Enzymes,pancreatin,168.3,242.55
+Enzelo 150mg Tablet,Pancreatic Enzymes,pancreatin,157.25,145.12
+Enzox-Forte Tablet,Pancreatic Enzymes,pancreatin,133.87,126.73
+Enzabil Tablet,Pancreatic Enzymes,pancreatin,50.15,126.11
+Creon SD Minimicrospheres,Pancreatic Enzymes,pancreatin,2550.0,234.94
+Enzase 10000 Tablet,Pancreatic Enzymes,pancreatin,136.0,138.69
+Panstal N Tablet,Pancreatic Enzymes,pancreatin,35.25,135.23
+Enzase 25000 Tablet,Pancreatic Enzymes,pancreatin,297.5,153.1
+Pancrehenz 10000 Capsule,Pancreatic Enzymes,pancreatin,161.5,211.84
+Enzar 40000 Capsule,Pancreatic Enzymes,pancreatin,716.93,115.88
+Lipcerna 25000 Capsule DR,Pancreatic Enzymes,pancreatin,425.0,307.69
+Panmate Capsule,Pancreatic Enzymes,pancreatin,361.25,348.07
+Enzelo 300mg Tablet,Pancreatic Enzymes,pancreatin,340.0,160.2
+Creopase Capsule,Pancreatic Enzymes,pancreatin,272.0,248.15
+Encremin Capsule,Pancreatic Enzymes,pancreatin,340.0,171.59
+Anafortan 25 mg/300 mg Tablet,Plain Antispasmodics And Anticholinergics,camylofin + paracetamol,91.67,46.24
+Anaspas Tablet,Plain Antispasmodics And Anticholinergics,camylofin + diclofenac,78.62,34.02
+Anafortan Syrup,Plain Antispasmodics And Anticholinergics,camylofin + paracetamol,71.48,48.58
+Bigspas-P Tablet,Plain Antispasmodics And Anticholinergics,camylofin + paracetamol,59.39,26.64
+Spasmonorm Tablet,Plain Antispasmodics And Anticholinergics,camylofin + diclofenac,47.86,25.24
+Anafortan-MF 50mg/250mg Tablet,Plain Antispasmodics And Anticholinergics,camylofin + mefenamic acid,65.4,70.78
+Anaspas 25mg Injection,Plain Antispasmodics And Anticholinergics,camylofin + diclofenac,25.5,39.79
+EME OD Tablet MD,Serotonin Antagonist Antiemetics Antinauseants,palonosetron,211.65,68.41
+Palozac 0.50 Capsule,Serotonin Antagonist Antiemetics Antinauseants,palonosetron,96.47,56.67
+Palzen 0.25mg Injection,Serotonin Antagonist Antiemetics Antinauseants,palonosetron,119.0,74.12
+Aloxy Capsule,Serotonin Antagonist Antiemetics Antinauseants,palonosetron,63.34,52.35
+Laxitol Syrup,Softners Emollients,benzoic acid + lactitol,236.5,159.26
+Eva Q Syrup Child Pack,Softners Emollients,benzoic acid + lactitol,125.0,321.98
+Ovares -SR Tablet,Androgens Excluding G3 E G3 F,dehydroepiandrosterone + folic acid,381.65,255.14
+Ovares Soft Gelatin Capsule,Androgens Excluding G3 E G3 F,dehydroepiandrosterone + folic acid,148.75,212.28
+Coedhea Plus Capsule,Androgens Excluding G3 E G3 F,dehydroepiandrosterone + l-methyl folate,261.8,612.62
+Testanon 50mg/1ml Injection,Androgens Excluding G3 E G3 F,testosterone,19.12,405.86
+Lupi-HMG 75 Injection,Gonadotrophins Including Other Ovulation Stimulants,menotrophin,846.6,323.68
+Ova Plus 100mg Tablet,Gonadotrophins Including Other Ovulation Stimulants,enclomiphene,288.15,150.26
+Lupi-HMG 150 Injection,Gonadotrophins Including Other Ovulation Stimulants,menotrophin,1328.64,236.56
+Goodova 50 Capsule,Gonadotrophins Including Other Ovulation Stimulants,clomiphene + melatonin,232.82,271.25
+Clomipure 100 Capsule,Gonadotrophins Including Other Ovulation Stimulants,clomiphene + melatonin,326.32,298.8
+Azobat 3 Kit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,81.6,103.4
+A-3 Kit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,80.41,119.65
+Dol-Kit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,82.54,119.65
+F Zole AS Kit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,93.5,119.65
+Azile-SF Kit,Gynaecological Antibiotics Sulphonamides,azithromycin + fluconazole + secnidazole,80.75,119.65
+Orofer S Injection,Haematinics Iron And All Combinations,iron,127.53,661.41
+Orofer S 200 Injection,Haematinics Iron And All Combinations,iron,481.3,804.23
+Ferikind-S 100 Injection,Haematinics Iron And All Combinations,iron,250.28,289.04
+Jectocos 50mg Injection,Haematinics Iron And All Combinations,iron,42.57,377.68
+Rubired S 100mg Injection,Haematinics Iron And All Combinations,iron,212.88,335.56
+R.B Tone 50mg Injection,Haematinics Iron And All Combinations,iron,101.9,371.53
+Irozorb S 50mg Injection,Haematinics Iron And All Combinations,iron,185.72,304.37
+Primolut-N Tablet,Hormonal Contraceptives Systemic,norethisterone,48.45,173.83
+Regestrone 5mg Tablet,Hormonal Contraceptives Systemic,norethisterone,48.45,157.88
+Crina-NCR 10mg Tablet,Hormonal Contraceptives Systemic,norethisterone,183.26,175.94
+Regestrone CR 10mg Tablet,Hormonal Contraceptives Systemic,norethisterone,143.52,237.87
+Sysron-N Tablet,Hormonal Contraceptives Systemic,norethisterone,39.1,77.78
+Gynaset Tablet,Hormonal Contraceptives Systemic,norethisterone,45.91,110.44
+Norlut-N Tablet,Hormonal Contraceptives Systemic,norethisterone,48.45,151.81
+Crina-NCR 15mg Tablet,Hormonal Contraceptives Systemic,norethisterone,111.6,185.64
+Sysron-NCR Tablet,Hormonal Contraceptives Systemic,norethisterone,127.5,84.87
+Cycloreg Tablet,Hormonal Contraceptives Systemic,norethisterone,48.62,149.61
+DUB 5 Tablet,Hormonal Contraceptives Systemic,norethisterone,48.49,136.74
+Methergin Tablet,Labour Inducers,methylergometrine,79.0,57.92
+Methergin Injection,Labour Inducers,methylergometrine,13.27,75.25
+Utergin 0.125mg Tablet,Labour Inducers,methylergometrine,73.78,29.7
+Methargo Tablet,Labour Inducers,methylergometrine,103.9,21.82
+Methygin 0.125mg Tablet,Labour Inducers,methylergometrine,68.42,35.85
+Methylergometrine 0.125mg Tablet,Labour Inducers,methylergometrine,102.87,30.29
+Mem 0.2mg Injection,Labour Inducers,methylergometrine,12.58,34.79
+Ergolin 0.125mg Tablet,Labour Inducers,methylergometrine,67.32,29.46
+Metharmed 0.125mg Tablet,Labour Inducers,methylergometrine,7.44,34.8
+Methygin 0.2mg Injection,Labour Inducers,methylergometrine,12.58,46.69
+Mergin 0.125mg Tablet,Labour Inducers,methylergometrine,69.43,24.9
+Utergin 0.2mg Injection,Labour Inducers,methylergometrine,12.32,38.72
+Lerin Tablet,Labour Inducers,methylergometrine,72.25,48.59
+Methargal 0.125mg Tablet,Labour Inducers,methylergometrine,68.83,28.2
+Metharmed 0.2mg Injection,Labour Inducers,methylergometrine,12.83,45.33
+Ergolin 0.2mg Injection,Labour Inducers,methylergometrine,11.73,38.42
+Ergagin 0.125mg Tablet,Labour Inducers,methylergometrine,69.06,27.65
+Methadin 0.2mg Injection,Labour Inducers,methylergometrine,10.41,36.78
+Niacin NF Tablet,Other Gynaecological Products,myo-inositol,82.0,259.1
+Harmoni-F Tablet,Other Sex Hormones And Similar Products,cyproterone + ethinyl estradiol + folic acid,329.33,118.72
+Deca-Durabolin 50 Injection,Anabolic Hormones Systemic,nandrolone decanoate,296.27,145.0
+Deca-Durabolin 25 Injection,Anabolic Hormones Systemic,nandrolone decanoate,204.34,131.65
+Metadec 50 Injection,Anabolic Hormones Systemic,nandrolone decanoate,264.03,118.89
+Deca-Durabolin 100 Injection,Anabolic Hormones Systemic,nandrolone decanoate,460.36,159.92
+Nandrolone Decanoate 25mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,119.0,107.93
+Durabolin 25 Injection,Anabolic Hormones Systemic,nandrolone decanoate,95.88,131.65
+Metadec 25 Injection,Anabolic Hormones Systemic,nandrolone decanoate,166.0,107.93
+Decatrolin 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,191.25,92.91
+DD 50 Injection,Anabolic Hormones Systemic,nandrolone decanoate,109.65,74.63
+Deca Intabolin 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,220.15,142.25
+Metabol 25 Injection,Anabolic Hormones Systemic,nandrolone decanoate,87.55,107.93
+Neurabol Injection,Anabolic Hormones Systemic,nandrolone decanoate,57.89,125.44
+Avillin 25mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,27.37,102.12
+Decabolin 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,17.0,152.66
+Alkem Nandrolone 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,16.91,131.09
+Biodebol 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,119.0,105.34
+Neurobol 25mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,41.9,74.42
+Zestabolin 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,153.34,87.71
+Decanevol 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,119.76,124.58
+Decatrolin 25mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,121.55,84.32
+Revidec 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,189.34,83.28
+Andol Injection,Anabolic Hormones Systemic,nandrolone decanoate,5.14,123.31
+Decaneurophen 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,237.92,101.43
+Aumento Injection,Anabolic Hormones Systemic,nandrolone decanoate,212.5,119.81
+DD 100 Injection,Anabolic Hormones Systemic,nandrolone decanoate,143.65,82.35
+Protabol 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,108.63,88.18
+Eldeca 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,61.03,82.43
+Deca Intabolin 25mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,126.22,129.15
+Zaneta 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,125.8,112.5
+Metabol 50mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,78.17,118.89
+Deca-Duralin 200mg Injection,Anabolic Hormones Systemic,nandrolone decanoate,263.73,201.49
+Petresin 20IU Injection,Antidiuretic Hormones,vasopressin,221.85,561.46
+Vasopar 20IU Injection,Antidiuretic Hormones,vasopressin,412.25,561.46
+Cpressin P 20IU Injection,Antidiuretic Hormones,vasopressin,171.44,688.21
+Vascel 20IU Injection,Antidiuretic Hormones,vasopressin,129.2,826.49
+Press UP 20IU Injection,Antidiuretic Hormones,vasopressin,127.5,550.91
+Vasmed Injection,Antidiuretic Hormones,vasopressin,153.74,843.63
+Argipress 20units Injection,Antidiuretic Hormones,vasopressin,930.75,800.04
+Octride 0.1mg Injection,Antigrowth Hormones,octreotide,495.0,178.01
+Octride Depot 30mg Injection,Antigrowth Hormones,octreotide,18530.0,396.11
+Sandostatin LAR 30mg Injection,Antigrowth Hormones,octreotide,70447.5,479.52
+Octride Depot 20mg Injection,Antigrowth Hormones,octreotide,17193.8,374.69
+Sandostatin LAR 20mg Injection,Antigrowth Hormones,octreotide,32310.0,453.61
+Actide 0.1mg Injection,Antigrowth Hormones,octreotide,456.28,180.4
+Octride Depot 10mg Injection,Antigrowth Hormones,octreotide,8495.75,341.65
+Otide 0.1mg Injection,Antigrowth Hormones,octreotide,359.97,221.31
+Octride 0.05mg Injection,Antigrowth Hormones,octreotide,259.25,176.83
+Neoctide 0.1mg Injection,Antigrowth Hormones,octreotide,537.2,139.25
+Octride Lactic Acid Formula 50mcg Injection,Antigrowth Hormones,octreotide,1.06,465.81
+Okeron 0.1mg Injection,Antigrowth Hormones,octreotide,212.5,186.4
+Octotide 0.1mg Injection,Antigrowth Hormones,octreotide,420.75,160.66
+Octreo 100mcg Injection,Antigrowth Hormones,octreotide,399.5,472.93
+Sandostatin 0.1mg Injection,Antigrowth Hormones,octreotide,607.75,297.75
+Actide 0.05mg Injection,Antigrowth Hormones,octreotide,191.25,179.2
+Neoctide 0.05mg Injection,Antigrowth Hormones,octreotide,283.9,138.33
+Otide 0.05mg Injection,Antigrowth Hormones,octreotide,182.32,219.84
+Octreo 50mcg Injection,Antigrowth Hormones,octreotide,221.0,469.8
+Octotide 0.05mg Injection,Antigrowth Hormones,octreotide,233.75,159.6
+V-Stat 100mcg Injection,Antigrowth Hormones,octreotide,395.25,405.63
+Odon 100 Injection,Antigrowth Hormones,octreotide,412.67,413.06
+Odon 50 Injection,Antigrowth Hormones,octreotide,194.22,410.33
+Octatide 50mcg Injection,Antigrowth Hormones,octreotide,253.3,385.04
+Octronis 100mcg Injection,Antigrowth Hormones,octreotide,362.1,387.61
+Sandostatin LAR 10mg Injection,Antigrowth Hormones,octreotide,46113.75,413.63
+Sandostatin 0.05mg Injection,Antigrowth Hormones,octreotide,323.0,295.77
+Ferotide 0.1mg Injection,Antigrowth Hormones,octreotide,397.8,237.0
+Okeron 0.05mg Injection,Antigrowth Hormones,octreotide,200.6,185.16
+Tamfil S Capsule PR,Anti Rheumatics Corticosteroid Combinations Systemic,deflazacort + tamsulosin,442.0,295.3
+Defcort TM Tablet,Anti Rheumatics Corticosteroid Combinations Systemic,deflazacort + tamsulosin,451.35,129.42
+Tamsukem Plus Capsule PR,Anti Rheumatics Corticosteroid Combinations Systemic,deflazacort + tamsulosin,565.25,307.8
+Tamflo DFZ Capsule PR,Anti Rheumatics Corticosteroid Combinations Systemic,deflazacort + tamsulosin,459.0,320.15
+Methimez 10 Tablet,Anti Thyroid Preparation,methimazole,161.07,122.43
+Methimez 5 Tablet,Anti Thyroid Preparation,methimazole,89.25,112.23
+Methimercazole 10 Tablet,Anti Thyroid Preparation,methimazole,230.01,137.19
+Methimercazole 5 Tablet,Anti Thyroid Preparation,methimazole,129.03,125.77
+Decapeptyl 0.1mg Injection,Gonadotrophin Releasing Hormones Not Used As Cytostatics,triptorelin,298.08,630.38
+Pamorelin LA 11.25mg Powder for Injection,Gonadotrophin Releasing Hormones Not Used As Cytostatics,triptorelin,15195.02,1150.16
+Decapeptyl Depot Injection,Gonadotrophin Releasing Hormones Not Used As Cytostatics,triptorelin,6170.87,1071.39
+Pamorelin LA 22.5mg Injection,Gonadotrophin Releasing Hormones Not Used As Cytostatics,triptorelin,31409.0,1262.03
+Pamorelin LA 3.75mg Injection,Gonadotrophin Releasing Hormones Not Used As Cytostatics,triptorelin,6380.1,1004.93
+Tryplog Injection,Gonadotrophin Releasing Hormones Not Used As Cytostatics,triptorelin,1062.5,756.43
+Regen-D 150 Gel,Growth Hormones,recombinant human epidermal growth factor,1292.0,647.34
+Regen-D 60 Gel,Growth Hormones,recombinant human epidermal growth factor,960.08,647.34
+Healace Gel,Growth Hormones,recombinant human epidermal growth factor,2014.5,496.52
+Eugraf Gel,Growth Hormones,recombinant human epidermal growth factor,1714.45,611.91
+Eugraf 60mcg/gm Gel,Growth Hormones,recombinant human epidermal growth factor,1650.02,611.91
+Gro Fact Gel,Growth Hormones,recombinant human epidermal growth factor,1173.0,790.54
+Medrol 4mg Tablet,Systemic Corticosteroids Plain,methylprednisolone,44.7,41.7
+Predmet 4 Tablet,Systemic Corticosteroids Plain,methylprednisolone,43.35,33.76
+Medrol 8mg Tablet,Systemic Corticosteroids Plain,methylprednisolone,65.39,45.42
+Predmet 8 Tablet,Systemic Corticosteroids Plain,methylprednisolone,48.36,36.8
+Medrol 16mg Tablet,Systemic Corticosteroids Plain,methylprednisolone,114.28,49.82
+Predmet 16 Tablet,Systemic Corticosteroids Plain,methylprednisolone,84.61,40.38
+Solu-Medrol 1gm Injection,Systemic Corticosteroids Plain,methylprednisolone,1437.94,115.4
+Solu-Medrol 40mg Injection,Systemic Corticosteroids Plain,methylprednisolone,40.52,72.86
+Nucort-M4 Tablet DT,Systemic Corticosteroids Plain,methylprednisolone,36.39,21.47
+Ivepred 16 Tablet,Systemic Corticosteroids Plain,methylprednisolone,84.61,40.38
+Zempred 8 Tablet,Systemic Corticosteroids Plain,methylprednisolone,48.36,36.8
+Solu-Medrol 500mg Injection,Systemic Corticosteroids Plain,methylprednisolone,898.29,104.48
+Depo-Medrol 40mg Injection,Systemic Corticosteroids Plain,methylprednisolone,69.6,84.11
+Ivepred 4 Tablet,Systemic Corticosteroids Plain,methylprednisolone,39.52,33.76
+Nucort-M8 Tablet DT,Systemic Corticosteroids Plain,methylprednisolone,47.34,23.43
+Solu-Medrol 125mg Injection,Systemic Corticosteroids Plain,methylprednisolone,374.43,85.66
+Zempred 4 Tablet,Systemic Corticosteroids Plain,methylprednisolone,39.52,33.76
+MP 16 Tablet,Systemic Corticosteroids Plain,methylprednisolone,84.66,38.79
+Depo-Medrol 80mg Injection,Systemic Corticosteroids Plain,methylprednisolone,79.25,80.38
+Zempred 16 Tablet,Systemic Corticosteroids Plain,methylprednisolone,84.61,40.38
+Macpred 4 Tablet,Systemic Corticosteroids Plain,methylprednisolone,41.01,25.08
+DEPOPRED 40 MG INJECTION,Systemic Corticosteroids Plain,methylprednisolone,60.6,59.14
+MP 4mg Tablet,Systemic Corticosteroids Plain,methylprednisolone,42.5,32.42
+Neo-Drol 40mg Injection,Systemic Corticosteroids Plain,methylprednisolone,50.58,46.12
+Ivepred 40mg Injection,Systemic Corticosteroids Plain,methylprednisolone,50.26,59.14
+Thyronorm 25mcg Tablet,Thyroid Preparation,thyroxine,148.51,205.26
+Thyronorm 50mcg Tablet,Thyroid Preparation,thyroxine,111.63,205.97
+Thyrox 50 Tablet,Thyroid Preparation,thyroxine,93.11,137.66
+Eltroxin 100mcg Tablet,Thyroid Preparation,thyroxine,135.53,166.32
+Thyrox 25 Tablet,Thyroid Preparation,thyroxine,123.76,137.19
+Eltroxin 50mcg Tablet,Thyroid Preparation,thyroxine,67.83,165.22
+Thyronorm 100mcg Tablet,Thyroid Preparation,thyroxine,135.52,207.35
+Thyronorm 75mcg Tablet,Thyroid Preparation,thyroxine,147.36,206.67
+Thyronorm 12.5mcg Tablet,Thyroid Preparation,thyroxine,153.08,204.9
+Eltroxin 25mcg Tablet,Thyroid Preparation,thyroxine,73.01,164.65
+Thyrox 100 Tablet,Thyroid Preparation,thyroxine,113.29,138.58
+Thyrox 75 Tablet,Thyroid Preparation,thyroxine,122.81,138.13
+Eltroxin 75mcg Tablet,Thyroid Preparation,thyroxine,73.69,165.78
+Thyroxoin Sodium 25mcg Tablet,Thyroid Preparation,thyroxine,66.94,137.19
+Thyrox 12.5 Tablet,Thyroid Preparation,thyroxine,127.59,136.95
+Thyronorm 62.5mcg Tablet,Thyroid Preparation,thyroxine,158.97,206.32
+Thyronorm 125mcg Tablet,Thyroid Preparation,thyroxine,174.16,208.01
+Thyronorm 37.5mcg Tablet,Thyroid Preparation,thyroxine,165.78,205.62
+Thyronorm 88mcg Tablet,Thyroid Preparation,thyroxine,174.16,207.02
+Thyronorm 150mcg Tablet,Thyroid Preparation,thyroxine,175.39,208.67
+Eltroxin 125mcg Tablet,Thyroid Preparation,thyroxine,87.14,166.86
+Euthyrox 50 Tablet,Thyroid Preparation,thyroxine,92.14,146.82
+Thyrox 125 Tablet,Thyroid Preparation,thyroxine,145.49,139.03
+Euthyrox 25 Tablet,Thyroid Preparation,thyroxine,123.76,146.31
+Thyrox 88 Tablet,Thyroid Preparation,thyroxine,145.49,138.37
+Euthyrox 100 Tablet,Thyroid Preparation,thyroxine,112.51,147.8
+Thyrox 150 Tablet,Thyroid Preparation,thyroxine,146.45,139.47
+Euthyrox 75 Tablet,Thyroid Preparation,thyroxine,122.81,147.31
+Thyrox 62.5mcg Tablet,Thyroid Preparation,thyroxine,145.77,137.9
+Thyronorm 112mcg Tablet,Thyroid Preparation,thyroxine,143.18,207.67
+Eltroxin 88mcg Tablet,Thyroid Preparation,thyroxine,76.1,166.06
+Thyroup 50 Tablet,Thyroid Preparation,thyroxine,109.54,187.34
+Thyrocare 100mcg Tablet,Thyroid Preparation,thyroxine,97.75,123.63
+Thyrochek 25mcg Tablet,Thyroid Preparation,thyroxine,5.1,118.09
+Lethyrox 50 Tablet,Thyroid Preparation,thyroxine,93.3,191.96
+Lethyrox 25 Tablet,Thyroid Preparation,thyroxine,100.49,191.3
+Thyrofit 25 Tablet,Thyroid Preparation,thyroxine,30.91,180.6
+Thyroup 25 Tablet,Thyroid Preparation,thyroxine,117.09,186.69
+Thyrox 200 Tablet,Thyroid Preparation,thyroxine,203.83,140.32
+Cerevate 90mg Tablet,All Other Cns Drugs,cerebroprotein hydrolysate,181.05,163.8
+Cognifast Tablet,All Other Cns Drugs,cerebroprotein hydrolysate,158.95,150.81
+Cognistar 60 Injection,All Other Cns Drugs,cerebroprotein hydrolysate,868.7,193.84
+Cerebrolysin Injection,All Other Cns Drugs,cerebroprotein hydrolysate,790.5,227.99
+Cogniza 90mg Tablet,All Other Cns Drugs,cerebroprotein hydrolysate,157.25,140.36
+Cerevion Tablet,All Other Cns Drugs,cerebroprotein hydrolysate,157.26,110.94
+Cerebrain 90mg Tablet,All Other Cns Drugs,cerebroprotein hydrolysate,151.3,129.57
+Cerevate 60mg Injection,All Other Cns Drugs,cerebroprotein hydrolysate,745.45,198.61
+Cerehenz 60mg Injection,All Other Cns Drugs,cerebroprotein hydrolysate,756.5,203.29
+Cognione 90mg Tablet,All Other Cns Drugs,cerebroprotein hydrolysate,160.65,135.93
+Cogniza 60mg Injection,All Other Cns Drugs,cerebroprotein hydrolysate,757.35,170.21
+Ceretop 90mg Tablet,All Other Cns Drugs,cerebroprotein hydrolysate,143.65,129.57
+Cognistar 30 Injection,All Other Cns Drugs,cerebroprotein hydrolysate,513.1,175.94
+Cerebrocip 60mg Injection,All Other Cns Drugs,cerebroprotein hydrolysate,1112.65,168.5
+Cognifast 60mg Injection,All Other Cns Drugs,cerebroprotein hydrolysate,654.5,182.87
+Donep 5 Tablet,Anti Alzheimer Products,donepezil,160.01,123.03
+Aricep 5 Tablet,Anti Alzheimer Products,donepezil,106.25,158.36
+Alzil 5 Tablet,Anti Alzheimer Products,donepezil,99.52,133.51
+Donep 10 Tablet,Anti Alzheimer Products,donepezil,228.4,134.21
+Aricep 10 Tablet,Anti Alzheimer Products,donepezil,152.15,172.72
+Donetaz SR 11.5 Tablet,Anti Alzheimer Products,donepezil,181.05,196.31
+Donecept 5 Tablet,Anti Alzheimer Products,donepezil,96.29,113.22
+Lyrica 75mg Capsule,Anti Epileptics,pregabalin,751.48,296.56
+Pregalin 75 Capsule,Anti Epileptics,pregabalin,196.06,222.27
+Oxetol 300 Tablet,Anti Epileptics,oxcarbazepine,87.55,68.59
+Divaa -OD 500 Tablet ER,Anti Epileptics,divalproex,117.3,310.36
+Dicorate ER 500 Tablet,Anti Epileptics,divalproex,129.2,297.3
+Maxgalin 75 Capsule,Anti Epileptics,pregabalin,137.7,241.28
+Dicorate ER 500 Tablet,Anti Epileptics,divalproex,129.2,297.3
+Suminat 50 Tablet,Anti Migraine Preparations,sumatriptan,48.91,106.73
+Suminat 25 Tablet,Anti Migraine Preparations,sumatriptan,31.01,96.88
+Sumitrex 50mg Tablet,Anti Migraine Preparations,sumatriptan,31.53,106.73
+Suminat 100 Tablet,Anti Migraine Preparations,sumatriptan,154.7,117.74
+Sumitrex 25mg Tablet,Anti Migraine Preparations,sumatriptan,16.64,96.88
+Suminat Fast 25mg Tablet,Anti Migraine Preparations,sumatriptan,25.13,96.88
+Imijet 500mg Injection,Anti Migraine Preparations,sumatriptan,1100.75,163.77
+Pramipex 0.25 Tablet,Anti Parkinson Drugs,pramipexole,67.15,54.77
+Pramipex 0.5 Tablet,Anti Parkinson Drugs,pramipexole,107.95,56.24
+Pramipex 0.125 Tablet,Anti Parkinson Drugs,pramipexole,41.65,53.94
+Pramirol 0.25 Tablet,Anti Parkinson Drugs,pramipexole,71.4,57.21
+Pramipex ER 0.375 Tablet,Anti Parkinson Drugs,pramipexole,76.5,76.97
+Pramipex 1 Tablet,Anti Parkinson Drugs,pramipexole,149.33,58.63
+Pramipex ER 0.75 Tablet,Anti Parkinson Drugs,pramipexole,109.65,79.69
+Pramirol SR 0.26 Tablet,Anti Parkinson Drugs,pramipexole,85.42,79.37
+Pramirol 0.5 Tablet,Anti Parkinson Drugs,pramipexole,119.85,58.74
+Nicotex 4mg Paan Sugar Free Chewing Gums,Anti Smoking Products,nicotine,81.6,73.31
+Nicotex 4mg Mint Plus Sugar Free Chewing Gums,Anti Smoking Products,nicotine,141.1,73.31
+Nicogum 4 Nicotine Gum Fresh Mint Sugar Free,Anti Smoking Products,nicotine,81.6,73.31
+Nicotex 4mg with Teeth Whitening Mint Plus,Anti Smoking Products,nicotine,74.8,91.18
+Nicotex 4mg Sugar Free Classic Fresh Mint Chewing Gums,Anti Smoking Products,nicotine,81.6,73.31
+Nicotex Sugar Free 4mg Chewing Gums,Anti Smoking Products,nicotine,74.8,73.31
+Nixit 4mg Frost mint Lozenges,Anti Smoking Products,nicotine,102.0,79.61
+Nicogum 2 Mini Mint Plus Sugar Free Lozenges,Anti Smoking Products,nicotine,76.5,68.1
+Nicorette 4mg Chewing Gums,Anti Smoking Products,nicotine,51.85,93.33
+Nicotex 4mg Fruity Mint Sugar Free Chewing Gums,Anti Smoking Products,nicotine,74.8,73.31
+Nicotex 4mg Cinnamon Sugar Free Chewing Gums,Anti Smoking Products,nicotine,81.6,73.31
+Niclonz 4 Mint Sugar Free Pastilles,Anti Smoking Products,nicotine,81.6,125.2
+Nicotex Plus 4mg Chewing Gums Mint Plus,Anti Smoking Products,nicotine,81.6,73.31
+2baconil 4mg Nicotine Gums for Quit Smoking / Tobacco (For More Than 20 Cigarette/Day Smoker) Mint,Anti Smoking Products,nicotine,297.5,79.61
+Nicotex Plus 4mg Mint Chewing Gums,Anti Smoking Products,nicotine,182.75,73.31
+Vertin 16 Tablet,Antivertigo Products,betahistine,207.78,73.93
+Vertin Tablet,Antivertigo Products,betahistine,112.8,67.44
+Vertistar -MD 16 Tablet,Antivertigo Products,betahistine,62.46,42.26
+Betavert 16 Tablet,Antivertigo Products,betahistine,120.7,65.92
+Vertin 24 Tablet,Antivertigo Products,betahistine,298.38,78.15
+Vertistar - MD 8 Tablet,Antivertigo Products,betahistine,34.71,38.51
+Zevert MD 16 Tablet,Antivertigo Products,betahistine,179.36,68.85
+Vertinat 8mg Tablet,Antivertigo Products,betahistine,37.4,49.55
+Verbet 16 Tablet,Antivertigo Products,betahistine,102.85,51.35
+Vertin OD 48mg Tablet SR,Antivertigo Products,betahistine,252.62,119.14
+Betavert 24 Tablet,Antivertigo Products,betahistine,149.17,69.7
+Zevert 16 Tablet DT,Antivertigo Products,betahistine,56.1,68.85
+Vertin OD 24mg Tablet SR,Antivertigo Products,betahistine,164.81,108.17
+Sizodon MD 0.5 Tablet,Atypical Antipsychotics,risperidone,22.95,85.84
+Arip MT 5 Tablet,Atypical Antipsychotics,aripiprazole,93.63,60.22
+Arpizol 5 Tablet,Atypical Antipsychotics,aripiprazole,60.35,65.43
+Risdone 1 Tablet,Atypical Antipsychotics,risperidone,19.97,93.43
+Risdone MT 0.5 Tablet MD,Atypical Antipsychotics,risperidone,22.1,89.65
+Arpizol 10 Tablet,Atypical Antipsychotics,aripiprazole,100.3,71.42
+Sizodon 1 Tablet,Atypical Antipsychotics,risperidone,25.81,89.48
+Risdone 2 Tablet,Atypical Antipsychotics,risperidone,35.56,99.05
+Placida Tablet,Conventional Antipsychotics,flupenthixol + melitracen,53.76,46.54
+Fluxit Tablet,Conventional Antipsychotics,flupenthixol + melitracen,38.25,75.84
+Dizone Tablet,Drugs Used In Alcohol Dependence,disulfiram,25.99,116.53
+Disulfiram 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,22.53,155.94
+Cronodol 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,10.73,136.2
+Crotonol 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,34.0,146.05
+Esperal Tablet,Drugs Used In Alcohol Dependence,disulfiram,29.2,137.56
+Recopress 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,42.5,109.88
+Alconol 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,37.32,122.83
+Dizone 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,59.5,128.68
+Chronol 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,25.5,136.2
+Deadict 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,144.87,112.7
+Genericart Disulfiram 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,36.55,130.58
+Alcoban 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,72.25,159.38
+Recopress 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,29.75,99.49
+Deadict 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,34.0,102.04
+Antadict 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,5.85,155.94
+Difuram 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,18.7,123.35
+Soberol 250 Tablet,Drugs Used In Alcohol Dependence,disulfiram,33.15,133.96
+Firam 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,12.41,114.53
+Alwid 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,17.42,123.35
+Desulf 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,21.25,123.35
+Tyfusin 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,52.96,136.2
+Dsf 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,16.15,143.57
+DFM 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,17.0,145.43
+Alconix 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,27.2,136.07
+Cronotol 500mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,42.5,148.28
+Disfit 500 Tablet,Drugs Used In Alcohol Dependence,disulfiram,44.2,136.2
+De Quit 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,17.0,113.8
+Quit 500 Tablet,Drugs Used In Alcohol Dependence,disulfiram,70.55,132.85
+Tyfusin 250mg Tablet,Drugs Used In Alcohol Dependence,disulfiram,49.98,123.35
+Naltima 50 Tablet,Drugs Used In Opioid Dependence,naltrexone,651.1,153.36
+Nodict 50mg Tablet,Drugs Used In Opioid Dependence,naltrexone,668.95,146.88
+Naltrex 50mg Tablet,Drugs Used In Opioid Dependence,naltrexone,297.5,119.77
+Addtrex Tablet,Drugs Used In Opioid Dependence,naltrexone,563.55,121.3
+Nalcon 50mg Tablet,Drugs Used In Opioid Dependence,naltrexone,667.25,131.73
+Naltrawave Tablet,Drugs Used In Opioid Dependence,naltrexone,578.0,143.57
+Naltreat Tablet,Drugs Used In Opioid Dependence,naltrexone,680.0,120.33
+Psorid 100 Capsule,Artificial Tears And Ocular Lubricants,ciclosporin,455.98,247.15
+Cyclomune 0.05% Eye Drop,Artificial Tears And Ocular Lubricants,ciclosporin,355.3,201.35
+Latoprost Eye Drop,Miotics And Antiglaucoma Preparations,latanoprost,436.05,287.29
+Latoprost RT BKC Free Eye Drop,Miotics And Antiglaucoma Preparations,latanoprost,504.9,287.29
+Xalatan Eye Drop,Miotics And Antiglaucoma Preparations,latanoprost,507.05,353.06
+Alphagan Z Ophthalmic Solution,Miotics And Antiglaucoma Preparations,brimonidine + stabilized oxychloro,342.24,326.96
+Bidin LS Eye Drop,Miotics And Antiglaucoma Preparations,brimonidine,172.55,206.72
+Lacoma PF Eye Drop BAK Free,Miotics And Antiglaucoma Preparations,latanoprost,317.9,256.71
+Alphagan P Ophthalmic Solution,Miotics And Antiglaucoma Preparations,brimonidine + stabilized oxychloro,342.24,326.96
+9 PM Eye Drop,Miotics And Antiglaucoma Preparations,latanoprost,463.16,254.51
+Recofast Tablet,Mydriatics And Cyclopegics,phenylephrine + triprolidine,36.59,42.79
+Recofast Syrup,Mydriatics And Cyclopegics,phenylephrine + triprolidine,59.06,51.7
+Ocurest Sterile Eye Drop,Ocular Anti Allergics Decongestants Antiseptics,naphazoline + phenylephrine,74.99,68.47
+I-Kul Plus Ophthalmic Solution,Ocular Anti Allergics Decongestants Antiseptics,naphazoline + phenylephrine,66.3,84.75
+I Boric Eye Drop,Ocular Anti Allergics Decongestants Antiseptics,naphazoline + phenylephrine,71.4,68.2
+Opticool Eye Drop,Ocular Anti Allergics Decongestants Antiseptics,naphazoline + phenylephrine,76.92,68.2
+I Clear Eye Drop,Ocular Anti Allergics Decongestants Antiseptics,naphazoline + phenylephrine,51.0,54.35
+Relax Eye Drop,Ocular Anti Allergics Decongestants Antiseptics,naphazoline + phenylephrine,38.25,67.05
+Nefcoz Eye Drop,Ocular Anti Allergics Decongestants Antiseptics,naphazoline + phenylephrine,18.06,49.39
+Macugen 0.3mg Infusion,Ocular Antineovascularisation Products,pegaptanib,39571.42,790.74
+Althrocin 500 Tablet,Ophthalmological Anti Infectives Medicines,erythromycin,78.2,110.95
+Mikacin 500mg Injection,Ophthalmological Anti Infectives Medicines,amikacin,78.2,92.56
+Althrocin 250 Tablet,Ophthalmological Anti Infectives Medicines,erythromycin,40.12,100.46
+Ocupol DX Eye Ointment,Ophthalmological Anti Infectives Medicines,chloramphenicol + dexamethasone + polymyxin b,84.57,15.89
+Amikacin Sulphate 500mg Injection,Ophthalmological Anti Infectives Medicines,amikacin,10.09,145.02
+Diflucor Eye Drops,Ophthalmological Corticosteroids,difluprednate,136.85,102.96
+Flupred 0.05% Eye Drop,Ophthalmological Corticosteroids,difluprednate,121.12,115.29
+Enpred Eye Drop,Ophthalmological Corticosteroids,difluprednate,114.92,96.8
+Retigraph 20% Injection,Opthalmological Diagnostic Agents,fluorescein,74.29,136.55
+Floure Stain Strip,Opthalmological Diagnostic Agents,fluorescein,217.57,73.66
+Fluore Stain 0.45mg Strip,Opthalmological Diagnostic Agents,fluorescein,340.0,44.02
+Megabrom Eye Drop,Opthalmological Nsaids,bromfenac,130.05,88.24
+Flur Ophthalmic Solution,Opthalmological Nsaids,flurbiprofen,161.33,81.92
+Moxicip KT Eye Drop,Opthalmological Nsaids,ketorolac + moxifloxacin,111.59,92.02
+Ciplox Eye/Ear Drops,Eye Ear Anti Infectives,ciprofloxacin,14.42,114.21
+Ceflox Eye/Ear Drops,Eye Ear Anti Infectives,ciprofloxacin,33.79,87.95
+Toba Eye Drop,Eye Ear Anti Infectives,tobramycin,89.25,99.56
+Tobacin Eye/Ear Drops,Eye Ear Anti Infectives,tobramycin,48.53,63.43
+Tobastar Eye/Ear Drops,Eye Ear Anti Infectives,tobramycin,44.2,64.0
+Zoxan Eye/Ear Drops,Eye Ear Anti Infectives,ciprofloxacin,7.07,86.26
+Ciplox D Eye/Ear Drops,Eye Ear Anti Infectives Corticosteroid Combinations,ciprofloxacin + dexamethasone,15.43,46.62
+Betnesol-N Eye/Ear Drops,Eye Ear Anti Infectives Corticosteroid Combinations,betamethasone + neomycin,14.07,38.34
+Ceflox-D Eye/Ear Drops,Eye Ear Anti Infectives Corticosteroid Combinations,betamethasone + ciprofloxacin,36.97,54.79
+Zoxan-D Eye/Ear Drops,Eye Ear Anti Infectives Corticosteroid Combinations,ciprofloxacin + dexamethasone,9.65,35.07
+Dexcin Eye/Ear Drops,Eye Ear Anti Infectives Corticosteroid Combinations,dexamethasone + neomycin,12.75,13.19
+Dexacort N Eye/Ear Drops,Eye Ear Anti Infectives Corticosteroid Combinations,dexamethasone + neomycin,14.92,16.7
+FML NEO Liquifilm,Eye Ear Anti Infectives Corticosteroid Combinations,fluorometholone + neomycin,112.94,100.99
+Alciflox D Eye Drop,Eye Ear Anti Infectives Corticosteroid Combinations,ciprofloxacin + dexamethasone,32.3,50.71
+Locula 20% Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,26.35,43.96
+Locula 10% Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,22.13,43.96
+Locula 30% Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,36.55,43.96
+Albucid 30% Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,23.36,73.99
+Rosal Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,45.19,44.66
+Ocu Sulf Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,8.44,59.16
+Andremide 20% Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,15.69,69.85
+Andremide Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,18.6,69.85
+Alight Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,10.35,36.6
+Paristin Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,14.79,40.54
+Scarmide 20% Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,15.3,31.68
+Alektra 20% Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,17.85,55.14
+Paristin Eye Drop,Ophthalmological Anti Infectives,sulphacetamide,16.57,40.54
+Pam 500mg Injection,Antidotes,pralidoxime,141.66,181.99
+V-Pam Injection,Antidotes,pralidoxime,165.75,236.2
+Aldopam 500mg Injection,Antidotes,pralidoxime,69.48,289.65
+Aquapam Injection,Antidotes,pralidoxime,233.75,190.39
+Pam Up 500mg Injection,Antidotes,pralidoxime,161.5,236.2
+Adipam 25mg Injection,Antidotes,pralidoxime,153.0,190.39
+Clopam 500mg Injection,Antidotes,pralidoxime,204.0,336.81
+ZED-PAM 500mg Injection,Antidotes,pralidoxime,212.5,236.2
+Clopam 1gm Injection,Antidotes,pralidoxime,287.06,340.47
+Toxipam 500mg Injection,Antidotes,pralidoxime,161.5,374.48
+Redpam 25mg Injection,Antidotes,pralidoxime,161.5,154.67
+Neopam 25mg Injection,Antidotes,pralidoxime,86.73,169.0
+Unipam 1gm Injection,Antidotes,pralidoxime,162.72,333.31
+Nispam 1gm Injection,Antidotes,pralidoxime,272.0,238.76
+Purepam Injection,Antidotes,pralidoxime,191.25,190.39
+Neopam 500mg Injection,Antidotes,pralidoxime,55.46,258.03
+Cbc Pam 500mg Injection,Antidotes,pralidoxime,165.75,336.81
+Lek Pamidol 300mg Injection,Low Osmolar Angio Urography,iopamidol,368.31,372.94
+Lek Pamidol 370mg Infusion,Low Osmolar Angio Urography,iopamidol,1076.37,543.43
+Lek Pamidol 300mg Infusion,Low Osmolar Angio Urography,iopamidol,903.74,527.47
+Otocin-C Ear Drop,Otological Anti Infectives Corticosteroid Combinations,acetic acid + benzocaine + chloramphenicol + prednisolone,46.66,17.02
+Otomed Ear Drop,Otological Anti Infectives Corticosteroid Combinations,beclometasone + clotrimazole + ofloxacin,38.25,71.34
+Otinex Ear Drop,Otological Anti Infectives Corticosteroid Combinations,acetic acid + benzocaine + chloramphenicol + prednisolone,44.2,22.05
+Otichek Ear Drop,Otological Anti Infectives Corticosteroid Combinations,beclometasone + clotrimazole + ofloxacin,47.68,73.92
+Perfocyn Ear Drop,Otological Anti Infectives Corticosteroid Combinations,chloramphenicol + prednisolone,26.09,19.98
+Otogesic Ear Drop,Anaesthetics Local,dibucaine,150.04,109.86
+Lidocam Chewable Tablet,Anaesthetics Local,benzoxonium + lidocaine,84.15,40.04
+Goutnil 0.5mg Tablet,Anti Gout Preparations,colchicine,28.94,32.89
+Zycolchin Tablet,Anti Gout Preparations,colchicine,29.46,45.53
+Colochicine 0.5mg Tablet,Anti Gout Preparations,colchicine,8.99,45.53
+Enzomac Plus Tablet,Anti Inflammatory Enzymes,bromelain + diclofenac + rutoside + trypsin,198.22,146.78
+Chymoral-BR Tablet,Anti Inflammatory Enzymes,bromelain + rutoside + trypsin chymotrypsin,191.59,422.37
+Rutoheal-D Tablet,Anti Inflammatory Enzymes,bromelain + diclofenac + rutoside + trypsin,195.5,126.35
+Lyser Forte Tablet,Anti Inflammatory Enzymes,serratiopeptidase,104.55,90.39
+Zymoflam D Tablet,Anti Inflammatory Enzymes,bromelain + diclofenac + rutoside + trypsin,196.56,125.24
+Meftal-Spas Tablet,Anti Rheumatics Non Steroidal Systemic,dicyclomine + mefenamic acid,35.7,34.08
+Flexon MR Tablet,Anti Rheumatics Non Steroidal Systemic,chlorzoxazone + ibuprofen + paracetamol,17.04,26.58
+Dynapar Tablet,Anti Rheumatics Non Steroidal Systemic,diclofenac + paracetamol,54.83,36.16
+Diclomol Tablet,Anti Rheumatics Non Steroidal Systemic,diclofenac + paracetamol,65.87,42.05
+Flexura D Tablet,Anti Rheumatics Non Steroidal Systemic,diclofenac + metaxalone,147.9,61.69
+Diclofenac Sodium & Paracetamol 50mg/500mg Tablet,Anti Rheumatics Non Steroidal Systemic,diclofenac + paracetamol,49.54,30.24
+Fenak Plus Tablet,Anti Rheumatics Non Steroidal Systemic,diclofenac + paracetamol,21.33,40.14
+Diclowin Plus Tablet,Anti Rheumatics Non Steroidal Systemic,diclofenac + paracetamol,17.0,32.86
+Osteofos 70 Tablet,Medicines For Osteoporosis,alendronic acid,199.67,501.42
+Osteofos 35 Tablet,Medicines For Osteoporosis,alendronic acid,109.17,455.12
+Fosavance 70 mg/5600 IU Tablet,Medicines For Osteoporosis,alendronic acid + vitamin d3,488.75,1069.08
+Alensol-D Tablet,Medicines For Osteoporosis,alendronic acid + vitamin d3,206.55,675.14
+Newbona Jelly,Medicines For Osteoporosis,alendronic acid,72.25,843.85
+Stoplos A Plus Tablet Lemon,Medicines For Osteoporosis,alendronic acid,116.79,573.83
+Bifosa 70 Tablet,Medicines For Osteoporosis,alendronic acid,151.16,510.94
+Myotop 150 Tablet,Muscle Relaxants Centrally Acting,tolperisone,100.34,182.49
+Tolperitas 150 Tablet,Muscle Relaxants Centrally Acting,tolperisone,98.6,190.76
+Myotop 450 SR Tablet,Muscle Relaxants Centrally Acting,tolperisone,180.67,294.72
+Tolifast 150 Tablet,Muscle Relaxants Centrally Acting,tolperisone,117.47,186.17
+Tolkem Tablet,Muscle Relaxants Centrally Acting,tolperisone,117.3,175.82
+Tolpidol D Tablet,Muscle Relaxants Centrally Acting,tolperisone,122.39,124.62
+Tolperitas-SR 450 Tablet,Muscle Relaxants Centrally Acting,tolperisone,306.85,308.05
+Synaptol SR 150 Tablet,Muscle Relaxants Centrally Acting,tolperisone,109.22,252.38
+Neovec 10mg Injection,Muscle Relaxants Peripherally Acting,vecuronium,247.35,103.22
+Neovec 4mg Injection,Muscle Relaxants Peripherally Acting,vecuronium,114.75,92.15
+Vecuron 10mg Injection,Muscle Relaxants Peripherally Acting,vecuronium,137.7,132.02
+Samvec 4mg Injection,Muscle Relaxants Peripherally Acting,vecuronium,72.47,119.48
+Zyvec 10 Injection,Muscle Relaxants Peripherally Acting,vecuronium,153.11,146.5
+Troyvec 10mg Injection,Muscle Relaxants Peripherally Acting,vecuronium,252.45,119.13
+Neovec 20mg Injection,Muscle Relaxants Peripherally Acting,vecuronium,365.5,113.27
+Kabivec 10mg Injection,Muscle Relaxants Peripherally Acting,vecuronium,222.61,195.45
+Mega FreeFlex Joint Health Tablet,Products For Treatment Of Osteoarthritis,chondroitin + glucosamine,391.0,392.71
+Softvisc Lubricant Eye Drop,Products For Treatment Of Osteoarthritis,d-panthenol + hyaluronic acid,195.5,1312.39
+Lubrijoint Activ Tablet,Products For Treatment Of Osteoarthritis,chondroitin + glucosamine,560.49,260.57
+Xeljanz 5mg Tablet,Products For Treatment Of Rheumatoid Arthritis,tofacitinib,61344.0,1206.65
+Dolestin 500 Tablet,Products For Treatment Of Rheumatoid Arthritis,univestin,373.0,577.57
+Dolestin 250 Tablet,Products For Treatment Of Rheumatoid Arthritis,univestin,192.0,523.36
+Intacept 50mg Injection,Specific Anti Rheumatic Agents Systemic,etanercept,8831.5,175.88
+Etacept 25mg Injection,Specific Anti Rheumatic Agents Systemic,etanercept,5843.75,135.46
+Intacept 25 Solution for Injection,Specific Anti Rheumatic Agents Systemic,etanercept,4856.9,159.71
+Enbrol 25mg Injection,Specific Anti Rheumatic Agents Systemic,etanercept,24429.0,185.87
+Naprosyn 500 Tablet,Topical Anti Rheumatic Non Steroidal,naproxen,48.49,54.92
+Naprosyn Tablet,Topical Anti Rheumatic Non Steroidal,naproxen,27.79,49.68
+Maxtra Gargle,Topical Anti Rheumatic Non Steroidal,benzydamine,110.0,91.99
+Grilinctus-L Oral Suspension,Antitussive Bronchodilator Expectorant,levocloperastine,91.26,109.24
+Lupituss Oral Suspension,Antitussive Bronchodilator Expectorant,levocloperastine,101.06,126.09
+Zerotuss Oral Suspension,Antitussive Bronchodilator Expectorant,levocloperastine,57.63,78.93
+Phensedyl LR Oral Suspension,Antitussive Bronchodilator Expectorant,levocloperastine,98.84,138.66
+Alex-L Mango Cough Syrup,Antitussive Bronchodilator Expectorant,levocloperastine,91.8,133.2
+Alex-L Mango Sugar Free Cough Syrup,Antitussive Bronchodilator Expectorant,levocloperastine,89.25,133.2
+Lupituss SF Suspension,Antitussive Bronchodilator Expectorant,levocloperastine,107.86,126.09
+Dolotuss SF Oral Suspension Sugar Free,Antitussive Bronchodilator Expectorant,levocloperastine,80.75,105.65
+Sudin D Syrup,Antitussives Without Codeine,dextromethorphan + diphenhydramine,89.25,38.42
+Aldryl Syrup,Antitussives Without Codeine,citric acid + diphenhydramine,10.51,87.79
+Lupihist Plus Syrup,Antitussives Without Codeine,citric acid + diphenhydramine,23.37,92.98
+Mucobar Forte Tablet,Antitussives Without Codeine,chlorpheniramine + dextromethorphan + pseudoephedrine,90.12,35.62
+Montair 10 Tablet,Bronchodilators,montelukast,246.06,100.38
+Budecort 0.5mg Respules 2ml,Bronchodilators,budesonide,101.02,59.29
+Unicontin-E 400 Tablet CR,Bronchodilators,theophylline,153.0,65.48
+Budecort 200 Inhaler,Bronchodilators,budesonide,298.74,152.31
+Telekast 10 Tablet,Bronchodilators,montelukast,159.67,115.53
+Levolin 50mcg Inhaler,Bronchodilators,levosalbutamol,164.04,101.45
+Montek 10 Tablet,Bronchodilators,montelukast,153.85,113.38
+Levolin 1mg Syrup,Bronchodilators,levosalbutamol,17.02,59.51
+Surfact 108mg Injection,Lung Surfactants,colfosceril palmitate,4921.5,213.94
+Montek AB Tablet SR,Non Steroidal Respiratory Anti Inflammatories,acebrophylline + montelukast,175.95,243.78
+Telekast A Tablet PR,Non Steroidal Respiratory Anti Inflammatories,acebrophylline + montelukast,171.06,248.38
+Oxybro Plus Tablet SR,Non Steroidal Respiratory Anti Inflammatories,acebrophylline + montelukast,116.45,147.07
+Glemont-A Tablet SR,Non Steroidal Respiratory Anti Inflammatories,acebrophylline + montelukast,178.5,274.39
+Montemac A Tablet,Non Steroidal Respiratory Anti Inflammatories,acebrophylline + montelukast,149.6,132.13
+Muciday Tablet SR,Non Steroidal Respiratory Anti Inflammatories,acebrophylline + montelukast,110.5,175.24
+Lasma AB 200mg/10mg Tablet,Non Steroidal Respiratory Anti Inflammatories,acebrophylline + montelukast,114.75,141.97
+Spiromont-A Tablet,Non Steroidal Respiratory Anti Inflammatories,acebrophylline + montelukast,142.8,158.17
+Acibro Plus Tablet SR,Non Steroidal Respiratory Anti Inflammatories,acebrophylline + montelukast,131.75,201.43
+Venphylin-M Tablet SR,Non Steroidal Respiratory Anti Inflammatories,acebrophylline + montelukast,123.25,162.59
+Ablife M 200mg/10mg Tablet,Non Steroidal Respiratory Anti Inflammatories,acebrophylline + montelukast,127.5,135.37
+Ascoril D Plus Syrup Sugar Free,Other Cough Cold Preparations,chlorpheniramine + dextromethorphan + phenylephrine,96.05,49.83
+Grilinctus-BM Syrup,Other Cough Cold Preparations,bromhexine + terbutaline,74.77,66.78
+TusQ-DX Liquid,Other Cough Cold Preparations,chlorpheniramine + dextromethorphan + phenylephrine,68.0,44.92
+Alex Syrup,Other Cough Cold Preparations,chlorpheniramine + dextromethorphan + phenylephrine,91.8,68.58
+Asthakind-DX Syrup Sugar Free,Other Cough Cold Preparations,chlorpheniramine + dextromethorphan + phenylephrine,47.9,38.98
+Chericof Syrup,Other Cough Cold Preparations,chlorpheniramine + dextromethorphan + phenylephrine,78.2,60.85
+D Cold Total Tablet,Other Cough Cold Preparations,caffeine + paracetamol + phenylephrine,19.54,46.68
+Sodium Chloride Injection,Respiratory Stimulants,sodium chloride,61.62,76.57
+NS 500ml Infusion,Respiratory Stimulants,sodium chloride,61.02,137.49
+Nasoclear Gel,Respiratory Stimulants,sodium chloride,92.9,156.49
+Nasowash Starter Kit,Respiratory Stimulants,sodium chloride,400.51,125.86
+NS 3% Infusion,Respiratory Stimulants,sodium chloride,31.87,110.05
+Otrivin Baby Saline Nasal Spray,Respiratory Stimulants,sodium chloride,51.81,119.6
+NS Infusion,Respiratory Stimulants,sodium chloride,26.1,128.69
+Noblok Nasal Spray,Respiratory Stimulants,sodium chloride,40.0,131.29
+Normal Saline Infusion,Respiratory Stimulants,sodium chloride,15.16,192.76
+N S 0.9% Infusion,Respiratory Stimulants,sodium chloride,22.18,147.0
+Infutec NS Infusion,Respiratory Stimulants,sodium chloride,20.4,125.12
+Normal Saline 0.9% Infusion,Respiratory Stimulants,sodium chloride,14.73,158.45
+NS 0.9% Infusion,Respiratory Stimulants,sodium chloride,135.25,158.45
+Normal Saline 0.9% Infusion,Respiratory Stimulants,sodium chloride,26.59,147.0
+Cliarway Nasal Drops,Respiratory Stimulants,sodium chloride,45.0,165.05
+NS 0.9% Injection,Respiratory Stimulants,sodium chloride,35.7,109.72
+Normal Saline Solution,Respiratory Stimulants,sodium chloride,24.23,101.56
+N S 0.9% Infusion,Respiratory Stimulants,sodium chloride,7.96,192.76
+Avil 25 Tablet,Systemic Antihistamines,pheniramine,7.71,83.05
+Cetrizine Tablet,Systemic Antihistamines,cetirizine,15.71,56.49
+Okacet Tablet,Systemic Antihistamines,cetirizine,15.65,46.9
+Avil Injection,Systemic Antihistamines,pheniramine,28.39,105.39
+Dazit Tablet,Systemic Antihistamines,desloratadine,79.05,77.31
+Cetzine Tablet,Systemic Antihistamines,cetirizine,15.61,66.4
+CZ 3 Tablet,Systemic Antihistamines,cetirizine,15.56,54.06
+Avil 25 Tablet,Systemic Antihistamines,pheniramine,7.71,83.05
+Avil Injection,Systemic Antihistamines,pheniramine,28.39,105.39
+Arzep Nasal Spray,Topical Nasal Preparations Non Steroidal,azelastine,390.5,223.03
+Flomist Nasal Spray,Topical Nasal Preparations Steroidal,fluticasone,298.67,176.02
+Flutivate Cream,Topical Nasal Preparations Steroidal,fluticasone,137.15,96.3
+Fluticone-FT Nasal Spray,Topical Nasal Preparations Steroidal,fluticasone,340.0,278.69
+Avamys Nasal Spray,Topical Nasal Preparations Steroidal,fluticasone,343.82,175.56
+Furamist Nasal Spray,Topical Nasal Preparations Steroidal,fluticasone,344.1,243.46
+Flutiflo Nasal Spray,Topical Nasal Preparations Steroidal,fluticasone,250.2,280.87
+Allegra Nasal Spray,Topical Nasal Preparations Steroidal,fluticasone,254.15,336.72
+Flutiflo FT Nasal Spray,Topical Nasal Preparations Steroidal,fluticasone,325.8,280.0
+Flutivate E Cream,Topical Nasal Preparations Steroidal,fluticasone,88.82,96.3
+Nazomac-F Nasal Spray,Topical Nasal Preparations Steroidal,fluticasone,224.4,148.81
+Floresp Nasal Spray,Topical Nasal Preparations Steroidal,fluticasone,332.82,274.47
+Fluticone Nasal Spray,Topical Nasal Preparations Steroidal,fluticasone,308.55,201.53
+Testoviron Depot 250 Injection,All Other Therapeutic Products,testosterone,291.3,716.64
+Aquaviron Injection 1ml,All Other Therapeutic Products,testosterone,754.94,415.01
+Cernos Gel,All Other Therapeutic Products,testosterone,74.37,516.26
+Cernos Soft Gelatin Capsule,All Other Therapeutic Products,testosterone,129.2,412.7
+Androfil 40mg Capsule,All Other Therapeutic Products,testosterone,142.27,365.67
+Testosterone Undecanoate 40mg Capsule,All Other Therapeutic Products,testosterone,382.86,418.51
+Cernos Depot Injection,All Other Therapeutic Products,testosterone,726.75,860.73
+Testoki Tablet,All Other Therapeutic Products,testosterone,185.13,306.4
+Testoviron Depot 100 Injection,All Other Therapeutic Products,testosterone,161.24,629.41
+Sustanon 100 Injection,All Other Therapeutic Products,testosterone,154.44,456.09
+Androgel,All Other Therapeutic Products,testosterone,76.5,406.29
+Nuvir 40mg Capsule,All Other Therapeutic Products,testosterone,286.45,439.1
+Androtas Gel,All Other Therapeutic Products,testosterone,76.5,538.9
+Androfil Gel,All Other Therapeutic Products,testosterone,40.93,457.46
+Testoki 40mg Capsule,All Other Therapeutic Products,testosterone,260.37,410.27
+Arnold 250mg Injection,All Other Therapeutic Products,testosterone,51.0,381.98
+Sustain 250mg Injection,All Other Therapeutic Products,testosterone,70.43,447.25
+Menolon Injection,All Other Therapeutic Products,testosterone,172.89,239.15
+T-Him Depot Injection,All Other Therapeutic Products,testosterone,722.5,626.24
+Andriol 40mg Capsule,All Other Therapeutic Products,testosterone,101.43,439.1
+Retesto Injection,All Other Therapeutic Products,testosterone,140.25,341.93
+Testoretard 250mg Injection,All Other Therapeutic Products,testosterone,175.95,332.43
+Testoheal Soft Gelatin Capsule,All Other Therapeutic Products,testosterone,165.75,371.25
+Menolon Soft Gelatin Capsule,All Other Therapeutic Products,testosterone,123.17,249.59
+Androsure Gel,All Other Therapeutic Products,testosterone,395.1,523.53
+Testoheal Gel,All Other Therapeutic Products,testosterone,74.8,464.44
+Sustaviron 250 Injection,All Other Therapeutic Products,testosterone,148.75,332.56
+Testoretard 100mg Injection,All Other Therapeutic Products,testosterone,108.44,291.9
+Testofil Depot 1000mg Injection,All Other Therapeutic Products,testosterone,520.2,872.83
+Hitman-Nx 250mg Injection,All Other Therapeutic Products,testosterone,796.45,621.78
+Asset 250mg Injection,All Other Therapeutic Products,testosterone,199.75,423.35
+Androsure 1000mg Injection,All Other Therapeutic Products,testosterone,520.62,632.59
+Manforce 100mg Tablet,Erectile Dysfunction Products,sildenafil,197.2,139.26
+Viagra 100mg Tablet,Erectile Dysfunction Products,sildenafil,896.75,265.49
+Vigore 100 Red Tablet,Erectile Dysfunction Products,sildenafil,98.6,219.03
+Manforce 50mg Tablet,Erectile Dysfunction Products,sildenafil,229.5,126.26
+Viagra 50mg Tablet,Erectile Dysfunction Products,sildenafil,446.25,240.79
+Vigore 50 Red Tablet,Erectile Dysfunction Products,sildenafil,66.04,198.64
+Penegra 100 Tablet,Erectile Dysfunction Products,sildenafil,227.03,219.03
+Vigora 50mg Tablet MD,Erectile Dysfunction Products,sildenafil,66.04,198.64
+Vega 100mg Tablet,Erectile Dysfunction Products,sildenafil,12.75,139.26
+Alivher Tablet,Erectile Dysfunction Products,sildenafil,166.6,184.07
+Vigora 100mg Oral Jelly,Erectile Dysfunction Products,sildenafil,21.25,315.94
+Penegra 50 Tablet,Erectile Dysfunction Products,sildenafil,122.74,198.64
+Caverta 50 Tablet,Erectile Dysfunction Products,sildenafil,131.54,195.87
+Sildenafil Citrate 50mg Tablet,Erectile Dysfunction Products,sildenafil,68.01,188.49
+PAH 20 Tablet,Erectile Dysfunction Products,sildenafil,167.38,164.67
+Caverta 25 Tablet,Erectile Dysfunction Products,sildenafil,119.46,177.87
+Power Vegra 100mg Tablet,Erectile Dysfunction Products,sildenafil,46.05,160.95
+Assurans Tablet,Erectile Dysfunction Products,sildenafil,170.0,152.79
+Zenegra 100 Tablet,Erectile Dysfunction Products,sildenafil,137.7,207.84
+Metrogyl DG Forte Gel,Other Stomatologicals,chlorhexidine + metronidazole,56.26,51.13
+Metrohex Gel,Other Stomatologicals,chlorhexidine + metronidazole,40.15,88.61
+Urikind-K Solution,All Other Urological Products,citric acid + potassium citrate,65.87,119.84
+K-Cit Oral Solution,All Other Urological Products,citric acid + potassium citrate,145.2,232.16
+Urotone Tablet,All Other Urological Products,bethanechol,119.82,140.1
+Betheran 25mg Tablet,All Other Urological Products,bethanechol,118.15,138.25
+Macpee Tablet,All Other Urological Products,bethanechol,162.35,144.34
+Urivoid Tablet,All Other Urological Products,bethanechol,145.39,122.41
+Proliser Syrup Sugar Free,All Other Urological Products,citric acid + potassium citrate,120.0,140.71
+Urimax 0.4 Capsule MR,Benign Prostatic Hypertrophy Bph Products,tamsulosin,226.95,223.27
+Veltam 0.4 Tablet MR,Benign Prostatic Hypertrophy Bph Products,tamsulosin,122.4,196.4
+Contiflo Icon 0.4mg Tablet PR,Benign Prostatic Hypertrophy Bph Products,tamsulosin,110.5,188.13
+Urimax F Capsule MR,Benign Prostatic Hypertrophy Bph Products,finasteride + tamsulosin,346.09,353.74
+Veltam-F Tablet MR,Benign Prostatic Hypertrophy Bph Products,finasteride + tamsulosin,287.3,311.24
+Flodart Tablet PR,Benign Prostatic Hypertrophy Bph Products,tamsulosin,63.75,120.19
+Dynapres 0.4 Capsule PR,Benign Prostatic Hypertrophy Bph Products,tamsulosin,297.33,314.57
+Flokind-F Tablet SR,Benign Prostatic Hypertrophy Bph Products,finasteride + tamsulosin,148.2,192.37
+Mirago 50 Tablet ER,Urinary Incontinence Products,mirabegron,272.0,338.45
+Mirago 25 Tablet ER,Urinary Incontinence Products,mirabegron,185.3,307.41
+Mirbeg 50 Tablet ER,Urinary Incontinence Products,mirabegron,267.75,251.56
+Bladmir 50mg Tablet,Urinary Incontinence Products,mirabegron,272.0,230.72
+Mirbeg 25 Tablet ER,Urinary Incontinence Products,mirabegron,179.43,228.46
+Bladmir 25 Tablet ER,Urinary Incontinence Products,mirabegron,178.5,289.35
+VesiBeta 50 Tablet ER,Urinary Incontinence Products,mirabegron,354.83,299.86
+Mirabet 25 Tablet ER,Urinary Incontinence Products,mirabegron,186.06,230.33
+Lupin Mira 25 Tablet ER,Urinary Incontinence Products,mirabegron,246.5,313.2
+Megatas 50 Tablet ER,Urinary Incontinence Products,mirabegron,277.1,353.31
+Mirabig 50mg Tablet ER,Urinary Incontinence Products,mirabegron,278.04,323.1
+Typbar TCV Vaccine,All Other Vaccines,purified vi polysaccharide typhoid vaccine,1653.25,512.59
+Biovac Typhoid 25mcg Injection,All Other Vaccines,purified vi polysaccharide typhoid vaccine,133.41,365.95
+Typbar Vaccine,All Other Vaccines,purified vi polysaccharide typhoid vaccine,140.25,512.59
+Typhivax 0.25mcg Injection,All Other Vaccines,purified vi polysaccharide typhoid vaccine,246.5,426.71
+Stamaril Vaccine,All Other Vaccines,yellow fever virus live attenuated,1895.5,586.76
+Tetglob 1000IU Injection,Antitoxic Sera,tetanus immunoglobulin,2795.65,801.21
+Combefive Injection,Antitoxic Sera,diphtheria immune globulin + haemophilus influenzae type b capsular polysaccharide + hepatitis b vaccine rdna + human antitetanus immunoglobulin + pertussis toxoid,539.75,1415.98
+Dysport 500IU Injection,Antitoxic Sera,clostridium botulinum type a toxin-haemagglutinin complex,24624.5,607.19
+Menactra Vaccine,Pure Vaccines,meningococcal vaccine group a c y & w-135,4207.5,882.58
+Revac-B Plus Adult Vaccine,Pure Vaccines,hepatitis b vaccine rdna,63.42,919.8
+R-VAC Vaccine,Pure Vaccines,rubella vaccine live,88.19,313.2
+GeneVac-B Adult Vaccine,Pure Vaccines,hepatitis b vaccine rdna,73.06,621.3
+Bevac Vaccine,Pure Vaccines,hepatitis b vaccine rdna,318.75,805.38
+Ebexid 25mg/15mg/1mg Tablet,B Complex,nicotinamide + thyroxine + vitamin b6 pyridoxine,50.4,23.8
+Elfolin Plus Tablet,B Complex,l-methyl folate + methylcobalamin + pyridoxal-5-phasphate,179.0,74.54
+Ebexid 20mg/15mg/2mg Tablet,B Complex,nicotinamide + thyroxine + vitamin b6 pyridoxine,45.82,23.14
+Macraberin Forte Injection,B Complex,d-panthenol + methylcobalamin + nicotinamide + thiamine vitamin b1 + vitamin b6 pyridoxine,5.78,19.06
+Gracyfol Tablet,B Complex,l-methyl folate + methylcobalamin + pyridoxal-5-phasphate,135.0,42.37
+Pregnistar Tablet,B Complex,nicotinamide + thyroxine + vitamin b6 pyridoxine,36.0,27.9
+Bilovas Plus 60mg/10mg Tablet,Kanpo And Chinese Medicines,ginkgo biloba + vinpocetine,110.45,137.36
+Benalgis Tablet,Methylcobalamin Combinations,benfotiamine,95.8,118.4
+Ageless Tablet,Methylcobalamin Combinations,benfotiamine + levo-carnitine + resveratrol + vitamin b6 pyridoxine,122.4,106.58
+Aisa Tablet,Methylcobalamin Combinations,benfotiamine + levo-carnitine + resveratrol + vitamin b6 pyridoxine,122.4,106.58
+Norwayz Tablet,Modern Anti Oxidants,idebenone,209.95,139.85
+IDEBEST 45MG TABLET,Modern Anti Oxidants,idebenone,178.5,119.81
+Ideben Tablet,Modern Anti Oxidants,idebenone,164.18,118.45
+ID-45 Tablet,Modern Anti Oxidants,idebenone,69.11,110.6
+Benovat 45mg Tablet,Modern Anti Oxidants,idebenone,161.46,122.31
+Idegen 45mg Tablet,Modern Anti Oxidants,idebenone,245.65,110.6
+Setaxone 45mg Tablet,Modern Anti Oxidants,idebenone,119.85,162.79
+Plegiocard Injection,Other Mineral Supplements,carbonate + potassium chloride + procaine,140.93,74.89
+Cardiplegin Injection,Other Mineral Supplements,carbonate + potassium chloride + procaine,129.2,66.63
+Ubicar Tablet,Other Vitamins,coenzyme q10 + levo-carnitine,310.25,171.4
+Q-Car Tablet,Other Vitamins,coenzyme q10 + levo-carnitine,255.0,153.56
+Q-Zen-C Tablet,Other Vitamins,coenzyme q10 + levo-carnitine,339.15,153.56
+Nutrihale Tablet,Other Vitamins,coenzyme q10 + levo-carnitine,351.05,171.4
+Nutrihale Syrup,Other Vitamins,coenzyme q10 + levo-carnitine,199.75,208.08
