@@ -17,9 +17,9 @@ CV estimate for the selected model (macro_f1): 0.498 ± 0.016
 
 | model | split | n_test | micro_f1 | macro_f1 | samples_f1 | micro_precision | micro_recall |
 |---|---|---|---|---|---|---|---|
-| selected: ovr_linear_svm | grouped | 1496 | 0.593 | 0.325 | 0.501 | 0.640 | 0.553 |
-| selected: ovr_linear_svm | random | 1487 | 0.957 | 0.951 | 0.944 | 0.953 | 0.961 |
-| baseline: top_k_frequent | grouped | 1496 | 0.340 | 0.011 | 0.311 | 0.369 | 0.315 |
+| selected: ovr_linear_svm | grouped | 1496 | 0.593 | 0.407 | 0.501 | 0.640 | 0.553 |
+| selected: ovr_linear_svm | random | 1487 | 0.957 | 0.954 | 0.944 | 0.953 | 0.961 |
+| baseline: top_k_frequent | grouped | 1496 | 0.340 | 0.013 | 0.311 | 0.369 | 0.315 |
 | baseline: top_k_frequent | random | 1487 | 0.308 | 0.010 | 0.280 | 0.323 | 0.294 |
 
 CV estimate for the selected model (micro_f1): 0.547 ± 0.035

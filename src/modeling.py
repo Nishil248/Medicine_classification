@@ -180,8 +180,13 @@ def metrics(task: int, y_true, y_pred) -> dict:
                 "accuracy": accuracy_score(y_true, y_pred)}
     if task == 2:
         kw = dict(zero_division=0)
+        # Macro-F1 over labels that occur in this evaluation set. Labels with no true and no
+        # predicted instance have undefined F1; zero_division=0 would score them 0 and
+        # deflate the average by the share of labels absent from the set.
+        y_true, y_pred = np.asarray(y_true), np.asarray(y_pred)
+        present = np.flatnonzero(y_true.sum(0) > 0)
         return {"micro_f1": f1_score(y_true, y_pred, average="micro", **kw),
-                "macro_f1": f1_score(y_true, y_pred, average="macro", **kw),
+                "macro_f1": f1_score(y_true, y_pred, average="macro", labels=present, **kw),
                 "samples_f1": f1_score(y_true, y_pred, average="samples", **kw),
                 "micro_precision": precision_score(y_true, y_pred, average="micro", **kw),
                 "micro_recall": recall_score(y_true, y_pred, average="micro", **kw)}
