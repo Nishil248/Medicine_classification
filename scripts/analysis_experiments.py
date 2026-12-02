@@ -12,6 +12,8 @@ None of these change the selected models. Experiments B-D train on dev rows only
      instead of `desc_no_se`.
   D. Task 2 logistic regression with the threshold grid extended below 0.2, where the
      original grid's optimum sat at its edge.
+  E. Task 1 top-k accuracy (k = 1, 3, 5) of the frozen selected model on CV and on the
+     grouped test split (a new metric for the same model; nothing is retuned).
 
 Writes reports/analysis_experiments.json and reports/analysis_experiments.md.
 
@@ -200,6 +202,34 @@ def exp_d():
 
 
 # ---------------------------------------------------------------------------
+# E. Task 1 top-k accuracy of the frozen selected model (CV and grouped test)
+# ---------------------------------------------------------------------------
+def topk(model, F, y, ks=(1, 3, 5)):
+    order = np.argsort(-model.decision_function(F), axis=1)
+    ranked = model.classes_[order]
+    return {f"top{k}": float(np.mean([y[i] in ranked[i, :k] for i in range(len(y))])) for k in ks}
+
+
+def exp_e():
+    X, Xd, yd = dev_data(1)
+    folds = []
+    for tr, va in fold_indices(X):
+        pre = build_preprocessor(1, feature_set="extended")
+        m = selected_model(1)().fit(pre.fit_transform(Xd.iloc[tr]), yd[tr])
+        folds.append(topk(m, pre.transform(Xd.iloc[va]), yd[va]))
+    cv_res = {k: {"mean": float(np.mean([f[k] for f in folds])), "std": float(np.std([f[k] for f in folds]))}
+              for k in folds[0]}
+    # Frozen model refitted on all dev rows, as in final_eval.py; a new metric, no retuning.
+    test = (X["split"] == "test").to_numpy()
+    pre = build_preprocessor(1, feature_set="extended")
+    m = selected_model(1)().fit(pre.fit_transform(Xd), yd)
+    test_res = topk(m, pre.transform(X[test]), np.asarray(X.loc[test, "category"]))
+    log("E task 1 " + ", ".join(f"{k}: CV {cv_res[k]['mean']:.3f} ± {cv_res[k]['std']:.3f}, test {test_res[k]:.3f}"
+                                 for k in cv_res))
+    return {"cv": cv_res, "test": test_res}
+
+
+# ---------------------------------------------------------------------------
 # Report
 # ---------------------------------------------------------------------------
 def write_md(res):
@@ -240,12 +270,18 @@ def write_md(res):
             curve = ", ".join(f"{t}: {v:.3f}" for t, v in r["threshold_curve"].items())
             md.append(f"| {label} | {r['threshold']} | {r['micro_f1']:.3f} ± {r['micro_f1_std']:.3f} | {curve} |")
         md.append("")
+    if "E" in res:
+        md += ["## E. Task 1 top-k accuracy (frozen selected model)", "",
+               "| k | grouped CV | grouped test |", "|---|---|---|"]
+        for k, v in res["E"]["cv"].items():
+            md.append(f"| {k} | {v['mean']:.3f} ± {v['std']:.3f} | {res['E']['test'][k]:.3f} |")
+        md.append("")
     (REPORTS / "analysis_experiments.md").write_text("\n".join(md), encoding="utf-8")
 
 
 def main(which):
     res = json.loads(OUT_JSON.read_text(encoding="utf-8")) if OUT_JSON.exists() else {}
-    for name, fn in (("A", exp_a), ("C", exp_c), ("D", exp_d), ("B", exp_b)):
+    for name, fn in (("A", exp_a), ("C", exp_c), ("D", exp_d), ("B", exp_b), ("E", exp_e)):
         if name in which:
             res[name] = fn()
             OUT_JSON.write_text(json.dumps(res, indent=2), encoding="utf-8")  # save after each experiment
@@ -254,4 +290,4 @@ def main(which):
 
 
 if __name__ == "__main__":
-    main(set(a.upper() for a in sys.argv[1:]) or {"A", "B", "C", "D"})
+    main(set(a.upper() for a in sys.argv[1:]) or {"A", "B", "C", "D", "E"})
