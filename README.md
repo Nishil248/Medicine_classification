@@ -11,7 +11,7 @@ with new ingredients. The random-split column is the same model on a product-lev
 | Task | Selected model | Grouped test | Random split | Baseline (grouped) |
 |---|---|---|---|---|
 | 1 category (184 classes) | Linear SVM, C = 0.3 | **macro-F1 0.542** (accuracy 0.560) | 0.970 | 0.000 (majority class) |
-| 2 side effects (253 labels) | One-vs-rest linear SVM, C = 0.3, threshold −0.3 | **micro-F1 0.593** (macro-F1 0.325) | 0.957 | 0.340 (top-k frequent labels) |
+| 2 side effects (253 labels) | One-vs-rest linear SVM, C = 0.3, threshold −0.3 | **micro-F1 0.593** (macro-F1 0.407) | 0.957 | 0.340 (top-k frequent labels) |
 | 3 price | Ridge, α = 3, on log price | **MAE 0.729 log, R² 0.459** (median error ₹58) | R² 0.788 | MAE 0.963 (category median) |
 
 - **Leakage:** a random split overstates every task by 0.33–0.43, because near-identical
@@ -22,8 +22,20 @@ with new ingredients. The random-split column is the same model on a product-lev
 - **Task 3** predictions are pulled toward the middle: cheap products are over-predicted,
   expensive specialty injectables strongly under-predicted.
 
+95% CIs (cluster bootstrap over the 242 test ingredient groups): task 1 macro-F1 [0.452, 0.564],
+task 2 micro-F1 [0.528, 0.660], task 3 R² [0.365, 0.542].
+
+**Analysis experiments** (frozen models, grouped CV on dev rows; `reports/analysis_experiments.md`):
+- Task 1 needs both inputs: text only 0.429, composition only 0.402, both 0.498 macro-F1.
+  Ingredient-name stems carry the composition gain (−0.074 without them).
+- Task 3: stems (−0.057 MAE log without) and manufacturer target encoding (−0.014) help.
+- Task 2: with the tuned SVM, base features beat extended in all 5 folds (+0.009). The earlier
+  feature comparison used an untuned logistic regression, so the feature choice did not transfer.
+- Keeping side-effect sentences in the Task 2 text adds only +0.022 micro-F1, far less than the
+  +0.36 from a random split.
+
 Details: `reports/model_selection.md` (CV for every candidate), `reports/final_results.md`
-(test scores), `reports/error_analysis.md` and `reports/figures/`.
+(test scores), `reports/error_analysis.md`, `reports/analysis_experiments.md` and `reports/figures/`.
 
 ![Grouped vs random split](reports/figures/fig1_leakage_grouped_vs_random.png)
 
@@ -40,6 +52,7 @@ scripts/compare_features.py          # base vs extended features (grouped CV)
 scripts/select_models.py             # model selection (grouped CV, dev rows only)
 scripts/final_eval.py                # one-off test evaluation (guarded by a flag)
 scripts/error_analysis.py            # error analysis tables and figures
+scripts/analysis_experiments.py      # bootstrap CIs, ablations, leakage and threshold checks
 reports/preprocessing_report.md      # what each preprocessing step did, with all counts
 reports/feature_comparison.json      # feature-set comparison
 reports/model_selection.{md,json}    # every candidate, every fold
@@ -47,6 +60,7 @@ reports/selected_models.json         # best configuration per task
 reports/final_results.{md,json}      # test scores (grouped and random split)
 reports/test_predictions_task*.csv   # per-product grouped test predictions
 reports/error_analysis.md            # error analysis
+reports/analysis_experiments.{md,json} # CIs, ablations, leakage and threshold checks
 reports/figures/                     # report figures
 ```
 
@@ -64,6 +78,7 @@ python scripts/compare_features.py                 # ~15 min, base vs extended f
 python scripts/select_models.py                    # ~20 min, writes reports/selected_models.json
 python scripts/final_eval.py --i-am-done-tuning    # ~5 min, touches the test split
 python scripts/error_analysis.py                   # seconds, tables + figures
+python scripts/analysis_experiments.py             # ~40 min, CIs + ablations (dev folds only)
 ```
 Times are for a laptop CPU. The test split has already been evaluated once; changing models
 or features after looking at `final_results.md` makes the test estimate optimistic.
