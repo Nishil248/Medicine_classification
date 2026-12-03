@@ -1,0 +1,25 @@
+[project]
+name = "medicine-classification"
+version = "1.0.0"
+description = "Therapeutic category, side-effect and price prediction on the Kaggle Indian Medicine Data catalogue"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+src = [".", "src"]
+
+[tool.ruff.lint]
+# pycodestyle, pyflakes, import order, bugbear, pyupgrade, comprehensions, ruff-specific
+select = ["E", "W", "F", "I", "B", "UP", "C4", "RUF"]
+ignore = [
+    "E501",                        # `ruff format` enforces line length; long string literals are allowed
+    "RUF001", "RUF002", "RUF003",  # intentional unicode in text: ₹, ×, –, ±, ², ·
+]
+
+[tool.ruff.lint.per-file-ignores]
+# Scripts add the repo root to sys.path (and pick a matplotlib backend) before importing src.
+"scripts/*.py" = ["E402"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["src"]

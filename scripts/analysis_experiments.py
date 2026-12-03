@@ -20,6 +20,7 @@ Writes reports/analysis_experiments.json and reports/analysis_experiments.md.
     python scripts/analysis_experiments.py            # all (~30-40 min)
     python scripts/analysis_experiments.py A C        # selected experiments
 """
+
 import json
 import sys
 import time
@@ -37,8 +38,8 @@ warnings.filterwarnings("ignore", category=UserWarning)
 warnings.filterwarnings("ignore", category=ConvergenceWarning)
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from src.features import build_preprocessor, fold_indices, load_clean, split_list, task_frame  # noqa: E402
-from src.modeling import PRIMARY, ThresholdedOvR, label_binarizer, make_estimator, metrics  # noqa: E402
+from src.features import build_preprocessor, fold_indices, load_clean, split_list, task_frame
+from src.modeling import PRIMARY, ThresholdedOvR, label_binarizer, make_estimator, metrics
 
 REPORTS = ROOT / "reports"
 OUT_JSON = REPORTS / "analysis_experiments.json"
@@ -89,7 +90,9 @@ def cv(task, make_pre, make_model, thresholds=None):
     out["folds"] = [f[PRIMARY[task]] for f in folds]
     if best_t is not None:
         out["threshold"] = best_t
-        out["threshold_curve"] = {str(t): float(np.mean([f[PRIMARY[task]] for f in v])) for t, v in per_t.items()}
+        out["threshold_curve"] = {
+            str(t): float(np.mean([f[PRIMARY[task]] for f in v])) for t, v in per_t.items()
+        }
     return out
 
 
@@ -101,9 +104,13 @@ def selected_model(task):
 def without(task, *names, text_col=None):
     def make():
         pre = build_preprocessor(task, feature_set="extended")
-        pre.transformers = [(n, clone(t), c if not (n == "text" and text_col) else text_col)
-                            for n, t, c in pre.transformers if n not in names]
+        pre.transformers = [
+            (n, clone(t), c if not (n == "text" and text_col) else text_col)
+            for n, t, c in pre.transformers
+            if n not in names
+        ]
         return pre
+
     return make
 
 
@@ -119,25 +126,46 @@ def exp_a(n_boot=1000, seed=0):
         if t == 1:
             yt, yp = p.category.to_numpy(), p.predicted_category.to_numpy()
         elif t == 2:
-            yt, yp = mlb.transform(p.true_labels.map(split_list)), mlb.transform(p.predicted_labels.map(split_list))
+            yt, yp = (
+                mlb.transform(p.true_labels.map(split_list)),
+                mlb.transform(p.predicted_labels.map(split_list)),
+            )
         else:
             yt, yp = np.log1p(p.price.to_numpy()), np.log1p(p.predicted_price.to_numpy())
         groups = p.ingredient_group.to_numpy()
         uniq = np.unique(groups)
         idx_by_group = {g: np.flatnonzero(groups == g) for g in uniq}
         point = metrics(t, yt, yp)
-        keys = {1: ["macro_f1", "accuracy"], 2: ["micro_f1", "macro_f1"], 3: ["mae_log", "r2_log", "median_pct_error"]}[t]
+        keys = {
+            1: ["macro_f1", "accuracy"],
+            2: ["micro_f1", "macro_f1"],
+            3: ["mae_log", "r2_log", "median_pct_error"],
+        }[t]
         samples = {k: [] for k in keys}
         for _ in range(n_boot):
             idx = np.concatenate([idx_by_group[g] for g in rng.choice(uniq, size=len(uniq), replace=True)])
             m = metrics(t, yt[idx], yp[idx])
             for k in keys:
                 samples[k].append(m[k])
-        out[f"task{t}"] = {"n_products": int(len(yt)), "n_groups": int(len(uniq)), **{
-            k: {"point": float(point[k]), "ci_low": float(np.percentile(v, 2.5)), "ci_high": float(np.percentile(v, 97.5))}
-            for k, v in samples.items()}}
-        log(f"A task {t}: " + ", ".join(f"{k} {point[k]:.3f} [{np.percentile(v, 2.5):.3f}, {np.percentile(v, 97.5):.3f}]"
-                                        for k, v in samples.items()))
+        out[f"task{t}"] = {
+            "n_products": len(yt),
+            "n_groups": len(uniq),
+            **{
+                k: {
+                    "point": float(point[k]),
+                    "ci_low": float(np.percentile(v, 2.5)),
+                    "ci_high": float(np.percentile(v, 97.5)),
+                }
+                for k, v in samples.items()
+            },
+        }
+        log(
+            f"A task {t}: "
+            + ", ".join(
+                f"{k} {point[k]:.3f} [{np.percentile(v, 2.5):.3f}, {np.percentile(v, 97.5):.3f}]"
+                for k, v in samples.items()
+            )
+        )
     return out
 
 
@@ -145,17 +173,31 @@ def exp_a(n_boot=1000, seed=0):
 # B. Feature ablation with the selected model
 # ---------------------------------------------------------------------------
 ABLATIONS = {
-    1: [("all extended features", ()), ("text only (base)", ("ingredient_stems", "strength_units", "dosage_form")),
-        ("composition only (no text)", ("text",)), ("- ingredient stems", ("ingredient_stems",)),
-        ("- strength units", ("strength_units",)), ("- dosage form", ("dosage_form",))],
-    2: [("all extended features", ()), ("base", ("ingredient_stems", "strength_units", "dosage_form")),
-        ("- text", ("text",)), ("- ingredient stems", ("ingredient_stems",)),
-        ("- strength units", ("strength_units",)), ("- dosage form", ("dosage_form",))],
-    3: [("all extended features", ()),
+    1: [
+        ("all extended features", ()),
+        ("text only (base)", ("ingredient_stems", "strength_units", "dosage_form")),
+        ("composition only (no text)", ("text",)),
+        ("- ingredient stems", ("ingredient_stems",)),
+        ("- strength units", ("strength_units",)),
+        ("- dosage form", ("dosage_form",)),
+    ],
+    2: [
+        ("all extended features", ()),
+        ("base", ("ingredient_stems", "strength_units", "dosage_form")),
+        ("- text", ("text",)),
+        ("- ingredient stems", ("ingredient_stems",)),
+        ("- strength units", ("strength_units",)),
+        ("- dosage form", ("dosage_form",)),
+    ],
+    3: [
+        ("all extended features", ()),
         ("base", ("ingredient_stems", "strength_units", "manufacturer_te", "manufacturer_size")),
-        ("- ingredient stems", ("ingredient_stems",)), ("- strength units", ("strength_units",)),
-        ("- manufacturer target encoding", ("manufacturer_te",)), ("- manufacturer size", ("manufacturer_size",)),
-        ("- category", ("category",))],
+        ("- ingredient stems", ("ingredient_stems",)),
+        ("- strength units", ("strength_units",)),
+        ("- manufacturer target encoding", ("manufacturer_te",)),
+        ("- manufacturer size", ("manufacturer_size",)),
+        ("- category", ("category",)),
+    ],
 }
 
 
@@ -167,8 +209,10 @@ def exp_b():
             t0 = time.time()
             r = cv(t, without(t, *drop), selected_model(t), SVM_THRESHOLDS if t == 2 else None)
             out[f"task{t}"].append({"features": label, "dropped": list(drop), **r})
-            log(f"B task {t} {label:34s} {PRIMARY[t]} {r[PRIMARY[t]]:.4f} ± {r[PRIMARY[t] + '_std']:.4f} "
-                f"({time.time() - t0:.0f}s)")
+            log(
+                f"B task {t} {label:34s} {PRIMARY[t]} {r[PRIMARY[t]]:.4f} ± {r[PRIMARY[t] + '_std']:.4f} "
+                f"({time.time() - t0:.0f}s)"
+            )
     return out
 
 
@@ -181,8 +225,10 @@ def exp_c():
         t0 = time.time()
         r = cv(2, without(2, text_col=col), selected_model(2), SVM_THRESHOLDS)
         out[label] = r
-        log(f"C {label:36s} micro_f1 {r['micro_f1']:.4f} ± {r['micro_f1_std']:.4f} "
-            f"macro_f1 {r['macro_f1']:.4f} ({time.time() - t0:.0f}s)")
+        log(
+            f"C {label:36s} micro_f1 {r['micro_f1']:.4f} ± {r['micro_f1_std']:.4f} "
+            f"macro_f1 {r['macro_f1']:.4f} ({time.time() - t0:.0f}s)"
+        )
     return out
 
 
@@ -196,8 +242,10 @@ def exp_d():
         t0 = time.time()
         r = cv(2, without(2), lambda C=C: ThresholdedOvR(LogisticRegression(C=C, max_iter=1000)), thresholds)
         out[f"C={C}"] = r
-        log(f"D ovr_logreg C={C} best threshold {r['threshold']} micro_f1 {r['micro_f1']:.4f} ± "
-            f"{r['micro_f1_std']:.4f} curve {r['threshold_curve']} ({time.time() - t0:.0f}s)")
+        log(
+            f"D ovr_logreg C={C} best threshold {r['threshold']} micro_f1 {r['micro_f1']:.4f} ± "
+            f"{r['micro_f1_std']:.4f} curve {r['threshold_curve']} ({time.time() - t0:.0f}s)"
+        )
     return out
 
 
@@ -217,15 +265,22 @@ def exp_e():
         pre = build_preprocessor(1, feature_set="extended")
         m = selected_model(1)().fit(pre.fit_transform(Xd.iloc[tr]), yd[tr])
         folds.append(topk(m, pre.transform(Xd.iloc[va]), yd[va]))
-    cv_res = {k: {"mean": float(np.mean([f[k] for f in folds])), "std": float(np.std([f[k] for f in folds]))}
-              for k in folds[0]}
+    cv_res = {
+        k: {"mean": float(np.mean([f[k] for f in folds])), "std": float(np.std([f[k] for f in folds]))}
+        for k in folds[0]
+    }
     # Frozen model refitted on all dev rows, as in final_eval.py; a new metric, no retuning.
     test = (X["split"] == "test").to_numpy()
     pre = build_preprocessor(1, feature_set="extended")
     m = selected_model(1)().fit(pre.fit_transform(Xd), yd)
     test_res = topk(m, pre.transform(X[test]), np.asarray(X.loc[test, "category"]))
-    log("E task 1 " + ", ".join(f"{k}: CV {cv_res[k]['mean']:.3f} ± {cv_res[k]['std']:.3f}, test {test_res[k]:.3f}"
-                                 for k in cv_res))
+    log(
+        "E task 1 "
+        + ", ".join(
+            f"{k}: CV {cv_res[k]['mean']:.3f} ± {cv_res[k]['std']:.3f}, test {test_res[k]:.3f}"
+            for k in cv_res
+        )
+    )
     return {"cv": cv_res, "test": test_res}
 
 
@@ -233,18 +288,29 @@ def exp_e():
 # Report
 # ---------------------------------------------------------------------------
 def write_md(res):
-    md = ["# Analysis experiments", "",
-          "Run after the final models were frozen; none of them changed the selected models. "
-          "B–D use grouped 5-fold CV on dev rows only; A resamples the saved grouped test predictions.", ""]
+    md = [
+        "# Analysis experiments",
+        "",
+        "Run after the final models were frozen; none of them changed the selected models. "
+        "B–D use grouped 5-fold CV on dev rows only; A resamples the saved grouped test predictions.",
+        "",
+    ]
     if "A" in res:
-        md += ["## A. 95% confidence intervals for the grouped test scores", "",
-               "Cluster bootstrap over ingredient groups (1,000 resamples).", "",
-               "| task | products | groups | metric | test | 95% CI |", "|---|---|---|---|---|---|"]
+        md += [
+            "## A. 95% confidence intervals for the grouped test scores",
+            "",
+            "Cluster bootstrap over ingredient groups (1,000 resamples).",
+            "",
+            "| task | products | groups | metric | test | 95% CI |",
+            "|---|---|---|---|---|---|",
+        ]
         for t, r in res["A"].items():
             for k, v in r.items():
                 if isinstance(v, dict):
-                    md.append(f"| {t} | {r['n_products']} | {r['n_groups']} | {k} | {v['point']:.3f} | "
-                              f"[{v['ci_low']:.3f}, {v['ci_high']:.3f}] |")
+                    md.append(
+                        f"| {t} | {r['n_products']} | {r['n_groups']} | {k} | {v['point']:.3f} | "
+                        f"[{v['ci_low']:.3f}, {v['ci_high']:.3f}] |"
+                    )
         md.append("")
     if "B" in res:
         md += ["## B. Feature ablation (selected model, grouped CV)", ""]
@@ -253,26 +319,45 @@ def write_md(res):
             ref = rows[0][key]
             md += [f"### {t}", "", f"| features | {key} | Δ vs all | folds |", "|---|---|---|---|"]
             for r in rows:
-                md.append(f"| {r['features']} | {r[key]:.3f} ± {r[key + '_std']:.3f} | {r[key] - ref:+.3f} | "
-                          + ", ".join(f"{f:.3f}" for f in r["folds"]) + " |")
+                md.append(
+                    f"| {r['features']} | {r[key]:.3f} ± {r[key + '_std']:.3f} | {r[key] - ref:+.3f} | "
+                    + ", ".join(f"{f:.3f}" for f in r["folds"])
+                    + " |"
+                )
             md.append("")
     if "C" in res:
-        md += ["## C. Task 2 with side-effect sentences kept in the description", "",
-               "| text input | micro_f1 | macro_f1 | threshold |", "|---|---|---|---|"]
+        md += [
+            "## C. Task 2 with side-effect sentences kept in the description",
+            "",
+            "| text input | micro_f1 | macro_f1 | threshold |",
+            "|---|---|---|---|",
+        ]
         for label, r in res["C"].items():
-            md.append(f"| {label} | {r['micro_f1']:.3f} ± {r['micro_f1_std']:.3f} | "
-                      f"{r['macro_f1']:.3f} ± {r['macro_f1_std']:.3f} | {r['threshold']} |")
+            md.append(
+                f"| {label} | {r['micro_f1']:.3f} ± {r['micro_f1_std']:.3f} | "
+                f"{r['macro_f1']:.3f} ± {r['macro_f1_std']:.3f} | {r['threshold']} |"
+            )
         md.append("")
     if "D" in res:
-        md += ["## D. Task 2 logistic regression, extended threshold grid", "",
-               "| setting | best threshold | micro_f1 | threshold curve (mean micro_f1) |", "|---|---|---|---|"]
+        md += [
+            "## D. Task 2 logistic regression, extended threshold grid",
+            "",
+            "| setting | best threshold | micro_f1 | threshold curve (mean micro_f1) |",
+            "|---|---|---|---|",
+        ]
         for label, r in res["D"].items():
             curve = ", ".join(f"{t}: {v:.3f}" for t, v in r["threshold_curve"].items())
-            md.append(f"| {label} | {r['threshold']} | {r['micro_f1']:.3f} ± {r['micro_f1_std']:.3f} | {curve} |")
+            md.append(
+                f"| {label} | {r['threshold']} | {r['micro_f1']:.3f} ± {r['micro_f1_std']:.3f} | {curve} |"
+            )
         md.append("")
     if "E" in res:
-        md += ["## E. Task 1 top-k accuracy (frozen selected model)", "",
-               "| k | grouped CV | grouped test |", "|---|---|---|"]
+        md += [
+            "## E. Task 1 top-k accuracy (frozen selected model)",
+            "",
+            "| k | grouped CV | grouped test |",
+            "|---|---|---|",
+        ]
         for k, v in res["E"]["cv"].items():
             md.append(f"| {k} | {v['mean']:.3f} ± {v['std']:.3f} | {res['E']['test'][k]:.3f} |")
         md.append("")
@@ -290,4 +375,4 @@ def main(which):
 
 
 if __name__ == "__main__":
-    main(set(a.upper() for a in sys.argv[1:]) or {"A", "B", "C", "D", "E"})
+    main({a.upper() for a in sys.argv[1:]} or {"A", "B", "C", "D", "E"})

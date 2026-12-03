@@ -14,20 +14,20 @@ test predictions in reports/test_predictions_task{1,2,3}.csv.
 
     python scripts/final_eval.py --i-am-done-tuning
 """
+
 import json
 import sys
 import warnings
 from pathlib import Path
 
 import numpy as np
-import pandas as pd
 
 sys.stdout.reconfigure(encoding="utf-8")
 warnings.filterwarnings("ignore", category=UserWarning)
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from src.features import build_preprocessor, load_clean, split_list, task_frame  # noqa: E402
-from src.modeling import PRIMARY, GroupMedianRegressor, candidates, label_binarizer, make_estimator, metrics  # noqa: E402
+from src.features import build_preprocessor, load_clean, split_list, task_frame
+from src.modeling import PRIMARY, GroupMedianRegressor, candidates, label_binarizer, make_estimator, metrics
 
 FEATURE_SET = "extended"
 
@@ -69,30 +69,59 @@ def main():
         sys.exit(__doc__)
     selected = json.loads((ROOT / "reports" / "selected_models.json").read_text(encoding="utf-8"))
     df = load_clean()
-    results, md = {}, ["# Final test results", "",
-                       "Selected models refitted on all dev rows, scored once on the test split.", ""]
+    results, md = (
+        {},
+        [
+            "# Final test results",
+            "",
+            "Selected models refitted on all dev rows, scored once on the test split.",
+            "",
+        ],
+    )
     for task in (1, 2, 3):
         sel = selected[f"task{task}"]
         base_name, base_params, _ = candidates(task)[0]
         md += [f"## Task {task}: {sel['model']} {json.dumps(sel['params'])}", ""]
         rows = []
-        for label, name, params in (("selected", sel["model"], sel["params"]), ("baseline", base_name, base_params)):
+        for label, name, params in (
+            ("selected", sel["model"], sel["params"]),
+            ("baseline", base_name, base_params),
+        ):
             for grouped in (True, False):
                 Xt, yt, pred = fit_predict(df, task, make_estimator(task, name, params), grouped)
                 m = {k: float(v) for k, v in metrics(task, yt, pred).items()}
-                rows.append({"role": label, "model": name, "params": params,
-                             "split": "grouped" if grouped else "random", "n_test": int(len(yt)), **m})
+                rows.append(
+                    {
+                        "role": label,
+                        "model": name,
+                        "params": params,
+                        "split": "grouped" if grouped else "random",
+                        "n_test": len(yt),
+                        **m,
+                    }
+                )
                 if label == "selected" and grouped:
                     save_predictions(task, Xt, yt, pred, df)
-                print(f"Task {task} {label:8s} {name:16s} {rows[-1]['split']:7s} "
-                      f"{PRIMARY[task]} {m[PRIMARY[task]]:.4f}")
-        keys = [PRIMARY[task]] + [k for k in rows[0] if k not in ("role", "model", "params", "split", "n_test", PRIMARY[task])]
+                print(
+                    f"Task {task} {label:8s} {name:16s} {rows[-1]['split']:7s} "
+                    f"{PRIMARY[task]} {m[PRIMARY[task]]:.4f}"
+                )
+        keys = [PRIMARY[task]] + [
+            k for k in rows[0] if k not in ("role", "model", "params", "split", "n_test", PRIMARY[task])
+        ]
         md += ["| model | split | n_test | " + " | ".join(keys) + " |", "|---|---|---|" + "---|" * len(keys)]
         for r in rows:
-            md.append(f"| {r['role']}: {r['model']} | {r['split']} | {r['n_test']} | "
-                      + " | ".join(f"{r[k]:.3f}" if abs(r[k]) < 100 else f"{r[k]:.0f}" for k in keys) + " |")
-        md += ["", f"CV estimate for the selected model ({PRIMARY[task]}): "
-                   f"{sel['cv'][PRIMARY[task]]:.3f} ± {sel['cv'][PRIMARY[task] + '_std']:.3f}", ""]
+            md.append(
+                f"| {r['role']}: {r['model']} | {r['split']} | {r['n_test']} | "
+                + " | ".join(f"{r[k]:.3f}" if abs(r[k]) < 100 else f"{r[k]:.0f}" for k in keys)
+                + " |"
+            )
+        md += [
+            "",
+            f"CV estimate for the selected model ({PRIMARY[task]}): "
+            f"{sel['cv'][PRIMARY[task]]:.3f} ± {sel['cv'][PRIMARY[task] + '_std']:.3f}",
+            "",
+        ]
         results[f"task{task}"] = rows
     (ROOT / "reports" / "final_results.json").write_text(json.dumps(results, indent=2), encoding="utf-8")
     (ROOT / "reports" / "final_results.md").write_text("\n".join(md), encoding="utf-8")

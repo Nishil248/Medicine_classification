@@ -45,6 +45,7 @@ never appears in training**, and we report how much a random split would oversta
 6. [Data dictionary](#6-data-dictionary)
 7. [Limitations](#7-limitations)
 8. [Troubleshooting](#8-troubleshooting)
+9. [Code quality](#9-code-quality)
 
 ---
 
@@ -125,7 +126,9 @@ Medicine_classification/
 │   ├── error_analysis.md
 │   ├── analysis_experiments.{md,json}
 │   └── figures/                         # report figures (PNG)
-└── requirements.txt
+├── pyproject.toml                       # project metadata + ruff settings
+├── requirements.txt                     # pinned runtime packages
+└── requirements-dev.txt                 # + ruff for linting/formatting
 ```
 
 ---
@@ -325,6 +328,8 @@ Run from the repository root with the virtual environment active, in this order:
 | 6 | Error analysis | `python scripts/error_analysis.py` | seconds | `reports/error_analysis.md`, `reports/figures/*.png` |
 | 7 | Analysis experiments | `python scripts/analysis_experiments.py` | 40 min | `reports/analysis_experiments.*` |
 
+The confidence-interval whiskers in figures 1 and 4 come from step 7 (experiment A); after a fresh
+clone they are already in `reports/`, otherwise run step 7 and then step 6 again.
 Times are for a laptop CPU. Steps 3, 4 and 7 accept task numbers to run a subset, e.g.
 `python scripts/select_models.py 3`. Step 5 is guarded by a flag on purpose: changing models after
 looking at test scores makes the test estimate optimistic.
@@ -401,3 +406,20 @@ Columns of `data/processed/medicine_clean.csv`:
 | Scores differ in the last decimals | Install the pinned versions: `pip install -r requirements.txt` |
 | A long step takes hours | Keep the laptop awake and plugged in; sleep pauses the run |
 | `git diff` shows `:` and waits | It opened a pager; press `q` |
+
+---
+
+## 9. Code quality
+
+All Python code is linted and formatted with [ruff](https://docs.astral.sh/ruff/); the settings are in
+`pyproject.toml` (pycodestyle, pyflakes, import order, bugbear, pyupgrade, comprehensions, ruff rules).
+
+```bash
+pip install -r requirements-dev.txt   # adds ruff
+ruff check src scripts                # lint: should print "All checks passed!"
+ruff format --check src scripts       # formatting: should report every file already formatted
+```
+
+Reproducibility check: after a clean run of the pipeline, every file in `data/processed/` and `reports/`
+matches the committed version (random-forest scores can differ in the last floating-point digit because
+its trees are fitted in parallel).

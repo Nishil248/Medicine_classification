@@ -21,8 +21,15 @@ from sklearn.decomposition import TruncatedSVD
 from sklearn.dummy import DummyClassifier
 from sklearn.ensemble import HistGradientBoostingRegressor, RandomForestRegressor
 from sklearn.linear_model import LogisticRegression, Ridge
-from sklearn.metrics import (accuracy_score, f1_score, mean_absolute_error, median_absolute_error,
-                             precision_score, r2_score, recall_score)
+from sklearn.metrics import (
+    accuracy_score,
+    f1_score,
+    mean_absolute_error,
+    median_absolute_error,
+    precision_score,
+    r2_score,
+    recall_score,
+)
 from sklearn.multiclass import OneVsRestClassifier
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import MultiLabelBinarizer
@@ -41,7 +48,9 @@ def label_binarizer(df: pd.DataFrame) -> MultiLabelBinarizer:
     """Fixed label space: the frequent side-effect labels chosen in preprocessing from
     label counts only. Using a fixed space means a label that never occurs in a training
     fold still counts as missed in validation, instead of being silently dropped."""
-    labels = sorted({l for s in df.loc[df.task2_keep, "side_effect_labels_frequent"] for l in split_list(s)})
+    labels = sorted(
+        {lab for s in df.loc[df.task2_keep, "side_effect_labels_frequent"] for lab in split_list(s)}
+    )
     return MultiLabelBinarizer(classes=labels).fit([labels])
 
 
@@ -102,8 +111,11 @@ class ThresholdedOvR(BaseEstimator, ClassifierMixin):
     def scores(self, X):
         """Probability (or decision value) for every label; -inf for inactive labels."""
         est = self.ovr_
-        s = est.predict_proba(X) if hasattr(est, "predict_proba") and hasattr(self.estimator, "predict_proba") \
+        s = (
+            est.predict_proba(X)
+            if hasattr(est, "predict_proba") and hasattr(self.estimator, "predict_proba")
             else est.decision_function(X)
+        )
         full = np.full((X.shape[0], self.n_labels_), -np.inf)
         full[:, self.active_] = s
         return full
@@ -128,32 +140,60 @@ def candidates(task: int):
     if task == 1:
         c = [("majority", {}, lambda: DummyClassifier(strategy="most_frequent"))]
         for C in (3, 10):
-            c.append(("logreg", {"C": C},
-                      lambda C=C: LogisticRegression(C=C, max_iter=2000, class_weight="balanced")))
+            c.append(
+                (
+                    "logreg",
+                    {"C": C},
+                    lambda C=C: LogisticRegression(C=C, max_iter=2000, class_weight="balanced"),
+                )
+            )
         for C in (0.1, 0.3, 1.0):
-            c.append(("linear_svm", {"C": C},
-                      lambda C=C: LinearSVC(C=C, class_weight="balanced", max_iter=5000)))
+            c.append(
+                ("linear_svm", {"C": C}, lambda C=C: LinearSVC(C=C, class_weight="balanced", max_iter=5000))
+            )
         return c
     if task == 2:
         c = [("top_k_frequent", {}, lambda: TopKLabels())]
         for C in (1, 4):
-            c.append(("ovr_logreg", {"C": C, "thresholds": [0.2, 0.25, 0.3, 0.35, 0.4, 0.5]},
-                      lambda C=C: ThresholdedOvR(LogisticRegression(C=C, max_iter=1000))))
+            c.append(
+                (
+                    "ovr_logreg",
+                    {"C": C, "thresholds": [0.2, 0.25, 0.3, 0.35, 0.4, 0.5]},
+                    lambda C=C: ThresholdedOvR(LogisticRegression(C=C, max_iter=1000)),
+                )
+            )
         for C in (0.1, 0.3):
-            c.append(("ovr_linear_svm", {"C": C, "thresholds": [-0.6, -0.5, -0.4, -0.3, -0.2, 0.0]},
-                      lambda C=C: ThresholdedOvR(LinearSVC(C=C, max_iter=5000))))
+            c.append(
+                (
+                    "ovr_linear_svm",
+                    {"C": C, "thresholds": [-0.6, -0.5, -0.4, -0.3, -0.2, 0.0]},
+                    lambda C=C: ThresholdedOvR(LinearSVC(C=C, max_iter=5000)),
+                )
+            )
         return c
     if task == 3:
         c = [("category_median", {}, lambda: GroupMedianRegressor())]
         for a in (1, 3, 10, 30):
             c.append(("ridge", {"alpha": a}, lambda a=a: Ridge(alpha=a)))
-        c.append(("random_forest", {"n_estimators": 300, "max_features": 0.2, "min_samples_leaf": 2},
-                  lambda: RandomForestRegressor(n_estimators=300, max_features=0.2, min_samples_leaf=2,
-                                                n_jobs=-1, random_state=0)))
-        c.append(("svd_hist_gbm", {"svd": 150, "learning_rate": 0.05, "max_iter": 500},
-                  lambda: make_pipeline(TruncatedSVD(150, random_state=0),
-                                        HistGradientBoostingRegressor(learning_rate=0.05, max_iter=500,
-                                                                      random_state=0))))
+        c.append(
+            (
+                "random_forest",
+                {"n_estimators": 300, "max_features": 0.2, "min_samples_leaf": 2},
+                lambda: RandomForestRegressor(
+                    n_estimators=300, max_features=0.2, min_samples_leaf=2, n_jobs=-1, random_state=0
+                ),
+            )
+        )
+        c.append(
+            (
+                "svd_hist_gbm",
+                {"svd": 150, "learning_rate": 0.05, "max_iter": 500},
+                lambda: make_pipeline(
+                    TruncatedSVD(150, random_state=0),
+                    HistGradientBoostingRegressor(learning_rate=0.05, max_iter=500, random_state=0),
+                ),
+            )
+        )
         return c
     raise ValueError(task)
 
@@ -161,8 +201,9 @@ def candidates(task: int):
 def make_estimator(task: int, name: str, params: dict):
     """Rebuild a candidate from its report entry (used by final_eval)."""
     for n, p, factory in candidates(task):
-        if n == name and {k: v for k, v in p.items() if k != "thresholds"} == \
-                {k: v for k, v in params.items() if k != "threshold"}:
+        if n == name and {k: v for k, v in p.items() if k != "thresholds"} == {
+            k: v for k, v in params.items() if k != "threshold"
+        }:
             est = factory()
             if "threshold" in params:
                 est.set_params(threshold=params["threshold"])
@@ -175,24 +216,30 @@ def make_estimator(task: int, name: str, params: dict):
 # ----------------------------------------------------------------------------
 def metrics(task: int, y_true, y_pred) -> dict:
     if task == 1:
-        return {"macro_f1": f1_score(y_true, y_pred, average="macro", zero_division=0),
-                "weighted_f1": f1_score(y_true, y_pred, average="weighted", zero_division=0),
-                "accuracy": accuracy_score(y_true, y_pred)}
+        return {
+            "macro_f1": f1_score(y_true, y_pred, average="macro", zero_division=0),
+            "weighted_f1": f1_score(y_true, y_pred, average="weighted", zero_division=0),
+            "accuracy": accuracy_score(y_true, y_pred),
+        }
     if task == 2:
-        kw = dict(zero_division=0)
+        kw = {"zero_division": 0}
         # Macro-F1 over labels that occur in this evaluation set. Labels with no true and no
         # predicted instance have undefined F1; zero_division=0 would score them 0 and
         # deflate the average by the share of labels absent from the set.
         y_true, y_pred = np.asarray(y_true), np.asarray(y_pred)
         present = np.flatnonzero(y_true.sum(0) > 0)
-        return {"micro_f1": f1_score(y_true, y_pred, average="micro", **kw),
-                "macro_f1": f1_score(y_true, y_pred, average="macro", labels=present, **kw),
-                "samples_f1": f1_score(y_true, y_pred, average="samples", **kw),
-                "micro_precision": precision_score(y_true, y_pred, average="micro", **kw),
-                "micro_recall": recall_score(y_true, y_pred, average="micro", **kw)}
+        return {
+            "micro_f1": f1_score(y_true, y_pred, average="micro", **kw),
+            "macro_f1": f1_score(y_true, y_pred, average="macro", labels=present, **kw),
+            "samples_f1": f1_score(y_true, y_pred, average="samples", **kw),
+            "micro_precision": precision_score(y_true, y_pred, average="micro", **kw),
+            "micro_recall": recall_score(y_true, y_pred, average="micro", **kw),
+        }
     p_true, p_pred = np.expm1(y_true), np.expm1(y_pred)
-    return {"mae_log": mean_absolute_error(y_true, y_pred),
-            "r2_log": r2_score(y_true, y_pred),
-            "mae_rupees": mean_absolute_error(p_true, p_pred),
-            "median_ae_rupees": median_absolute_error(p_true, p_pred),
-            "median_pct_error": float(np.median(np.abs(p_pred - p_true) / p_true) * 100)}
+    return {
+        "mae_log": mean_absolute_error(y_true, y_pred),
+        "r2_log": r2_score(y_true, y_pred),
+        "mae_rupees": mean_absolute_error(p_true, p_pred),
+        "median_ae_rupees": median_absolute_error(p_true, p_pred),
+        "median_pct_error": float(np.median(np.abs(p_pred - p_true) / p_true) * 100),
+    }

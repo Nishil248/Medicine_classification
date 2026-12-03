@@ -27,9 +27,9 @@ from __future__ import annotations
 
 import argparse
 import json
-import warnings
 import re
 import unicodedata
+import warnings
 from collections import Counter
 from pathlib import Path
 
@@ -40,15 +40,21 @@ from sklearn.model_selection import KFold, StratifiedGroupKFold, train_test_spli
 SEED = 42
 # StratifiedGroupKFold warns about categories with < 5 products; they are dropped for Task 1 anyway.
 warnings.filterwarnings("ignore", message="The least populated class")
-MIN_CATEGORY_SIZE = 20       # proposal (vi): categories smaller than this are dropped for Task 1
-MIN_LABEL_FREQ = 20          # proposal (v): model side-effect labels occurring at least 20 times
+MIN_CATEGORY_SIZE = 20  # proposal (vi): categories smaller than this are dropped for Task 1
+MIN_LABEL_FREQ = 20  # proposal (v): model side-effect labels occurring at least 20 times
 TEST_SIZE = 0.20
 N_FOLDS = 5
-LIST_SEP = "|"               # separator for list-valued columns in the CSV output
+LIST_SEP = "|"  # separator for list-valued columns in the CSV output
 
 RAW_COLUMNS = [
-    "sub_category", "product_name", "salt_composition", "product_price",
-    "product_manufactured", "medicine_desc", "side_effects", "drug_interactions",
+    "sub_category",
+    "product_name",
+    "salt_composition",
+    "product_price",
+    "product_manufactured",
+    "medicine_desc",
+    "side_effects",
+    "drug_interactions",
 ]
 
 
@@ -92,23 +98,83 @@ def parse_price(s) -> float:
 # *grouping* key, which makes the grouped split stricter (e.g. "Metformin" and
 # "Metformin Hydrochloride" end up in the same group).
 SALT_SUFFIXES = [
-    "hydrochloride", "hcl", "dihydrochloride", "hydrobromide", "sodium", "potassium",
-    "calcium", "magnesium", "sulphate", "sulfate", "maleate", "fumarate", "tartrate",
-    "bitartrate", "succinate", "citrate", "acetate", "mesylate", "besylate", "besilate",
-    "phosphate", "nitrate", "bromide", "chloride", "oxalate", "propionate", "dipropionate",
-    "valerate", "furoate", "proxetil", "axetil", "trihydrate", "monohydrate", "dihydrate",
-    "hydrate", "anhydrous", "micronized", "micronised", "lactate", "gluconate",
-    "embonate", "pamoate", "malate", "mononitrate", "dinitrate", "disodium", "trisodium",
-    "hyclate", "estolate", "stearate", "ethylsuccinate", "pivoxil", "cilexetil",
-    "medoxomil", "olamine", "tromethamine", "meglumine", "sesquihydrate",
+    "hydrochloride",
+    "hcl",
+    "dihydrochloride",
+    "hydrobromide",
+    "sodium",
+    "potassium",
+    "calcium",
+    "magnesium",
+    "sulphate",
+    "sulfate",
+    "maleate",
+    "fumarate",
+    "tartrate",
+    "bitartrate",
+    "succinate",
+    "citrate",
+    "acetate",
+    "mesylate",
+    "besylate",
+    "besilate",
+    "phosphate",
+    "nitrate",
+    "bromide",
+    "chloride",
+    "oxalate",
+    "propionate",
+    "dipropionate",
+    "valerate",
+    "furoate",
+    "proxetil",
+    "axetil",
+    "trihydrate",
+    "monohydrate",
+    "dihydrate",
+    "hydrate",
+    "anhydrous",
+    "micronized",
+    "micronised",
+    "lactate",
+    "gluconate",
+    "embonate",
+    "pamoate",
+    "malate",
+    "mononitrate",
+    "dinitrate",
+    "disodium",
+    "trisodium",
+    "hyclate",
+    "estolate",
+    "stearate",
+    "ethylsuccinate",
+    "pivoxil",
+    "cilexetil",
+    "medoxomil",
+    "olamine",
+    "tromethamine",
+    "meglumine",
+    "sesquihydrate",
 ]
 SALT_RE = re.compile(r"\b(" + "|".join(SALT_SUFFIXES) + r")\b")
 
 UNIT_MAP = {
-    "gm": "g", "gms": "g", "grams": "g", "gram": "g",
-    "mgs": "mg", "mcgs": "mcg", "µg": "mcg", "ug": "mcg",
-    "iu": "iu", "i.u.": "iu", "units": "unit", "unit": "unit",
-    "ml": "ml", "l": "l", "miu": "miu",
+    "gm": "g",
+    "gms": "g",
+    "grams": "g",
+    "gram": "g",
+    "mgs": "mg",
+    "mcgs": "mcg",
+    "µg": "mcg",
+    "ug": "mcg",
+    "iu": "iu",
+    "i.u.": "iu",
+    "units": "unit",
+    "unit": "unit",
+    "ml": "ml",
+    "l": "l",
+    "miu": "miu",
 }
 MASS_TO_MG = {"mg": 1.0, "g": 1000.0, "mcg": 0.001}
 
@@ -161,16 +227,18 @@ def parse_composition(comp: str) -> list[dict]:
         name = part
         if strength_raw:
             idx = name.rfind("(" + strength_raw + ")")
-            name = (name[:idx] + name[idx + len(strength_raw) + 2:]).strip()
-        name = re.sub(r"\(\s*na\s*\)", " ", name, flags=re.I)   # "(NA)" = strength not available
+            name = (name[:idx] + name[idx + len(strength_raw) + 2 :]).strip()
+        name = re.sub(r"\(\s*na\s*\)", " ", name, flags=re.I)  # "(NA)" = strength not available
         name_norm = normalise_ingredient_name(name)
         strength = normalise_strength(strength_raw) if strength_raw else ""
-        out.append({
-            "name": name_norm,
-            "base": base_ingredient(name_norm),
-            "strength": strength,
-            "strength_mg": strength_in_mg(strength) if strength else np.nan,
-        })
+        out.append(
+            {
+                "name": name_norm,
+                "base": base_ingredient(name_norm),
+                "strength": strength,
+                "strength_mg": strength_in_mg(strength) if strength else np.nan,
+            }
+        )
     return out
 
 
@@ -184,8 +252,11 @@ DOSAGE_FORMS = [
     ("inhaler", r"\b(inhaler|rotacap|respule|respules|nebuli[sz]er|nebuli[sz]ing|transcap|redicap)s?\b"),
     ("vaccine", r"\bvaccine\b"),
     ("infusion", r"\binfusion\b"),
-    ("injection", r"\b(injection|inj|vial|cartridge|penfill|prefilled|pfs|flexpen|flextouch|kwikpen|solostar|"
-                  r"dispopen|autopen|refill?|pen|ampoule)s?\b"),
+    (
+        "injection",
+        r"\b(injection|inj|vial|cartridge|penfill|prefilled|pfs|flexpen|flextouch|kwikpen|solostar|"
+        r"dispopen|autopen|refill?|pen|ampoule)s?\b",
+    ),
     ("dry syrup", r"\bdry syrup\b"),
     ("syrup", r"\b(syrup|linctus|elixir|tonic)\b"),
     ("suspension", r"\b(suspension|susp)\b"),
@@ -258,16 +329,22 @@ SIDE_EFFECT_VARIANTS = {
 }
 # British -> American spellings applied token-wise before the variant map
 BRIT_AMER = [
-    (r"diarrhoea", "diarrhea"), (r"oedema", "edema"), (r"anaemia", "anemia"),
-    (r"haem", "hem"), (r"oesophag", "esophag"), (r"hypoglycaemia", "hypoglycemia"),
-    (r"hyperglycaemia", "hyperglycemia"), (r"leukaemia", "leukemia"), (r"colour", "color"),
+    (r"diarrhoea", "diarrhea"),
+    (r"oedema", "edema"),
+    (r"anaemia", "anemia"),
+    (r"haem", "hem"),
+    (r"oesophag", "esophag"),
+    (r"hypoglycaemia", "hypoglycemia"),
+    (r"hyperglycaemia", "hyperglycemia"),
+    (r"leukaemia", "leukemia"),
+    (r"colour", "color"),
     (r"sulph", "sulf"),
 ]
 
 
 def normalise_side_effect(label: str) -> str:
     s = clean_unicode(label).lower()
-    s = re.sub(r"\([^)]*\)", " ", s)          # drop lay explanations in brackets
+    s = re.sub(r"\([^)]*\)", " ", s)  # drop lay explanations in brackets
     s = re.sub(r"[^a-z0-9\s/\-']", " ", s)
     s = re.sub(r"\s+", " ", s).strip()
     s = SIDE_EFFECT_VARIANTS.get(s, s)
@@ -279,9 +356,9 @@ def normalise_side_effect(label: str) -> str:
 def parse_side_effects(raw: str) -> list[str]:
     if not isinstance(raw, str) or not raw.strip():
         return []
-    parts = re.split(r",(?![^()]*\))", raw)   # commas outside brackets
+    parts = re.split(r",(?![^()]*\))", raw)  # commas outside brackets
     labels = [normalise_side_effect(p) for p in parts if p.strip()]
-    return sorted({l for l in labels if l})
+    return sorted({lab for lab in labels if lab})
 
 
 # ----------------------------------------------------------------------------
@@ -362,7 +439,9 @@ def run(input_path: Path, out_dir: Path, report_path: Path) -> pd.DataFrame:
     log["rows_flagged_same_name_different_fields"] = int(df["near_dup_name"].sum())
 
     # ---- (ii) missing values --------------------------------------------------------
-    empty_like = lambda s: s.isna() | s.astype(str).str.strip().isin(["", "nan", "[]"])
+    def empty_like(s):
+        return s.isna() | s.astype(str).str.strip().isin(["", "nan", "[]"])
+
     log["missing_after_dedup"] = {
         "price": int(df["price"].isna().sum()),
         **{c: int(empty_like(df[c]).sum()) for c in key_cols},
@@ -378,9 +457,12 @@ def run(input_path: Path, out_dir: Path, report_path: Path) -> pd.DataFrame:
     lo, hi = q1 - 1.5 * iqr, q3 + 1.5 * iqr
     df["price_outlier"] = (df["log_price"] < lo) | (df["log_price"] > hi) | (df["price"] <= 0)
     log["price"] = {
-        "min": float(df["price"].min()), "median": float(df["price"].median()),
-        "mean": float(df["price"].mean()), "max": float(df["price"].max()),
-        "skew_raw": float(df["price"].skew()), "skew_log1p": float(df["log_price"].skew()),
+        "min": float(df["price"].min()),
+        "median": float(df["price"].median()),
+        "mean": float(df["price"].mean()),
+        "max": float(df["price"].max()),
+        "skew_raw": float(df["price"].skew()),
+        "skew_log1p": float(df["log_price"].skew()),
         "iqr_bounds_rupees": [float(np.expm1(lo)), float(np.expm1(hi))],
         "outliers_flagged": int(df["price_outlier"].sum()),
         "non_positive": int((df["price"] <= 0).sum()),
@@ -390,23 +472,32 @@ def run(input_path: Path, out_dir: Path, report_path: Path) -> pd.DataFrame:
     df["category"] = df["sub_category"].map(clean_unicode)
     df["product_name_clean"] = df["product_name"].map(clean_unicode)
 
-    descs = [clean_description(d, n) for d, n in zip(df["medicine_desc"], df["product_name"])]
+    descs = [clean_description(d, n) for d, n in zip(df["medicine_desc"], df["product_name"], strict=True)]
     df["desc_clean"] = [d[0] for d in descs]
     df["desc_no_se"] = [d[1] for d in descs]
 
     comps = df["salt_composition"].map(parse_composition)
     df["ingredients"] = comps.map(lambda c: join(sorted({i["name"] for i in c})))
     df["ingredient_bases"] = comps.map(lambda c: join(sorted({i["base"] for i in c})))
-    df["strengths"] = comps.map(lambda c: join(f'{i["name"]}={i["strength"]}' for i in c))
+    df["strengths"] = comps.map(lambda c: join(f"{i['name']}={i['strength']}" for i in c))
     df["composition_norm"] = comps.map(
-        lambda c: " + ".join(sorted(f'{i["name"]} {i["strength"]}'.strip() for i in c)))
+        lambda c: " + ".join(sorted(f"{i['name']} {i['strength']}".strip() for i in c))
+    )
     df["n_ingredients"] = comps.map(len)
     df["total_strength_mg"] = comps.map(
-        lambda c: np.nansum([i["strength_mg"] for i in c]) if any(
-            not np.isnan(i["strength_mg"]) for i in c) else np.nan)
+        lambda c: (
+            np.nansum([i["strength_mg"] for i in c])
+            if any(not np.isnan(i["strength_mg"]) for i in c)
+            else np.nan
+        )
+    )
     df["max_strength_mg"] = comps.map(
-        lambda c: np.nanmax([i["strength_mg"] for i in c]) if any(
-            not np.isnan(i["strength_mg"]) for i in c) else np.nan)
+        lambda c: (
+            np.nanmax([i["strength_mg"] for i in c])
+            if any(not np.isnan(i["strength_mg"]) for i in c)
+            else np.nan
+        )
+    )
     # Grouping key for the grouped split: the set of base ingredients, ignoring
     # strength and salt form, so brand variants of the same drug share a group.
     df["ingredient_group"] = df["ingredient_bases"].str.replace(LIST_SEP, " + ", regex=False)
@@ -423,10 +514,12 @@ def run(input_path: Path, out_dir: Path, report_path: Path) -> pd.DataFrame:
         "distinct_compositions_raw": int(raw["salt_composition"].nunique()),
         "distinct_compositions_normalised": int(df["composition_norm"].nunique()),
         "distinct_ingredient_names": len(raw_names),
-        "distinct_base_ingredients": int(len({b for s in df["ingredient_bases"] for b in s.split(LIST_SEP)})),
+        "distinct_base_ingredients": len({b for s in df["ingredient_bases"] for b in s.split(LIST_SEP)}),
         "ingredient_groups": int(df["ingredient_group"].nunique()),
         "n_ingredients_distribution": df["n_ingredients"].value_counts().sort_index().to_dict(),
-        "strength_mg_parsed_share": float(comps.map(lambda c: all(not np.isnan(i["strength_mg"]) for i in c)).mean()),
+        "strength_mg_parsed_share": float(
+            comps.map(lambda c: all(not np.isnan(i["strength_mg"]) for i in c)).mean()
+        ),
     }
     log["dosage_forms"] = df["dosage_form"].value_counts().to_dict()
     log["manufacturers"] = {
@@ -435,33 +528,41 @@ def run(input_path: Path, out_dir: Path, report_path: Path) -> pd.DataFrame:
     }
 
     # ---- (v) side effects ---------------------------------------------------------------
-    se_raw = Counter(p.strip() for x in df["side_effects"] for p in re.split(r",(?![^()]*\))", str(x)) if p.strip())
+    se_raw = Counter(
+        p.strip() for x in df["side_effects"] for p in re.split(r",(?![^()]*\))", str(x)) if p.strip()
+    )
     df["side_effect_labels"] = df["side_effects"].map(lambda s: join(parse_side_effects(s)))
     df["n_side_effects"] = df["side_effect_labels"].map(lambda s: len(s.split(LIST_SEP)) if s else 0)
 
     # residual leakage check: how often a row's own label still appears verbatim
     # in the side-effect-free description (single-word labels like "nausea")
     def _residual(row):
-        labels = [l for l in row.side_effect_labels.split(LIST_SEP) if l]
-        return sum(l in row.desc_no_se for l in labels) / len(labels) if labels else 0.0
+        labels = [lab for lab in row.side_effect_labels.split(LIST_SEP) if lab]
+        return sum(lab in row.desc_no_se for lab in labels) / len(labels) if labels else 0.0
 
     df["se_label_in_desc_no_se"] = df.apply(_residual, axis=1)
     df["se_label_in_desc_clean"] = df.apply(
-        lambda r: (sum(l in r.desc_clean for l in r.side_effect_labels.split(LIST_SEP) if l)
-                   / max(r.n_side_effects, 1)), axis=1)
+        lambda r: (
+            sum(lab in r.desc_clean for lab in r.side_effect_labels.split(LIST_SEP) if lab)
+            / max(r.n_side_effects, 1)
+        ),
+        axis=1,
+    )
 
     # ---- splits ---------------------------------------------------------------------------
     # StratifiedGroupKFold keeps whole ingredient groups together while keeping the
     # category mix similar on both sides; one of 5 folds (~20%) becomes the test set.
     # A plain GroupShuffleSplit left ~50 categories with no test products at all.
     sgkf = StratifiedGroupKFold(n_splits=round(1 / TEST_SIZE), shuffle=True, random_state=SEED)
-    dev_idx, test_idx = next(sgkf.split(df, df["category"], groups=df["ingredient_group"]))
+    _dev_idx, test_idx = next(sgkf.split(df, df["category"], groups=df["ingredient_group"]))
     df["split"] = "dev"
     df.loc[test_idx, "split"] = "test"
     df["fold"] = -1
     dev = df.index[df["split"] == "dev"]
     inner = StratifiedGroupKFold(n_splits=N_FOLDS, shuffle=True, random_state=SEED)
-    for k, (_, va) in enumerate(inner.split(dev, df.loc[dev, "category"], groups=df.loc[dev, "ingredient_group"])):
+    for k, (_, va) in enumerate(
+        inner.split(dev, df.loc[dev, "category"], groups=df.loc[dev, "ingredient_group"])
+    ):
         df.loc[dev[va], "fold"] = k
 
     # random-split counterparts for the leakage comparison
@@ -473,7 +574,9 @@ def run(input_path: Path, out_dir: Path, report_path: Path) -> pd.DataFrame:
     for k, (_, va) in enumerate(KFold(N_FOLDS, shuffle=True, random_state=SEED).split(r_dev)):
         df.loc[r_dev[va], "rand_fold"] = k
 
-    assert not set(df.loc[df.split == "dev", "ingredient_group"]) & set(df.loc[df.split == "test", "ingredient_group"])
+    assert not set(df.loc[df.split == "dev", "ingredient_group"]) & set(
+        df.loc[df.split == "test", "ingredient_group"]
+    )
     log["splits"] = {
         "grouped_test_rows": int((df.split == "test").sum()),
         "grouped_test_share": float((df.split == "test").mean()),
@@ -494,16 +597,19 @@ def run(input_path: Path, out_dir: Path, report_path: Path) -> pd.DataFrame:
         "dropped": int(cat_counts_all.size - len(keep_cats)),
         "rows_kept_for_task1": int(df["task1_keep"].sum()),
         "rows_dropped_for_task1": int((~df["task1_keep"]).sum()),
-        "kept_categories_missing_from_test": int(len(keep_cats - set(df.loc[df.split == "test", "category"]))),
+        "kept_categories_missing_from_test": len(keep_cats - set(df.loc[df.split == "test", "category"])),
         "rows_per_category_after_dedup": cat_counts_all.describe().round(1).to_dict(),
         "raw_rows_per_category_max": int(raw["sub_category"].value_counts().max()),
     }
 
-    se_dev = Counter(l for s in df.loc[df.split == "dev", "side_effect_labels"] for l in s.split(LIST_SEP) if l)
-    se_all = Counter(l for s in df["side_effect_labels"] for l in s.split(LIST_SEP) if l)
-    frequent = {l for l, c in se_all.items() if c >= MIN_LABEL_FREQ}
+    se_dev = Counter(
+        lab for s in df.loc[df.split == "dev", "side_effect_labels"] for lab in s.split(LIST_SEP) if lab
+    )
+    se_all = Counter(lab for s in df["side_effect_labels"] for lab in s.split(LIST_SEP) if lab)
+    frequent = {lab for lab, c in se_all.items() if c >= MIN_LABEL_FREQ}
     df["side_effect_labels_frequent"] = df["side_effect_labels"].map(
-        lambda s: join(l for l in s.split(LIST_SEP) if l in frequent))
+        lambda s: join(lab for lab in s.split(LIST_SEP) if lab in frequent)
+    )
     df["task2_keep"] = df["side_effect_labels_frequent"] != ""
     log["side_effects"] = {
         "distinct_raw_strings": len(se_raw),
@@ -519,39 +625,75 @@ def run(input_path: Path, out_dir: Path, report_path: Path) -> pd.DataFrame:
     # ---- write outputs ----------------------------------------------------------------------
     out_cols = [
         # identifiers / targets
-        "product_name_clean", "category", "price", "log_price", "side_effect_labels",
+        "product_name_clean",
+        "category",
+        "price",
+        "log_price",
+        "side_effect_labels",
         "side_effect_labels_frequent",
         # inputs
-        "desc_clean", "desc_no_se", "composition_norm", "ingredients", "ingredient_bases",
-        "strengths", "n_ingredients", "total_strength_mg", "max_strength_mg",
-        "dosage_form", "modified_release", "manufacturer", "manufacturer_key",
+        "desc_clean",
+        "desc_no_se",
+        "composition_norm",
+        "ingredients",
+        "ingredient_bases",
+        "strengths",
+        "n_ingredients",
+        "total_strength_mg",
+        "max_strength_mg",
+        "dosage_form",
+        "modified_release",
+        "manufacturer",
+        "manufacturer_key",
         "n_drug_interactions",
         # grouping / splits
-        "ingredient_group", "split", "fold", "rand_split", "rand_fold",
+        "ingredient_group",
+        "split",
+        "fold",
+        "rand_split",
+        "rand_fold",
         # task masks and quality flags
-        "task1_keep", "task2_keep", "task3_keep", "price_missing", "price_outlier",
-        "near_dup_name", "n_price_versions", "n_side_effects",
-        "se_label_in_desc_clean", "se_label_in_desc_no_se",
+        "task1_keep",
+        "task2_keep",
+        "task3_keep",
+        "price_missing",
+        "price_outlier",
+        "near_dup_name",
+        "n_price_versions",
+        "n_side_effects",
+        "se_label_in_desc_clean",
+        "se_label_in_desc_no_se",
     ]
     clean = df[out_cols].rename(columns={"product_name_clean": "product_name"})
     clean.to_csv(out_dir / "medicine_clean.csv", index=False)
 
     pd.DataFrame(
-        [(l, se_all[l], se_dev.get(l, 0), l in frequent) for l in se_all],
+        [(lab, se_all[lab], se_dev.get(lab, 0), lab in frequent) for lab in se_all],
         columns=["label", "count_all", "count_dev", "modelled"],
-    ).sort_values(["count_all", "label"], ascending=[False, True]).to_csv(out_dir / "side_effect_vocab.csv", index=False)
+    ).sort_values(["count_all", "label"], ascending=[False, True]).to_csv(
+        out_dir / "side_effect_vocab.csv", index=False
+    )
 
-    pd.DataFrame({
-        "category": cat_counts_all.index,
-        "count_all": cat_counts_all.values,
-        "count_dev": [int(cat_counts_dev.get(c, 0)) for c in cat_counts_all.index],
-        "kept_for_task1": [c in keep_cats for c in cat_counts_all.index],
-    }).to_csv(out_dir / "category_counts.csv", index=False)
+    pd.DataFrame(
+        {
+            "category": cat_counts_all.index,
+            "count_all": cat_counts_all.values,
+            "count_dev": [int(cat_counts_dev.get(c, 0)) for c in cat_counts_all.index],
+            "kept_for_task1": [c in keep_cats for c in cat_counts_all.index],
+        }
+    ).to_csv(out_dir / "category_counts.csv", index=False)
 
     # 100 random rows for the manual label check promised in the proposal (risk ii)
     clean.sample(100, random_state=SEED)[
-        ["product_name", "category", "composition_norm", "ingredient_group", "dosage_form",
-         "price", "side_effect_labels"]
+        [
+            "product_name",
+            "category",
+            "composition_norm",
+            "ingredient_group",
+            "dosage_form",
+            "price",
+            "side_effect_labels",
+        ]
     ].assign(check_ok="", notes="").to_csv(out_dir / "manual_check_sample.csv", index=False)
 
     with open(out_dir / "preprocessing_log.json", "w", encoding="utf-8") as f:
@@ -570,68 +712,68 @@ Generated by `src/preprocess.py`. All numbers are reproducible with `SEED = {SEE
 ## (i) Duplicates
 | Step | Rows |
 |---|---|
-| Raw file | {L['raw_rows']:,} |
-| Exact duplicates removed | {L['exact_duplicates_removed']:,} |
-| After exact de-duplication | {L['rows_after_exact_dedup']:,} |
-| Rows identical except price, collapsed (median price kept) | {L['price_only_duplicates_collapsed']:,} |
-| **Final rows** | **{L['rows_after_exact_dedup'] - L['price_only_duplicates_collapsed']:,}** |
+| Raw file | {L["raw_rows"]:,} |
+| Exact duplicates removed | {L["exact_duplicates_removed"]:,} |
+| After exact de-duplication | {L["rows_after_exact_dedup"]:,} |
+| Rows identical except price, collapsed (median price kept) | {L["price_only_duplicates_collapsed"]:,} |
+| **Final rows** | **{L["rows_after_exact_dedup"] - L["price_only_duplicates_collapsed"]:,}** |
 
-A further {L['rows_flagged_same_name_different_fields']} rows share a product name with another row but differ in
+A further {L["rows_flagged_same_name_different_fields"]} rows share a product name with another row but differ in
 composition, manufacturer or interactions; they are kept and flagged (`near_dup_name`).
-The raw file repeats each product many times (largest category: {c['raw_rows_per_category_max']:,} raw rows);
-after de-duplication categories hold at most {c['rows_per_category_after_dedup']['max']:.0f} products, which
+The raw file repeats each product many times (largest category: {c["raw_rows_per_category_max"]:,} raw rows);
+after de-duplication categories hold at most {c["rows_per_category_after_dedup"]["max"]:.0f} products, which
 suggests the catalogue was scraped with a per-category cap.
 
 ## (ii) Missing values (after de-duplication)
-{chr(10).join(f'- `{k}`: {v:,}' for k, v in L['missing_after_dedup'].items())}
+{chr(10).join(f"- `{k}`: {v:,}" for k, v in L["missing_after_dedup"].items())}
 
 Only price has missing values. Rows are kept; Task 3 uses `task3_keep` (price present).
 Drug interactions are an empty list for most products and are not used by any task.
 
 ## (iii) Price
-- Parsed from text (`₹1,234.50` → 1234.5). Min ₹{p['min']:.2f}, median ₹{p['median']:.2f}, mean ₹{p['mean']:.2f}, max ₹{p['max']:,.2f}.
-- Skewness {p['skew_raw']:.1f} on the raw scale vs {p['skew_log1p']:.2f} after `log1p`, which supports the log target.
-- {p['outliers_flagged']} rows flagged as outliers (1.5×IQR on log price, i.e. outside ₹{p['iqr_bounds_rupees'][0]:.2f}–₹{p['iqr_bounds_rupees'][1]:,.2f});
-  flagged, not removed. {p['non_positive']} non-positive prices.
+- Parsed from text (`₹1,234.50` → 1234.5). Min ₹{p["min"]:.2f}, median ₹{p["median"]:.2f}, mean ₹{p["mean"]:.2f}, max ₹{p["max"]:,.2f}.
+- Skewness {p["skew_raw"]:.1f} on the raw scale vs {p["skew_log1p"]:.2f} after `log1p`, which supports the log target.
+- {p["outliers_flagged"]} rows flagged as outliers (1.5×IQR on log price, i.e. outside ₹{p["iqr_bounds_rupees"][0]:.2f}–₹{p["iqr_bounds_rupees"][1]:,.2f});
+  flagged, not removed. {p["non_positive"]} non-positive prices.
 
 ## (iv) Normalisation
 - Text: NFKC unicode, straight quotes, missing spaces after full stops restored, lower-cased.
   The product's own name is replaced by "this medicine" in descriptions so TF-IDF cannot memorise brand names.
 - `desc_no_se` drops every sentence that talks about side effects (for Task 2 inputs).
-  Share of a row's labels that still appear verbatim in the text: {s['label_mention_rate_desc_clean']:.1%} in `desc_clean`
-  → {s['label_mention_rate_desc_no_se']:.1%} in `desc_no_se`. The remainder is mostly generic words (e.g. "nausea" in
+  Share of a row's labels that still appear verbatim in the text: {s["label_mention_rate_desc_clean"]:.1%} in `desc_clean`
+  → {s["label_mention_rate_desc_no_se"]:.1%} in `desc_no_se`. The remainder is mostly generic words (e.g. "nausea" in
   dosing advice); worth reporting as residual leakage.
-- Ingredients: {i['distinct_compositions_raw']:,} raw composition strings → {i['distinct_compositions_normalised']:,} normalised;
-  {i['distinct_ingredient_names']:,} ingredient names, {i['distinct_base_ingredients']:,} after stripping salt forms
+- Ingredients: {i["distinct_compositions_raw"]:,} raw composition strings → {i["distinct_compositions_normalised"]:,} normalised;
+  {i["distinct_ingredient_names"]:,} ingredient names, {i["distinct_base_ingredients"]:,} after stripping salt forms
   (hydrochloride, sodium, proxetil, …). Strengths normalised (`500 mg`→`500mg`, `0.5 GM`→`0.5g`);
-  {i['strength_mg_parsed_share']:.1%} of products have every strength convertible to mg (concentrations such as
+  {i["strength_mg_parsed_share"]:.1%} of products have every strength convertible to mg (concentrations such as
   `20mg/5ml` or `5%w/v` are kept as strings).
-- Ingredient count distribution: {i['n_ingredients_distribution']}
-- Grouping key `ingredient_group` = sorted set of base ingredients → **{i['ingredient_groups']:,} groups**.
-- Dosage form from the product name with regular expressions: {L['dosage_forms']}
-- Manufacturers: {L['manufacturers']['raw']} names → {L['manufacturers']['after_normalisation']} after merging suffix variants
+- Ingredient count distribution: {i["n_ingredients_distribution"]}
+- Grouping key `ingredient_group` = sorted set of base ingredients → **{i["ingredient_groups"]:,} groups**.
+- Dosage form from the product name with regular expressions: {L["dosage_forms"]}
+- Manufacturers: {L["manufacturers"]["raw"]} names → {L["manufacturers"]["after_normalisation"]} after merging suffix variants
   (Ltd/Limited/Pvt …). Frequent-vs-"other" grouping is done in `features.py` inside each training fold.
 
 ## (v) Side effects
 - Split on commas outside brackets, bracketed lay explanations removed, British→American spelling,
   and a small curated variant map (e.g. *injection site reactions* → *injection site reaction*, *hot flushes* → *hot flashes*).
   Antonym pairs (increased/decreased X) are deliberately kept separate.
-- {s['distinct_raw_strings']} raw strings → {s['distinct_after_normalisation']} labels; mean {s['mean_labels_per_row']:.1f} labels per product.
-- **{s['labels_with_freq_ge_20']} labels occur ≥ {MIN_LABEL_FREQ} times** and are modelled
-  (`side_effect_labels_frequent`). {s['rows_with_no_frequent_label']} products have none of them (`task2_keep = False`).
+- {s["distinct_raw_strings"]} raw strings → {s["distinct_after_normalisation"]} labels; mean {s["mean_labels_per_row"]:.1f} labels per product.
+- **{s["labels_with_freq_ge_20"]} labels occur ≥ {MIN_LABEL_FREQ} times** and are modelled
+  (`side_effect_labels_frequent`). {s["rows_with_no_frequent_label"]} products have none of them (`task2_keep = False`).
 
 ## (vi) Categories
-- {c['total']} categories; {c['kept_for_task1']} have ≥ {MIN_CATEGORY_SIZE} products and are kept for Task 1,
-  {c['dropped']} are dropped ({c['rows_dropped_for_task1']} rows). Dropping was chosen over merging into an "other"
+- {c["total"]} categories; {c["kept_for_task1"]} have ≥ {MIN_CATEGORY_SIZE} products and are kept for Task 1,
+  {c["dropped"]} are dropped ({c["rows_dropped_for_task1"]} rows). Dropping was chosen over merging into an "other"
   class because the small categories are pharmacologically unrelated, so a merged class would be incoherent.
-- {c['kept_categories_missing_from_test']} kept categories have no products in the grouped test set (each has only 1–5
+- {c["kept_categories_missing_from_test"]} kept categories have no products in the grouped test set (each has only 1–5
   ingredient groups, so a grouped split cannot always place it on both sides); report this when interpreting per-class test scores.
 
 ## Splits
-- Test set: {sp['grouped_test_rows']:,} rows ({sp['grouped_test_share']:.1%}), held out by `ingredient_group`
+- Test set: {sp["grouped_test_rows"]:,} rows ({sp["grouped_test_share"]:.1%}), held out by `ingredient_group`
   (`StratifiedGroupKFold`, one of 5 folds, stratified by category) — no group appears in both dev and test (asserted).
-- Development folds (`StratifiedGroupKFold`, 5 — use as GroupKFold-style CV folds): {sp['grouped_fold_sizes']}
-- Random-split counterparts: `rand_split` / `rand_fold` ({sp['random_test_rows']:,} test rows).
+- Development folds (`StratifiedGroupKFold`, 5 — use as GroupKFold-style CV folds): {sp["grouped_fold_sizes"]}
+- Random-split counterparts: `rand_split` / `rand_fold` ({sp["random_test_rows"]:,} test rows).
 - Category-size and label-frequency thresholds use label counts only (no input features). Everything fitted on
   inputs (TF-IDF, manufacturer grouping, ingredient vocabulary, scaling) is in `src/features.py` and is fitted
   inside each training fold.

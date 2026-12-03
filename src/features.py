@@ -35,9 +35,14 @@ from sklearn.compose import ColumnTransformer
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.impute import SimpleImputer
 from sklearn.model_selection import KFold
-from sklearn.pipeline import Pipeline, make_pipeline
-from sklearn.preprocessing import (FunctionTransformer, MultiLabelBinarizer, OneHotEncoder, StandardScaler,
-                                   TargetEncoder)
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import (
+    FunctionTransformer,
+    MultiLabelBinarizer,
+    OneHotEncoder,
+    StandardScaler,
+    TargetEncoder,
+)
 
 LIST_SEP = "|"
 DEFAULT_PATH = Path(__file__).resolve().parents[1] / "data" / "processed" / "medicine_clean.csv"
@@ -73,7 +78,9 @@ def task_frame(df: pd.DataFrame, task: int, grouped: bool = True):
     if task == 1:
         y = X["category"].to_numpy()
     elif task == 2:
-        y = X["side_effect_labels_frequent"].map(split_list)   # list per row; binarise with LabelBinarizer below
+        y = X["side_effect_labels_frequent"].map(
+            split_list
+        )  # list per row; binarise with LabelBinarizer below
     else:
         y = X["log_price"].to_numpy()
     return X, y, X["ingredient_group"].to_numpy()
@@ -122,7 +129,7 @@ class MultiHotList(BaseEstimator, TransformerMixin):
 
     def fit(self, X, y=None):
         lists = _as_series(X).map(split_list)
-        counts = Counter(i for l in lists for i in l)
+        counts = Counter(i for items in lists for i in items)
         self.vocab_ = sorted(i for i, c in counts.items() if c >= self.min_count)
         self.index_ = {v: k for k, v in enumerate(self.vocab_)}
         return self
@@ -130,8 +137,8 @@ class MultiHotList(BaseEstimator, TransformerMixin):
     def transform(self, X):
         lists = _as_series(X).map(split_list)
         rows, cols = [], []
-        for r, l in enumerate(lists):
-            for i in l:
+        for r, items in enumerate(lists):
+            for i in items:
                 if i in self.index_:
                     rows.append(r)
                     cols.append(self.index_[i])
@@ -173,7 +180,19 @@ def _log1p(x):
 # Strength units, collapsed to a small fixed set. Deterministic per row (no fitting).
 # Units say a lot that the drug name does not: % w/w -> cream/ointment, % w/v -> drops,
 # iu -> insulin/vitamins/vaccines, spores -> probiotics, "/ml" -> liquids.
-UNIT_GROUPS = ["mg", "mcg", "g", "iu", "pct_wv", "pct_ww", "pct", "per_volume", "spores", "other_unit", "no_strength"]
+UNIT_GROUPS = [
+    "mg",
+    "mcg",
+    "g",
+    "iu",
+    "pct_wv",
+    "pct_ww",
+    "pct",
+    "per_volume",
+    "spores",
+    "other_unit",
+    "no_strength",
+]
 _UNIT_RE = re.compile(r"=\s*[\d.]+\s*([a-z%/]+)")
 
 
@@ -201,7 +220,9 @@ def _strength_units(X) -> np.ndarray:
 
 
 def strength_units():
-    return FunctionTransformer(_strength_units, feature_names_out=lambda *_: np.array([f"unit={g}" for g in UNIT_GROUPS]))
+    return FunctionTransformer(
+        _strength_units, feature_names_out=lambda *_: np.array([f"unit={g}" for g in UNIT_GROUPS])
+    )
 
 
 def _ingredients_as_text(X):
@@ -224,11 +245,17 @@ def ingredient_stems(min_df: int = 2):
 # ----------------------------------------------------------------------------
 def text_tfidf(analyzer: str = "word", ngram_range=(1, 2), min_df: int = 2, max_features: int | None = 50000):
     if analyzer == "word":
-        return TfidfVectorizer(ngram_range=ngram_range, min_df=min_df, max_features=max_features,
-                               sublinear_tf=True, strip_accents="unicode")
+        return TfidfVectorizer(
+            ngram_range=ngram_range,
+            min_df=min_df,
+            max_features=max_features,
+            sublinear_tf=True,
+            strip_accents="unicode",
+        )
     # character n-gram alternative from the proposal
-    return TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5), min_df=min_df,
-                           max_features=max_features, sublinear_tf=True)
+    return TfidfVectorizer(
+        analyzer="char_wb", ngram_range=(3, 5), min_df=min_df, max_features=max_features, sublinear_tf=True
+    )
 
 
 def composition_block(min_ingredient_count: int = 1):
@@ -246,9 +273,18 @@ def composition_block(min_ingredient_count: int = 1):
 
 def product_block(min_manufacturer_count: int = 20):
     return [
-        ("dosage_form", OneHotEncoder(handle_unknown="ignore", min_frequency=5), ["dosage_form", "modified_release"]),
-        ("manufacturer", make_pipeline(FrequentCategoryGrouper(min_manufacturer_count),
-                                       OneHotEncoder(handle_unknown="ignore")), ["manufacturer_key"]),
+        (
+            "dosage_form",
+            OneHotEncoder(handle_unknown="ignore", min_frequency=5),
+            ["dosage_form", "modified_release"],
+        ),
+        (
+            "manufacturer",
+            make_pipeline(
+                FrequentCategoryGrouper(min_manufacturer_count), OneHotEncoder(handle_unknown="ignore")
+            ),
+            ["manufacturer_key"],
+        ),
     ]
 
 
@@ -259,22 +295,38 @@ def engineered_block(task: int):
         ("strength_units", strength_units(), ["strengths"]),
     ]
     if task in (1, 2):  # task 3 already has dosage form in product_block
-        blocks.append(("dosage_form", OneHotEncoder(handle_unknown="ignore", min_frequency=5),
-                       ["dosage_form", "modified_release"]))
+        blocks.append(
+            (
+                "dosage_form",
+                OneHotEncoder(handle_unknown="ignore", min_frequency=5),
+                ["dosage_form", "modified_release"],
+            )
+        )
     if task == 3:
         # Brand premium: mean log-price per manufacturer. TargetEncoder cross-fits inside
         # fit_transform, so a training row never sees its own target.
         blocks += [
-            ("manufacturer_te", make_pipeline(TargetEncoder(target_type="continuous",
-                                                            cv=KFold(5, shuffle=True, random_state=0)),
-                                              StandardScaler()), ["manufacturer_key"]),
+            (
+                "manufacturer_te",
+                make_pipeline(
+                    TargetEncoder(target_type="continuous", cv=KFold(5, shuffle=True, random_state=0)),
+                    StandardScaler(),
+                ),
+                ["manufacturer_key"],
+            ),
             ("manufacturer_size", make_pipeline(FrequencyEncoder(), StandardScaler()), ["manufacturer_key"]),
         ]
     return blocks
 
 
-def build_preprocessor(task: int, analyzer: str = "word", ngram_range=(1, 2), min_df: int = 2,
-                       min_manufacturer_count: int = 20, feature_set: str = "base") -> ColumnTransformer:
+def build_preprocessor(
+    task: int,
+    analyzer: str = "word",
+    ngram_range=(1, 2),
+    min_df: int = 2,
+    min_manufacturer_count: int = 20,
+    feature_set: str = "base",
+) -> ColumnTransformer:
     """ColumnTransformer for one task. Every part is fitted on the training fold only.
 
     Task 1 (category):   TF-IDF of `desc_clean`.
@@ -288,11 +340,15 @@ def build_preprocessor(task: int, analyzer: str = "word", ngram_range=(1, 2), mi
     if task == 1:
         blocks = [("text", text_tfidf(analyzer, ngram_range, min_df), "desc_clean")]
     elif task == 2:
-        blocks = [("text", text_tfidf(analyzer, ngram_range, min_df), "desc_no_se")] + composition_block()
+        blocks = [("text", text_tfidf(analyzer, ngram_range, min_df), "desc_no_se"), *composition_block()]
     elif task == 3:
-        blocks = composition_block() + product_block(min_manufacturer_count) + [
-            ("category", OneHotEncoder(handle_unknown="ignore", min_frequency=5), ["category"]),
-        ]
+        blocks = (
+            composition_block()
+            + product_block(min_manufacturer_count)
+            + [
+                ("category", OneHotEncoder(handle_unknown="ignore", min_frequency=5), ["category"]),
+            ]
+        )
     else:
         raise ValueError("task must be 1, 2 or 3")
     if feature_set == "extended":

@@ -6,6 +6,7 @@ end to end without leakage errors. Run from the repo root:
 
     python scripts/smoke_test.py
 """
+
 import sys
 from pathlib import Path
 
@@ -16,14 +17,16 @@ from sklearn.multiclass import OneVsRestClassifier
 from sklearn.pipeline import Pipeline
 
 sys.stdout.reconfigure(encoding="utf-8")  # Windows consoles default to cp1252, which lacks ₹
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from src.features import build_preprocessor, fit_label_binarizer, fold_indices, load_clean, task_frame  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from src.features import build_preprocessor, fit_label_binarizer, fold_indices, load_clean, task_frame
 
 df = load_clean()
 
 # ---- data checks -------------------------------------------------------------
 assert df["product_name"].notna().all()
-assert not (set(df.loc[df.split == "dev", "ingredient_group"]) & set(df.loc[df.split == "test", "ingredient_group"]))
+assert not (
+    set(df.loc[df.split == "dev", "ingredient_group"]) & set(df.loc[df.split == "test", "ingredient_group"])
+)
 assert (df.loc[df.split == "dev", "fold"] >= 0).all() and (df.loc[df.split == "test", "fold"] == -1).all()
 for f in range(5):  # groups never straddle dev folds
     a = set(df.loc[df.fold == f, "ingredient_group"])
@@ -41,14 +44,18 @@ def cv(task, grouped):
     for tr, va in fold_indices(X):
         pre = build_preprocessor(task)
         if task == 1:
-            m = Pipeline([("f", pre), ("m", LogisticRegression(C=10, max_iter=2000, class_weight="balanced"))])
+            m = Pipeline(
+                [("f", pre), ("m", LogisticRegression(C=10, max_iter=2000, class_weight="balanced"))]
+            )
             m.fit(Xd.iloc[tr], yd[tr])
             scores.append(f1_score(yd[va], m.predict(Xd.iloc[va]), average="macro"))
         elif task == 2:
             mlb = fit_label_binarizer(yd.iloc[tr])
             Ytr, Yva = mlb.transform(yd.iloc[tr]), mlb.transform(yd.iloc[va])
             keep = Ytr.sum(0) > 0
-            m = Pipeline([("f", pre), ("m", OneVsRestClassifier(LogisticRegression(C=1, max_iter=1000), n_jobs=-1))])
+            m = Pipeline(
+                [("f", pre), ("m", OneVsRestClassifier(LogisticRegression(C=1, max_iter=1000), n_jobs=-1))]
+            )
             m.fit(Xd.iloc[tr], Ytr[:, keep])
             scores.append(f1_score(Yva[:, keep], m.predict(Xd.iloc[va]), average="micro", zero_division=0))
         else:

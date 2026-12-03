@@ -6,6 +6,7 @@ Never touches the test split. Run from the repo root:
     python scripts/compare_features.py            # all tasks
     python scripts/compare_features.py 1 3        # selected tasks
 """
+
 import json
 import sys
 import time
@@ -22,7 +23,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 warnings.filterwarnings("ignore", message="unknown class")  # rare labels absent from a training fold
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from src.features import build_preprocessor, fit_label_binarizer, fold_indices, load_clean, task_frame  # noqa: E402
+from src.features import build_preprocessor, fit_label_binarizer, fold_indices, load_clean, task_frame
 
 METRIC = {1: "macro-F1", 2: "micro-F1", 3: "MAE ₹"}
 
@@ -36,14 +37,18 @@ def cv(df, task, feature_set):
     for tr, va in fold_indices(X):
         pre = build_preprocessor(task, feature_set=feature_set)
         if task == 1:
-            m = Pipeline([("f", pre), ("m", LogisticRegression(C=10, max_iter=2000, class_weight="balanced"))])
+            m = Pipeline(
+                [("f", pre), ("m", LogisticRegression(C=10, max_iter=2000, class_weight="balanced"))]
+            )
             m.fit(Xd.iloc[tr], yd[tr])
             scores.append(f1_score(yd[va], m.predict(Xd.iloc[va]), average="macro"))
         elif task == 2:
             mlb = fit_label_binarizer(yd.iloc[tr])
             Ytr, Yva = mlb.transform(yd.iloc[tr]), mlb.transform(yd.iloc[va])
             keep = Ytr.sum(0) > 0
-            m = Pipeline([("f", pre), ("m", OneVsRestClassifier(LogisticRegression(C=1, max_iter=1000), n_jobs=-1))])
+            m = Pipeline(
+                [("f", pre), ("m", OneVsRestClassifier(LogisticRegression(C=1, max_iter=1000), n_jobs=-1))]
+            )
             m.fit(Xd.iloc[tr], Ytr[:, keep])
             scores.append(f1_score(Yva[:, keep], m.predict(Xd.iloc[va]), average="micro", zero_division=0))
         else:
@@ -61,7 +66,9 @@ def main(tasks):
             t0 = time.time()
             s = cv(df, t, fs)
             results[f"task{t}_{fs}"] = {"metric": METRIC[t], "folds": s, "mean": np.mean(s), "std": np.std(s)}
-            print(f"Task {t} {METRIC[t]:9s} {fs:9s} {np.mean(s):9.3f} ± {np.std(s):.3f}   ({time.time() - t0:.0f}s)")
+            print(
+                f"Task {t} {METRIC[t]:9s} {fs:9s} {np.mean(s):9.3f} ± {np.std(s):.3f}   ({time.time() - t0:.0f}s)"
+            )
     out = ROOT / "reports" / "feature_comparison.json"
     out.write_text(json.dumps(results, indent=2), encoding="utf-8")
     print(f"saved {out.relative_to(ROOT)}")
