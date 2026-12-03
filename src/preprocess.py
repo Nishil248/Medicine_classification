@@ -28,6 +28,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import sys
 import unicodedata
 import warnings
 from collections import Counter
@@ -793,5 +794,12 @@ if __name__ == "__main__":
     ap.add_argument("--out", default="data/processed", type=Path)
     ap.add_argument("--report", default="reports/preprocessing_report.md", type=Path)
     a = ap.parse_args()
+    if not a.input.exists():
+        sys.exit(
+            f"Raw data not found at {a.input}.\n"
+            "Download medicine_data.csv from https://www.kaggle.com/datasets/mohneesh7/indian-medicine-data\n"
+            "and place it there. Only this step needs it: data/processed/ is already in the repository,\n"
+            "so every script in scripts/ runs without the raw file."
+        )
     out = run(a.input, a.out, a.report)
     print(f"wrote {len(out):,} rows to {a.out / 'medicine_clean.csv'}")
