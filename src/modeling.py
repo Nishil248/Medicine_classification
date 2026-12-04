@@ -42,9 +42,7 @@ PRIMARY = {1: "macro_f1", 2: "micro_f1", 3: "mae_log"}
 HIGHER_IS_BETTER = {1: True, 2: True, 3: False}
 
 
-# ----------------------------------------------------------------------------
-# Label space for task 2
-# ----------------------------------------------------------------------------
+
 def label_binarizer(df: pd.DataFrame) -> MultiLabelBinarizer:
     """Fixed label space: the frequent side-effect labels chosen in preprocessing from
     label counts only. Using a fixed space means a label that never occurs in a training
@@ -55,9 +53,7 @@ def label_binarizer(df: pd.DataFrame) -> MultiLabelBinarizer:
     return MultiLabelBinarizer(classes=labels).fit([labels])
 
 
-# ----------------------------------------------------------------------------
-# Baselines
-# ----------------------------------------------------------------------------
+
 class TopKLabels(BaseEstimator):
     """Task 2 baseline: predict the k most frequent training labels for every product,
     k = median number of labels per training product."""
@@ -90,9 +86,7 @@ class GroupMedianRegressor(BaseEstimator, RegressorMixin):
         return frame["category"].map(self.medians_).fillna(self.global_).to_numpy(dtype=float)
 
 
-# ----------------------------------------------------------------------------
-# Thresholded multi-label wrapper for task 2
-# ----------------------------------------------------------------------------
+
 class ThresholdedOvR(BaseEstimator, ClassifierMixin):
     """One-vs-rest classifier with a global decision threshold and a top-1 fallback
     (every catalogue product lists at least one side effect, so an empty prediction is
@@ -132,11 +126,7 @@ class ThresholdedOvR(BaseEstimator, ClassifierMixin):
         return self.predict_from_scores(self.scores(X))
 
 
-# ----------------------------------------------------------------------------
-# Candidate grids. Each entry: (name, params-for-report, estimator factory, extra)
-# For task 2, `thresholds` are scored from one fit per fold (the threshold does not
-# change the fitted model), so they cost nothing extra.
-# ----------------------------------------------------------------------------
+
 def candidates(task: int):
     if task == 1:
         c = [("majority", {}, lambda: DummyClassifier(strategy="most_frequent"))]
@@ -233,9 +223,7 @@ def make_estimator(task: int, name: str, params: dict):
     raise KeyError(f"no candidate {name} {params} for task {task}")
 
 
-# ----------------------------------------------------------------------------
-# Metrics
-# ----------------------------------------------------------------------------
+
 def metrics(task: int, y_true, y_pred) -> dict:
     if task == 1:
         return {

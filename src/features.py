@@ -48,9 +48,7 @@ LIST_SEP = "|"
 DEFAULT_PATH = Path(__file__).resolve().parents[1] / "data" / "processed" / "medicine_clean.csv"
 
 
-# ----------------------------------------------------------------------------
-# Loading
-# ----------------------------------------------------------------------------
+
 def load_clean(path: str | Path = DEFAULT_PATH) -> pd.DataFrame:
     df = pd.read_csv(path, keep_default_na=True)
     for col in ["ingredients", "ingredient_bases", "side_effect_labels", "side_effect_labels_frequent"]:
@@ -91,9 +89,7 @@ def fit_label_binarizer(y_train_lists) -> MultiLabelBinarizer:
     return MultiLabelBinarizer(sparse_output=False).fit(y_train_lists)
 
 
-# ----------------------------------------------------------------------------
-# Transformers
-# ----------------------------------------------------------------------------
+
 class FrequentCategoryGrouper(BaseEstimator, TransformerMixin):
     """Keep categories seen at least `min_count` times in the training fold,
     map the rest (and unseen ones) to 'other'. Used for manufacturers."""
@@ -177,9 +173,7 @@ def _log1p(x):
     return np.log1p(np.asarray(x, dtype=float))
 
 
-# Strength units, collapsed to a small fixed set. Deterministic per row (no fitting).
-# Units say a lot that the drug name does not: % w/w -> cream/ointment, % w/v -> drops,
-# iu -> insulin/vitamins/vaccines, spores -> probiotics, "/ml" -> liquids.
+
 UNIT_GROUPS = [
     "mg",
     "mcg",
@@ -240,9 +234,7 @@ def ingredient_stems(min_df: int = 2):
     )
 
 
-# ----------------------------------------------------------------------------
-# Per-task preprocessors
-# ----------------------------------------------------------------------------
+
 def text_tfidf(analyzer: str = "word", ngram_range=(1, 2), min_df: int = 2, max_features: int | None = 50000):
     if analyzer == "word":
         return TfidfVectorizer(

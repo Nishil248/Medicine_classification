@@ -59,9 +59,7 @@ RAW_COLUMNS = [
 ]
 
 
-# ----------------------------------------------------------------------------
-# Generic text helpers
-# ----------------------------------------------------------------------------
+
 def clean_unicode(s: str) -> str:
     """NFKC-normalise, straighten quotes, collapse whitespace."""
     if not isinstance(s, str):
@@ -79,9 +77,7 @@ def split_sentences(text: str) -> list[str]:
     return [s.strip() for s in re.split(r"(?<=[.!?])\s+", text) if s.strip()]
 
 
-# ----------------------------------------------------------------------------
-# (iii) price
-# ----------------------------------------------------------------------------
+
 def parse_price(s) -> float:
     if not isinstance(s, str):
         return np.nan
@@ -92,12 +88,7 @@ def parse_price(s) -> float:
         return np.nan
 
 
-# ----------------------------------------------------------------------------
-# (iv) ingredients and strengths
-# ----------------------------------------------------------------------------
-# Salt / ester suffixes stripped to obtain the base molecule. Used only for the
-# *grouping* key, which makes the grouped split stricter (e.g. "Metformin" and
-# "Metformin Hydrochloride" end up in the same group).
+
 SALT_SUFFIXES = [
     "hydrochloride",
     "hcl",
@@ -550,10 +541,7 @@ def run(input_path: Path, out_dir: Path, report_path: Path) -> pd.DataFrame:
         axis=1,
     )
 
-    # ---- splits ---------------------------------------------------------------------------
-    # StratifiedGroupKFold keeps whole ingredient groups together while keeping the
-    # category mix similar on both sides; one of 5 folds (~20%) becomes the test set.
-    # A plain GroupShuffleSplit left ~50 categories with no test products at all.
+
     sgkf = StratifiedGroupKFold(n_splits=round(1 / TEST_SIZE), shuffle=True, random_state=SEED)
     _dev_idx, test_idx = next(sgkf.split(df, df["category"], groups=df["ingredient_group"]))
     df["split"] = "dev"

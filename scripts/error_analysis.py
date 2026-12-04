@@ -135,9 +135,7 @@ md = [
     "",
 ]
 
-# ---------------------------------------------------------------------------
-# Figure 1: grouped vs random split (leakage), one panel per task
-# ---------------------------------------------------------------------------
+
 panels = [
     (1, "macro_f1", "Task 1 · category", "macro-F1"),
     (2, "micro_f1", "Task 2 · side effects", "micro-F1"),
@@ -205,9 +203,7 @@ md += [
     "",
 ]
 
-# ---------------------------------------------------------------------------
-# Task 1: per-category F1 vs training size, confused pairs
-# ---------------------------------------------------------------------------
+
 X1, _, _ = task_frame(df, 1)
 dev_counts = X1.loc[X1.split == "dev", "category"].value_counts()
 p1 = pd.read_csv(REPORTS / "test_predictions_task1.csv")
@@ -286,9 +282,7 @@ md += [
     "",
 ]
 
-# ---------------------------------------------------------------------------
-# Task 2: per-label F1 vs label frequency
-# ---------------------------------------------------------------------------
+
 X2, _, _ = task_frame(df, 2)
 mlb = label_binarizer(df)
 Ydev = mlb.transform(X2.loc[X2.split == "dev", "side_effect_labels_frequent"].map(split_list))
@@ -340,7 +334,7 @@ md += [
     "",
 ]
 
-# Figure 2: Task 2 per-label F1 vs training frequency, with the per-bucket mean
+
 fig, ax = plt.subplots(figsize=(7, 3.8))
 data = per_label[per_label.dev_n > 0]
 ax.scatter(
@@ -378,9 +372,7 @@ fig.suptitle(
 save(fig, "fig2_task2_f1_vs_label_frequency.png")
 md += ["![](figures/fig2_task2_f1_vs_label_frequency.png)", ""]
 
-# ---------------------------------------------------------------------------
-# Task 3: predicted vs actual price, error by dosage form, worst errors
-# ---------------------------------------------------------------------------
+
 X3, _, _ = task_frame(df, 3)
 test3 = X3[X3.split == "test"].reset_index(drop=True)
 p3 = pd.read_csv(REPORTS / "test_predictions_task3.csv")
@@ -513,9 +505,7 @@ if CI:
 save(fig, "fig4_model_vs_baseline.png")
 md += ["## Model vs baseline", "", "![](figures/fig4_model_vs_baseline.png)", ""]
 
-# ---------------------------------------------------------------------------
-# Figure 5: Task 1 confusion matrix (categories spanning the most ingredient groups)
-# ---------------------------------------------------------------------------
+
 SEQ_BLUE = LinearSegmentedColormap.from_list(
     "seq_blue", [SURFACE, "#cce3fd", "#84b9f3", "#338ced", "#1b64be", "#0e3d7e"]
 )
@@ -583,9 +573,7 @@ md += [
     "",
 ]
 
-# ---------------------------------------------------------------------------
-# Figure 6: Task 3 residuals (log scale) against actual price
-# ---------------------------------------------------------------------------
+
 fig, ax = plt.subplots(figsize=(7.2, 4.2))
 ax.scatter(p3.price, p3.log_err, s=12, color=BLUE, alpha=0.4, linewidths=0, label="Test product")
 edges = np.quantile(p3.price, np.linspace(0, 1, 11))
