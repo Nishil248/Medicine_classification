@@ -84,8 +84,9 @@ Add to the end of the Method section, or as a short subsection:
 > boosting were also evaluated, and none beat Ridge.
 >
 > *Hyperparameter search.* Regularisation was tuned over a smaller grid (C ∈ {0.1, 0.3, 1} for the
-> SVM and {3, 10} for logistic regression; α ∈ {1, 3, 10, 30} for Ridge) instead of 0.01–100,
-> because the grouped-CV scores were flat around the selected values.
+> SVM and {3, 10} for logistic regression; α ∈ {1, 3, 10, 30} for Ridge) instead of 0.01–100.
+> The n-gram range and minimum document frequency were fixed (uni- and bi-grams, min_df = 2)
+> rather than tuned.
 >
 > *Metrics.* Hamming loss and RMSE were not reported. For Task 2, micro-, macro- and samples-F1
 > with micro precision and recall are reported. For Task 3, rupee MAE and median absolute error
