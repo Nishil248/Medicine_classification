@@ -24,5 +24,6 @@ Best setting of each model family; selection metric in bold. Test rows not used.
 |---|---|---|---|---|---|---|
 | ridge | {"alpha": 3} | **0.843 ± 0.101** | 0.458 ± 0.046 | 771 ± 453 | 73.535 ± 8.292 | 57.827 ± 6.243 |
 | random_forest | {"n_estimators": 300, "max_features": 0.2, "min_samples_leaf": 2} | **0.852 ± 0.086** | 0.426 ± 0.044 | 707 ± 406 | 66.806 ± 6.904 | 55.876 ± 3.558 |
+| lightgbm | {"n_estimators": 1500, "learning_rate": 0.02, "num_leaves": 31} | **0.885 ± 0.083** | 0.404 ± 0.076 | 741 ± 449 | 75.106 ± 8.692 | 58.573 ± 1.563 |
 | svd_hist_gbm | {"svd": 150, "learning_rate": 0.05, "max_iter": 500} | **0.941 ± 0.078** | 0.300 ± 0.089 | 818 ± 418 | 85.436 ± 13.491 | 62.505 ± 5.552 |
 | category_median | {} | **1.059 ± 0.100** | 0.099 ± 0.191 | 966 ± 422 | 89.786 ± 7.652 | 66.400 ± 4.786 |

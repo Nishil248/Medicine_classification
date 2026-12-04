@@ -167,3 +167,15 @@ Selected models from `final_eval.py`. Training-frequency counts use dev rows onl
 ## Model vs baseline
 
 ![](figures/fig4_model_vs_baseline.png)
+
+## Task 1: confusion matrix
+
+Rows are the 15 test categories spanning the most ingredient groups (105 of 1404 test products); predictions outside these categories are pooled as 'other category'. Cells are row percentages, so the diagonal is per-category recall (mean 0.783 over these rows). 21 of their 24 errors go to a category outside the top 15.
+
+![](figures/fig5_task1_confusion_matrix.png)
+
+## Task 3: residuals
+
+Median log residual per price decile, cheapest to priciest: +1.29, +0.55, +0.33, +0.14, +0.11, +0.02, -0.04, -0.27, -0.42, -1.33.
+
+![](figures/fig6_price_residuals.png)

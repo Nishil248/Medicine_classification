@@ -251,9 +251,11 @@ Every candidate is scored with grouped 5-fold CV; the best per task is saved to 
 |---|---|---|---|---|
 | 1 | majority class | logistic regression, linear SVM | **Linear SVM, C = 0.3** | macro-F1 0.498 ± 0.016 |
 | 2 | top-k frequent labels | one-vs-rest logistic regression / linear SVM, tuned threshold | **OvR linear SVM, C = 0.3, threshold −0.3** | micro-F1 0.547 ± 0.035 |
-| 3 | category median | Ridge, random forest, SVD + gradient boosting | **Ridge, α = 3** | MAE log 0.843 ± 0.101 |
+| 3 | category median | Ridge, random forest, LightGBM, SVD + gradient boosting | **Ridge, α = 3** | MAE log 0.843 ± 0.101 |
 
-All candidates and folds: `reports/model_selection.md`.
+All candidates and folds: `reports/model_selection.md`. For price, Ridge (log MAE 0.843) beat random forest
+(0.852), LightGBM (0.885) and SVD + gradient boosting (0.941): with about 4,800 dev products and sparse
+one-hot features, the regularised linear model generalises best to unseen ingredient groups.
 
 ### 3.7 Final evaluation
 
@@ -284,6 +286,12 @@ python scripts/error_analysis.py     # seconds; reads the saved predictions
 - **Task 1 errors come in whole ingredient groups.** 62% of test groups are entirely right and 35%
   entirely wrong; the wrong groups hold 89% of misclassified products. A few categories have almost no dev
   products under the grouped split (e.g. Thyroid Preparation: 0 dev / 39 test).
+- **Task 1 confusions are mostly to categories outside the common ones.** The confusion matrix below covers
+  the 15 categories with the most test ingredient groups; e.g. Bronchodilators are partly predicted as Other
+  Cough Cold Preparations.
+
+![Task 1 confusion matrix](reports/figures/fig5_task1_confusion_matrix.png)
+
 - **Task 2: rare side effects are predicted worst.** Mean F1 rises from 0.34 (labels on < 25 dev products)
   to 0.56 (≥ 200); 50 of 202 test labels are never predicted.
 
@@ -293,6 +301,11 @@ python scripts/error_analysis.py     # seconds; reads the saved predictions
   error 174%), the priciest under-predicted; the largest misses are specialty injectables.
 
 ![Task 3 predicted vs actual price](reports/figures/fig3_price_predicted_vs_actual.png)
+
+The residual plot shows the same pull: the median log residual falls steadily from +1.29 in the cheapest
+price decile to −1.33 in the priciest.
+
+![Task 3 residuals](reports/figures/fig6_price_residuals.png)
 
 Full tables: `reports/error_analysis.md`.
 

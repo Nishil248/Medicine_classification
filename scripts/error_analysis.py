@@ -18,6 +18,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from matplotlib.colors import LinearSegmentedColormap
 from matplotlib.patches import PathPatch
 from matplotlib.path import Path
 from sklearn.metrics import confusion_matrix, f1_score, precision_recall_fscore_support
@@ -412,7 +413,10 @@ ax.set_ylim(lo, hi)
 ax.set_xlabel("Actual price (₹, log scale)")
 ax.set_ylabel("Predicted price (₹, log scale)")
 r = next(r for r in final["task3"] if r["role"] == "selected" and r["split"] == "grouped")
-ax.set_title(f"Task 3 · Ridge on grouped test split (R² log = {r['r2_log']:.2f})")
+MODEL_NAME = {"ridge": "Ridge", "lightgbm": "LightGBM", "random_forest": "Random forest"}
+ax.set_title(
+    f"Task 3 · {MODEL_NAME.get(r['model'], r['model'])} on grouped test split (R² log = {r['r2_log']:.2f})"
+)
 fig.suptitle(
     "Price predictions are pulled toward the middle",
     x=0.01,
@@ -508,6 +512,117 @@ if CI:
     )
 save(fig, "fig4_model_vs_baseline.png")
 md += ["## Model vs baseline", "", "![](figures/fig4_model_vs_baseline.png)", ""]
+
+# ---------------------------------------------------------------------------
+# Figure 5: Task 1 confusion matrix (categories spanning the most ingredient groups)
+# ---------------------------------------------------------------------------
+SEQ_BLUE = LinearSegmentedColormap.from_list(
+    "seq_blue", [SURFACE, "#cce3fd", "#84b9f3", "#338ced", "#1b64be", "#0e3d7e"]
+)
+TOP_N = 15
+# Rank by number of distinct test ingredient groups: most large categories hold a single group, which
+# is all right or all wrong (see above), so they show nothing about which categories get confused.
+top = (
+    p1.groupby("category").ingredient_group.nunique().sort_values(ascending=False, kind="stable").head(TOP_N)
+).index.tolist()
+sub = p1[p1.category.isin(top)]
+pred_top = sub.predicted_category.where(sub.predicted_category.isin(top), "other category")
+cm_labels = [*top, "other category"]
+cm5 = confusion_matrix(sub.category, pred_top, labels=cm_labels)[:TOP_N]  # rows: true top-N only
+cm5_norm = cm5 / cm5.sum(1, keepdims=True)
+fig, ax = plt.subplots(figsize=(9.2, 7.4))
+ax.grid(False)
+ax.pcolormesh(cm5_norm, cmap=SEQ_BLUE, vmin=0, vmax=1, edgecolors=SURFACE, linewidth=1.5)
+for i in range(cm5.shape[0]):
+    for j in range(cm5.shape[1]):
+        if cm5_norm[i, j] >= 0.05:
+            ax.text(
+                j + 0.5,
+                i + 0.5,
+                f"{cm5_norm[i, j] * 100:.0f}",
+                ha="center",
+                va="center",
+                fontsize=7,
+                color=SURFACE if cm5_norm[i, j] >= 0.55 else INK,
+            )
+short = [lab if len(lab) <= 34 else lab[:32] + "…" for lab in cm_labels]
+ax.set_xticks(np.arange(len(cm_labels)) + 0.5, short, rotation=60, ha="right", fontsize=7.5)
+ax.set_yticks(
+    np.arange(TOP_N) + 0.5,
+    [f"{lab} (n={n})" for lab, n in zip(short[:TOP_N], cm5.sum(1), strict=True)],
+    fontsize=7.5,
+)
+ax.invert_yaxis()
+ax.tick_params(length=0)
+for sp in ax.spines.values():
+    sp.set_visible(False)
+ax.set_xlabel("Predicted category")
+ax.set_ylabel("True category")
+ax.set_title(f"Task 1 · {TOP_N} categories with the most test ingredient groups; cell = % of row")
+fig.suptitle(
+    "Confusion matrix of the category classifier (grouped test split)",
+    x=0.01,
+    ha="left",
+    y=0.95,
+    color=INK,
+    fontsize=12.5,
+    fontweight="bold",
+)
+save(fig, "fig5_task1_confusion_matrix.png")
+diag5 = np.diag(cm5_norm[:, :TOP_N])
+errors5 = cm5.sum() - np.trace(cm5[:, :TOP_N])
+md += [
+    "## Task 1: confusion matrix",
+    "",
+    f"Rows are the {TOP_N} test categories spanning the most ingredient groups ({len(sub)} of {len(p1)} test products); "
+    "predictions outside these categories are pooled as 'other category'. Cells are row percentages, "
+    f"so the diagonal is per-category recall (mean {diag5.mean():.3f} over these rows). "
+    f"{cm5[:, TOP_N].sum()} of their {errors5} errors go to a category outside the top {TOP_N}.",
+    "",
+    "![](figures/fig5_task1_confusion_matrix.png)",
+    "",
+]
+
+# ---------------------------------------------------------------------------
+# Figure 6: Task 3 residuals (log scale) against actual price
+# ---------------------------------------------------------------------------
+fig, ax = plt.subplots(figsize=(7.2, 4.2))
+ax.scatter(p3.price, p3.log_err, s=12, color=BLUE, alpha=0.4, linewidths=0, label="Test product")
+edges = np.quantile(p3.price, np.linspace(0, 1, 11))
+mids, meds = [], []
+for a, b in pairwise(edges):
+    m = (p3.price >= a) & (p3.price <= b)
+    mids.append(float(np.exp(np.log(p3.price[m]).median())))
+    meds.append(float(p3.log_err[m].median()))
+ax.plot(
+    mids, meds, color=ORANGE, linewidth=2, marker="o", markersize=5, label="Median residual per price decile"
+)
+ax.axhline(0, color=INK2, linewidth=1.2, linestyle="--")
+ax.set_xscale("log")
+ax.set_xlabel("Actual price (₹, log scale)")
+ax.set_ylabel("Residual: log(1+pred) − log(1+actual)")
+ax.set_title("Task 3 · residuals on grouped test split (> 0 = over-predicted)")
+ax.legend(loc="lower left")
+fig.suptitle(
+    "Cheap products are over-predicted, expensive ones under-predicted",
+    x=0.01,
+    ha="left",
+    y=1.02,
+    color=INK,
+    fontsize=12.5,
+    fontweight="bold",
+)
+save(fig, "fig6_price_residuals.png")
+md += [
+    "## Task 3: residuals",
+    "",
+    "Median log residual per price decile, cheapest to priciest: "
+    + ", ".join(f"{v:+.2f}" for v in meds)
+    + ".",
+    "",
+    "![](figures/fig6_price_residuals.png)",
+    "",
+]
 
 (REPORTS / "error_analysis.md").write_text("\n".join(md), encoding="utf-8")
 print("saved reports/error_analysis.md")

@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import numpy as np
 import pandas as pd
+from lightgbm import LGBMRegressor
 from sklearn.base import BaseEstimator, ClassifierMixin, RegressorMixin, clone
 from sklearn.decomposition import TruncatedSVD
 from sklearn.dummy import DummyClassifier
@@ -194,6 +195,27 @@ def candidates(task: int):
                 ),
             )
         )
+        # LightGBM works on the sparse feature matrix directly (no SVD step needed).
+        for n_est, lr in ((600, 0.05), (1500, 0.02)):
+            c.append(
+                (
+                    "lightgbm",
+                    {"n_estimators": n_est, "learning_rate": lr, "num_leaves": 31},
+                    lambda n_est=n_est, lr=lr: LGBMRegressor(
+                        n_estimators=n_est,
+                        learning_rate=lr,
+                        num_leaves=31,
+                        min_child_samples=20,
+                        subsample=0.8,
+                        subsample_freq=1,
+                        colsample_bytree=0.5,
+                        reg_lambda=1.0,
+                        random_state=0,
+                        n_jobs=-1,
+                        verbose=-1,
+                    ),
+                )
+            )
         return c
     raise ValueError(task)
 
